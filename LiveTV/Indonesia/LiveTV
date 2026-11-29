@@ -2892,6 +2892,12 @@
     "img": "https://i.pinimg.com/236x/8b/74/ce/8b74ce8802bd87ddf5f4446455ae41a6.jpg"
   },
   {
+    "name": "beIN Sports 2",
+    "type": "Sports",
+    "url": "http://103.165.207.108:8000/play/a012/index.m3u8",
+    "img": "https://www.mncvision.id/userfiles/image/channel/channel_310.png"
+  },
+  {
     "name": "BEIN Sports 1 HD",
     "type": "Sports",
     "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
@@ -19052,7 +19058,13 @@
   {
     "name": "06. RCTI 1",
     "type": "INDONESIA TV",
-    "url": "https://rctiplus123.mikrofast.my.id/rctiplus/rcti/redirect.m3u8",
+    "url": "https://rplus.inisemar.my.id/rcti.m3u8",
+    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png"
+  },
+  {
+    "name": "06. RCTI 2",
+    "type": "INDONESIA TV",
+    "url": "http://103.165.207.108:8000/play/a00e/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png"
   },
   {
@@ -19064,7 +19076,7 @@
   {
     "name": "05. MNCTV 1",
     "type": "INDONESIA TV",
-    "url": "https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8",
+    "url": "https://rplus.inisemar.my.id/mnctv.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png"
   },
   {
@@ -19076,7 +19088,7 @@
   {
     "name": "08. GTV 1",
     "type": "INDONESIA TV",
-    "url": "https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8",
+    "url": "https://rplus.inisemar.my.id/gtv.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png"
   },
   {
@@ -19088,7 +19100,7 @@
   {
     "name": "15. INEWS 1",
     "type": "INDONESIA TV",
-    "url": "https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8",
+    "url": "https://rplus.inisemar.my.id/inews.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png"
   },
   {
@@ -19098,15 +19110,27 @@
     "img": "https://mimipipi22.github.io/logo/nasional/sindonews.jpg"
   },
   {
-    "name": "07. SCTV 1",
+    "name": "07. SCTV 2",
     "type": "INDONESIA TV",
     "url": "https://vidio123.mikrofast.web.id/vidio/204/index.mpd",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png"
   },
   {
-    "name": "03. INDOSIAR 1",
+    "name": "07. SCTV 1",
+    "type": "INDONESIA TV",
+    "url": "http://103.165.207.108:8000/play/a00b/index.m3u8",
+    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png"
+  },
+  {
+    "name": "03. INDOSIAR 2",
     "type": "INDONESIA TV",
     "url": "https://vidio123.mikrofast.web.id/vidio/205/index.mpd",
+    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png"
+  },
+  {
+    "name": "03. INDOSIAR 1",
+    "type": "INDONESIA TV",
+    "url": "http://103.165.207.108:8000/play/a00c/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png"
   },
   {
@@ -19136,7 +19160,7 @@
   {
     "name": "04. TRANS TV 2",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8",
+    "url": "http://103.165.207.108:8000/play/a008/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png"
   },
   {
@@ -19148,7 +19172,7 @@
   {
     "name": "10. TRANS 7 2",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8",
+    "url": "http://103.165.207.108:8000/play/a009/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg"
   },
   {
@@ -19158,10 +19182,10 @@
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png"
   },
   {
-    "name": "12. RTV 2",
+    "name": "02. ANTV 2",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png"
+    "url": "http://103.165.207.108:8000/play/a004/index.m3u8",
+    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png"
   },
   {
     "name": "12. RTV 1",
@@ -19178,7 +19202,7 @@
   {
     "name": "09. TVONE 2",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8",
+    "url": "http://103.165.207.108:8000/play/a005/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvone.png"
   },
   {
@@ -19196,7 +19220,7 @@
   {
     "name": "12. METRO TV 1",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/metrotv/index.m3u8",
+    "url": "http://103.165.207.108:8000/play/a00a/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png"
   },
   {
@@ -19238,7 +19262,7 @@
   {
     "name": "13. MDTV 2",
     "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/mdtv/index.m3u8",
+    "url": "http://103.165.207.108:8000/play/a003/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/net.png"
   },
   {

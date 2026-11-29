@@ -6020,7 +6020,12 @@ Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nont
 
 Group: INDONESIA TV
 Name: 06. RCTI 1
-URL: https://rctiplus123.mikrofast.my.id/rctiplus/rcti/redirect.m3u8
+URL: https://rplus.inisemar.my.id/rcti.m3u8
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
+Name: 06. RCTI 2
+URL: http://103.165.207.108:8000/play/a00e/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6030,7 +6035,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 05. MNCTV 1
-URL: https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8
+URL: https://rplus.inisemar.my.id/mnctv.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6040,7 +6045,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 08. GTV 1
-URL: https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8
+URL: https://rplus.inisemar.my.id/gtv.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6050,7 +6055,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 15. INEWS 1
-URL: https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8
+URL: https://rplus.inisemar.my.id/inews.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6059,13 +6064,23 @@ URL: https://proxy-v.rctiplus.id/live/web/sindonews/index.m3u8
 Logo: https://mimipipi22.github.io/logo/nasional/sindonews.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 07. SCTV 1
+Name: 07. SCTV 2
 URL: https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 03. INDOSIAR 1
+Name: 07. SCTV 1
+URL: http://103.165.207.108:8000/play/a00b/index.m3u8
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
+Name: 03. INDOSIAR 2
 URL: https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
+Name: 03. INDOSIAR 1
+URL: http://103.165.207.108:8000/play/a00c/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6090,7 +6105,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.pn
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 04. TRANS TV 2
-URL: https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8
+URL: http://103.165.207.108:8000/play/a008/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6100,7 +6115,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 10. TRANS 7 2
-URL: https://dsgtq5sngxkde.cloudfront.net/trans7/index.m3u8
+URL: http://103.165.207.108:8000/play/a009/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6109,9 +6124,9 @@ URL: https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 12. RTV 2
-URL: https://dsgtq5sngxkde.cloudfront.net/rtv/index.m3u8
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png
+Name: 02. ANTV 2
+URL: http://103.165.207.108:8000/play/a004/index.m3u8
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 12. RTV 1
@@ -6125,7 +6140,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvone.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 09. TVONE 2
-URL: https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8
+URL: http://103.165.207.108:8000/play/a005/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvone.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6140,7 +6155,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.pn
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 12. METRO TV 1
-URL: https://dsgtq5sngxkde.cloudfront.net/metrotv/index.m3u8
+URL: http://103.165.207.108:8000/play/a00a/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6175,7 +6190,7 @@ Logo: https://mimipipi22.github.io/logo/nasional/daaitv.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 13. MDTV 2
-URL: https://dsgtq5sngxkde.cloudfront.net/mdtv/index.m3u8
+URL: http://103.165.207.108:8000/play/a003/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/net.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -18709,6 +18724,11 @@ Name: DZ DARTS
 URL: http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/64b67f0424ade50008a3be17livestitch/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus&profilesFromStream=true
 Logo: https://i.pinimg.com/236x/8b/74/ce/8b74ce8802bd87ddf5f4446455ae41a6.jpg
 Source: https://raw.githubusercontent.com/denimaung/nontontv/refs/heads/main/playlist.M3U
+--------------------------------------------------
+Name: beIN Sports 2
+URL: http://103.165.207.108:8000/play/a012/index.m3u8
+Logo: https://www.mncvision.id/userfiles/image/channel/channel_310.png
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: BEIN Sports 1 HD
 URL: https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
