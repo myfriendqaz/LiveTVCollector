@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01 02:30:16",
+  "date": "2026-12-01 20:47:55",
   "channels": {
     "Movies": [
       {
@@ -4571,25 +4571,25 @@
         "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8"
       },
       {
-        "name": "ABC News Live 3 (720p)",
+        "name": "ABC News Live 3 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8"
       },
       {
-        "name": "ABC News Live 4 (720p)",
+        "name": "ABC News Live 4 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8"
       },
       {
-        "name": "ABC News Live 5 (720p)",
+        "name": "ABC News Live 5 (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8"
       },
       {
         "name": "ABC News Live 6 (1080p)",
@@ -8347,7 +8347,7 @@
         "url": "https://fast-channels.sinclairstoryline.com/COMET/index.m3u8"
       },
       {
-        "name": "Crime + Investigation (720p)",
+        "name": "Crime + Investigation (United States) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -14005,6 +14005,13 @@
         "url": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8"
       },
       {
+        "name": "Lost Cartoon Treasures (480p)",
+        "logo": "https://i.pinimg.com/736x/41/f3/c6/41f3c632996b12777ba949ca96837d21.jpg",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
+      },
+      {
         "name": "Naruto (1080p)",
         "logo": "https://i.imgur.com/M8X3Kvc.png",
         "group": "Animation",
@@ -14052,6 +14059,13 @@
         "group": "Animation",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260"
+      },
+      {
+        "name": "Toon Time (576p)",
+        "logo": "https://static.wikia.nocookie.net/logofanon2/images/8/8c/ToonTime_%28Europe%29_%282004-2007%29.png/revision/latest?cb=20240424122956",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
       },
       {
         "name": "Toonami Aftermath (480p)",
