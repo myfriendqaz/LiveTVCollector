@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07 11:45:29",
+  "date": "2026-12-08 02:54:08",
   "channels": {
     "TV": [
       {
@@ -200,7 +200,7 @@
       },
       {
         "name": "TV Brasil",
-        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVBrasilInternacional.br.png",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
         "group": "TV",
         "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
         "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
@@ -3099,6 +3099,13 @@
       }
     ],
     "IEGCQT": [
+      {
+        "name": "IEGCQT S14E14 6-12-2026",
+        "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",
+        "group": "IEGCQT",
+        "source": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u",
+        "url": "https://cfvod.kaltura.com/edash/p/4526593/sp/452659300/serveFlavor/entryId/1_dkbeqi8e/v/1/ev/7/flavorId/1_,dojk3ff7,1t97h6sd,3nhcqas7,mxvxpoc4,b5fp1qyh,cvte0nwu,/forceproxy/true/name/a.mp4.urlset/manifest.mpd"
+      },
       {
         "name": "IEGCQT S14E13 29-11-2026",
         "logo": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/IEGCQT.png",
