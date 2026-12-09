@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08 14:30:40",
+  "date": "2026-12-09 07:00:59",
   "channels": {
     "General": [
       {
@@ -157,11 +157,11 @@
         "url": "https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8"
       },
       {
-        "name": "Casma TV (720p)",
+        "name": "Casma TV (1080p)",
         "logo": "https://i.imgur.com/42aE0nm.jpeg",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/pe.m3u",
-        "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
+        "url": "https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8"
       },
       {
         "name": "Charapa TV (720p)",
@@ -169,6 +169,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/pe.m3u",
         "url": "https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8"
+      },
+      {
+        "name": "CNC Cajamarca (1080p)",
+        "logo": "https://i.imgur.com/l9OJjoT.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/pe.m3u",
+        "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8"
       },
       {
         "name": "CR Television (720p) [Not 24/7]",
@@ -1765,13 +1772,6 @@
         "url": "https://ott1.hdlatam.tv/live_abr/webtvTarapotoPe/playlist.m3u8"
       },
       {
-        "name": "24 | CNC CAJAMARCA |",
-        "logo": "https://raw.githubusercontent.com/jesaro15/iptv/main/images/CNC.jpg",
-        "group": "TV PERU",
-        "source": "https://raw.githubusercontent.com/jesaro15/iptv/refs/heads/main/play.m3u",
-        "url": "https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8"
-      },
-      {
         "name": "24.1 | CNC IQUITOS |",
         "logo": "https://i.imgur.com/5rja2ea.jpeg",
         "group": "TV PERU",
@@ -2463,6 +2463,13 @@
         "group": "TV PERU",
         "source": "https://raw.githubusercontent.com/jesaro15/iptv/refs/heads/main/play.m3u",
         "url": "https://7.innovatestream.pe:19360/tvcliente0026/tvcliente0026.m3u8"
+      },
+      {
+        "name": "165 | CASMA TV |",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "TV PERU",
+        "source": "https://raw.githubusercontent.com/jesaro15/iptv/refs/heads/main/play.m3u",
+        "url": "https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8"
       },
       {
         "name": "167 | ANDES TV SICUANI |",
