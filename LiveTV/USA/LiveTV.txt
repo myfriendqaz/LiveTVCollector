@@ -5381,11 +5381,6 @@ URL: http://s.rocketdns.info:8080/monstercable/Dq6jjknxCr/59881
 Logo: https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg
 Source: https://raw.githubusercontent.com/aceray50/iptv/refs/heads/main/tv.m3u
 --------------------------------------------------
-Name: Fight Network (Canada)
-URL: https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
-Logo: https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg
-Source: https://raw.githubusercontent.com/aceray50/iptv/refs/heads/main/tv.m3u
---------------------------------------------------
 Name: Hard Knocks (Canada)
 URL: https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8
 Logo: https://icon2.cleanpng.com/20180423/eyq/kisspng-television-antenna-computer-icons-aerials-tv-antenna-5add88e2c26080.2767419415244679387962.jpg
@@ -6564,6 +6559,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: History Hit (1080p)
 URL: https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 Logo: https://i.imgur.com/ulHoqlP.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Horizons Wild (1080p)
+URL: http://190.60.41.52:25000/play/a05m/index.m3u8
+Logo: https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: Ink Master
@@ -8979,6 +8979,11 @@ URL: https://tvsen7.aynascope.net/fx/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: FXX (1080p)
+URL: https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: Galxy TV (720p)
 URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230
 Logo: https://i.imgur.com/7gZlQDn.png
@@ -9960,6 +9965,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: AuroraTV (720p)
 URL: https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8
 Logo: https://i.imgur.com/g8Q1ASR.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: AVI (1080p)
+URL: http://190.60.41.52:25000/play/a05j/index.m3u8
+Logo: https://zplay.cl/LogosV2/AVI_NEW.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: AWE (720p)
@@ -11077,6 +11087,18 @@ Logo: https://i.imgur.com/26uv1ww.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 
+Group: General;Public
+Name: TVE Internacional America (720p)
+URL: https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
+Logo: https://i.ibb.co/RpKLCMvp/tve.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: TVE Internacional America HD (1080p) [Geo-blocked]
+URL: https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+Logo: https://i.ibb.co/RpKLCMvp/tve.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+
 Group: General;Religious
 Name: BX Inspire (720p)
 URL: https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
@@ -11143,6 +11165,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: Disney Junior (United States) (480p)
 URL: http://tvsen5.aynascope.net/disney/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Disney XD (United States) (1080p)
+URL: https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: FMH Kids (720p)
@@ -14545,6 +14572,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: CinePride (720p)
 URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 Logo: https://i.imgur.com/Y4Wgq8I.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: FYI (1080p)
+URL: https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
+Logo: https://i.imgur.com/PggQk7F.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: Global Fashion Channel (1080p)
@@ -18168,6 +18200,11 @@ URL: https://jmp2.uk/plu-5d8d180092e97a5e107638d3.m3u8
 Logo: https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: CineLatino (720p)
+URL: http://168.196.127.137:6001/play/a08o/index.m3u8
+Logo: https://i.imgur.com/2V0R0xT.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: Cinemax (United States) West (720p)
 URL: http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png
@@ -18251,6 +18288,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: IFC (1080p)
 URL: http://23.237.104.106:8080/USA_IFC/index.m3u8
 Logo: https://i.imgur.com/bQdkyF9.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Lifetime Movies (1080p)
+URL: https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+Logo: https://i.imgur.com/BWmqYTO.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: Made In Hollywood (720p)
@@ -26043,6 +26085,11 @@ URL: https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b7
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: Fight Network (1080p)
+URL: https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
+Logo: https://i.imgur.com/vlKPZHR.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: FITE 24/7 (1080p)
 URL: https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 Logo: https://i.imgur.com/ESV6qgH.png
@@ -26126,11 +26173,6 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: NFL Channel (720p)
 URL: https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 Logo: https://i.imgur.com/mPGtwAP.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: NFL Network (576p)
-URL: https://tvsen6.aynaott.com/nfl/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: NHL Network (1080p)
@@ -28567,16 +28609,6 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: TUDN (United States) (1080p) [Geo-blocked]
 URL: https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 Logo: https://i.imgur.com/oT5CAvd.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: TVE Internacional America (720p)
-URL: https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
-Logo: https://i.ibb.co/RpKLCMvp/tve.png
-Source: https://iptv-org.github.io/iptv/countries/us.m3u
---------------------------------------------------
-Name: TVE Internacional America HD (1080p) [Geo-blocked]
-URL: https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
-Logo: https://i.ibb.co/RpKLCMvp/tve.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: UniMas KFTR-DT (1080p) [Geo-blocked]
