@@ -912,6 +912,18 @@
     "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ICITele.ca.png"
   },
   {
+    "name": "BFM Grand Lille",
+    "type": "TV",
+    "url": "https://live-cdn-bfmtvlil-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMGrandLille.fr.png"
+  },
+  {
+    "name": "BFM Grand Littoral TV",
+    "type": "TV",
+    "url": "https://live-cdn-bfmtvgdl-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
+    "img": "https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/BFMGrandLittoral.fr.png"
+  },
+  {
     "name": "Das Erste",
     "type": "TV",
     "url": "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
@@ -3324,10 +3336,10 @@
     "img": "https://i.imgur.com/RwZ1hCN.png"
   },
   {
-    "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Sports\",DAZN 1 Portugal",
-    "type": "Sports",
-    "url": "http://50.7.120.34:8080/DAZN1/index.m3u8",
-    "img": "https://i.imgur.com/2Z2EmZF.png"
+    "name": "Disney Channel (Portugal) (1080p)",
+    "type": "Kids",
+    "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg"
   },
   {
     "name": "Eurosport 1 Portugal",
@@ -3382,12 +3394,6 @@
     "type": "Sports",
     "url": "http://znty.dyndns.org:5010/hls/sportv+.m3u8",
     "img": "https://i.imgur.com/R5FZEW6.png"
-  },
-  {
-    "name": "Disney Channel (Portugal) (1080p)",
-    "type": "Kids",
-    "url": "http://151.80.18.177:86/Disney_Channel_HD/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg"
   },
   {
     "name": "Kuriakos Kids (1080p)",
