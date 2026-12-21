@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21 01:22:23",
+  "date": "2026-12-21 10:23:03",
   "channels": {
     "Movies": [
       {
@@ -280,7 +280,7 @@
         "logo": "https://i.imgur.com/BWmqYTO.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
+        "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8"
       },
       {
         "name": "Made In Hollywood (720p)",
@@ -542,6 +542,13 @@
         "url": "https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8"
       },
       {
+        "name": "Showtime Showcase (480p)",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8"
+      },
+      {
         "name": "Sony Canal Novelas",
         "logo": "https://buddytv.netlify.app/img/no-logo.png",
         "group": "Movies",
@@ -563,7 +570,7 @@
         "url": "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8"
       },
       {
-        "name": "Starz (1080p)",
+        "name": "Starz (720p)",
         "logo": "https://i.imgur.com/N7oSm4d.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -577,11 +584,39 @@
         "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
       },
       {
+        "name": "Starz Edge (480p)",
+        "logo": "https://i.imgur.com/MvH3Cz2.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8"
+      },
+      {
+        "name": "Starz Encore (1080p)",
+        "logo": "https://i.imgur.com/5ieoKO1.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8"
+      },
+      {
         "name": "Starz Encore Spanish (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8"
+      },
+      {
+        "name": "Sundance TV (1080p) [Not 24/7]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8"
+      },
+      {
+        "name": "The Movie Channel (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8"
       },
       {
         "name": "Tribeca Channel (1080p) [Geo-blocked]",
@@ -1115,7 +1150,7 @@
         "logo": "https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8"
+        "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8"
       },
       {
         "name": "KSCE 38.1 (360p)",
@@ -2299,6 +2334,13 @@
         "url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8"
       },
       {
+        "name": "ESPN 2 (1080p)",
+        "logo": "https://i.imgur.com/00tsvjE.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
+      },
+      {
         "name": "ESPN 2 HD (720p)",
         "logo": "https://i.imgur.com/00tsvjE.png",
         "group": "Sports",
@@ -2306,11 +2348,11 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
       },
       {
-        "name": "ESPN (United States) (720p) [Geo-blocked]",
+        "name": "ESPN (United States) (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://212.5.144.156:8080/espn/index.m3u8"
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
       },
       {
         "name": "ESPN (United States) HD (720p)",
@@ -2325,6 +2367,13 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://168.228.194.242:48002/play/a0of/index.m3u8"
+      },
+      {
+        "name": "ESPNU (720p)",
+        "logo": "https://i.imgur.com/HiBrysh.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8"
       },
       {
         "name": "ESPNU HD (720p)",
@@ -2374,6 +2423,13 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "name": "Fox Sports 2 (1080p)",
+        "logo": "https://imgx.fubo.tv/station_logos/fs2_c.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
       },
       {
         "name": "FTF Sports (720p)",
@@ -2460,11 +2516,25 @@
         "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008"
       },
       {
+        "name": "NESN (1080p)",
+        "logo": "https://i.imgur.com/Lv1bUG5.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+      },
+      {
         "name": "NFL Channel (720p)",
         "logo": "https://i.imgur.com/mPGtwAP.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8"
+      },
+      {
+        "name": "NFL Network (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
       },
       {
         "name": "NHL Network (1080p)",
@@ -2688,7 +2758,7 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "name": "World Poker Tour (1080p)",
@@ -3614,6 +3684,13 @@
         "group": "Lifestyle",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8"
+      },
+      {
+        "name": "TLC (United States) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8"
       }
     ],
     "Music": [
@@ -4075,6 +4152,13 @@
         "url": "https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8"
       },
       {
+        "name": "HBO Comedy (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8"
+      },
+      {
         "name": "Humor Mill (1080p)",
         "logo": "https://i.imgur.com/e5W91v2.png",
         "group": "Comedy",
@@ -4343,6 +4427,13 @@
         "url": "https://44afb29d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRHJQaGlsX0hMUw/playlist.m3u8"
       },
       {
+        "name": "BET (United States) (720p)",
+        "logo": "https://i.imgur.com/copIbc9.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
+      },
+      {
         "name": "BET Classics Pluto TV",
         "logo": "https://images.pluto.tv/channels/60f85644a9493e0007a1f035/colorLogoPNG_1759339662769.png",
         "group": "Entertainment",
@@ -4546,11 +4637,11 @@
         "url": "http://23.237.104.27:8080/USA_FX/index.m3u8"
       },
       {
-        "name": "FXX (1080p)",
+        "name": "FXX (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
         "group": "Entertainment",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0"
+        "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8"
       },
       {
         "name": "Galxy TV (720p)",
@@ -5996,6 +6087,13 @@
         "url": "https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8"
       },
       {
+        "name": "Showtime 2 (480p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
+        "group": "Movies;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8"
+      },
+      {
         "name": "Star Trek: Deep Space Nine",
         "logo": "https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png",
         "group": "Movies;Series",
@@ -6103,11 +6201,11 @@
         "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8"
       },
       {
-        "name": "Disney Junior (United States) (720p) [Not 24/7]",
+        "name": "Disney Junior (United States) (576p) [Geo-blocked]",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9"
+        "url": "http://212.5.144.156/disneyjr/index.m3u8"
       },
       {
         "name": "Disney XD (United States) (720p)",
@@ -6201,11 +6299,11 @@
         "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8"
       },
       {
-        "name": "Nick Jr. (United States) (720p)",
+        "name": "Nick Jr. (United States) (1080p)",
         "logo": "https://i.imgur.com/KT4tdQs.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://212.5.144.156:8080/nickjr/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8"
       },
       {
         "name": "Nick Jr. Pluto TV (720p)",
@@ -7111,6 +7209,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8"
+      },
+      {
+        "name": "Fox (1080p)",
+        "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8"
       },
       {
         "name": "Fox KBSI (720p) [Not 24/7]",
@@ -9290,11 +9395,11 @@
     ],
     "Documentary": [
       {
-        "name": "American Heroes Channel (720p)",
+        "name": "American Heroes Channel (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
       },
       {
         "name": "Animal Planet (United States) (720p)",
@@ -9493,6 +9598,13 @@
         "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
       },
       {
+        "name": "Oxygen True Crime (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8"
+      },
+      {
         "name": "Pluto TV History",
         "logo": "https://i.imgur.com/XkQD5kM.png",
         "group": "Documentary",
@@ -9511,7 +9623,7 @@
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8"
       },
       {
         "name": "Reelz Famous & Infamous (1080p)",
@@ -9565,11 +9677,18 @@
         "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8"
       },
       {
-        "name": "Freeform (720p)",
+        "name": "Freeform (480p)",
         "logo": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
         "group": "Family",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
+      },
+      {
+        "name": "Hallmark Channel (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png",
+        "group": "Family",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://23.237.104.27:8080/USA_HALLMARK/index.m3u8"
       },
       {
         "name": "Positiv TV (1080p)",
@@ -10418,11 +10537,11 @@
         "url": "https://hls.botflix.tv/kids/index.m3u8"
       },
       {
-        "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
+        "name": "Cartoon Network (United States) (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
         "group": "Animation;Kids",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8"
       },
       {
         "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",

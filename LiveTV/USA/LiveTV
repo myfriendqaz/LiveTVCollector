@@ -236,7 +236,7 @@
   {
     "name": "Lifetime Movies (1080p)",
     "type": "Movies",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0",
+    "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8",
     "img": "https://i.imgur.com/BWmqYTO.png"
   },
   {
@@ -462,6 +462,12 @@
     "img": "https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg"
   },
   {
+    "name": "Showtime Showcase (480p)",
+    "type": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png"
+  },
+  {
     "name": "Sony Canal Novelas",
     "type": "Movies",
     "url": "https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8",
@@ -480,7 +486,7 @@
     "img": "https://i.imgur.com/XD1Tpet.png"
   },
   {
-    "name": "Starz (1080p)",
+    "name": "Starz (720p)",
     "type": "Movies",
     "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
     "img": "https://i.imgur.com/N7oSm4d.png"
@@ -492,10 +498,34 @@
     "img": "https://i.imgur.com/N7oSm4d.png"
   },
   {
+    "name": "Starz Edge (480p)",
+    "type": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
+    "img": "https://i.imgur.com/MvH3Cz2.png"
+  },
+  {
+    "name": "Starz Encore (1080p)",
+    "type": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
+    "img": "https://i.imgur.com/5ieoKO1.png"
+  },
+  {
     "name": "Starz Encore Spanish (720p)",
     "type": "Movies",
     "url": "http://168.228.44.241:9998/play/a0e1/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Starz_Encore_Espa%C3%B1ol_Logo_2022.svg/960px-Starz_Encore_Espa%C3%B1ol_Logo_2022.svg.png"
+  },
+  {
+    "name": "Sundance TV (1080p) [Not 24/7]",
+    "type": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png"
+  },
+  {
+    "name": "The Movie Channel (720p)",
+    "type": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png"
   },
   {
     "name": "Tribeca Channel (1080p) [Geo-blocked]",
@@ -950,7 +980,7 @@
   {
     "name": "Joel Osteen Network (1080p)",
     "type": "Religious",
-    "url": "https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8",
+    "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8",
     "img": "https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png"
   },
   {
@@ -1956,15 +1986,21 @@
     "img": "https://i.imgur.com/SFYhgrt.png"
   },
   {
+    "name": "ESPN 2 (1080p)",
+    "type": "Sports",
+    "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+    "img": "https://i.imgur.com/00tsvjE.png"
+  },
+  {
     "name": "ESPN 2 HD (720p)",
     "type": "Sports",
     "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
     "img": "https://i.imgur.com/00tsvjE.png"
   },
   {
-    "name": "ESPN (United States) (720p) [Geo-blocked]",
+    "name": "ESPN (United States) (1080p)",
     "type": "Sports",
-    "url": "http://212.5.144.156:8080/espn/index.m3u8",
+    "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png"
   },
   {
@@ -1978,6 +2014,12 @@
     "type": "Sports",
     "url": "http://168.228.194.242:48002/play/a0of/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png"
+  },
+  {
+    "name": "ESPNU (720p)",
+    "type": "Sports",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
+    "img": "https://i.imgur.com/HiBrysh.png"
   },
   {
     "name": "ESPNU HD (720p)",
@@ -2020,6 +2062,12 @@
     "type": "Sports",
     "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
     "img": "https://i.imgur.com/O9BapV9.png"
+  },
+  {
+    "name": "Fox Sports 2 (1080p)",
+    "type": "Sports",
+    "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
+    "img": "https://imgx.fubo.tv/station_logos/fs2_c.png"
   },
   {
     "name": "FTF Sports (720p)",
@@ -2094,10 +2142,22 @@
     "img": "https://i.imgur.com/EzNf2Yx.png"
   },
   {
+    "name": "NESN (1080p)",
+    "type": "Sports",
+    "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+    "img": "https://i.imgur.com/Lv1bUG5.png"
+  },
+  {
     "name": "NFL Channel (720p)",
     "type": "Sports",
     "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
     "img": "https://i.imgur.com/mPGtwAP.png"
+  },
+  {
+    "name": "NFL Network (1080p)",
+    "type": "Sports",
+    "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png"
   },
   {
     "name": "NHL Network (1080p)",
@@ -2288,7 +2348,7 @@
   {
     "name": "Willow Sports (1080p)",
     "type": "Sports",
-    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
+    "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
     "img": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png"
   },
   {
@@ -3078,6 +3138,12 @@
     "img": "https://i.imgur.com/4v93XUB.png"
   },
   {
+    "name": "TLC (United States) (1080p)",
+    "type": "Lifestyle",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png"
+  },
+  {
     "name": "30A Music (720p)",
     "type": "Music",
     "url": "https://30a-tv.com/music.m3u8",
@@ -3468,6 +3534,12 @@
     "img": "https://i.imgur.com/UCwjdtQ.png"
   },
   {
+    "name": "HBO Comedy (1080p)",
+    "type": "Comedy",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png"
+  },
+  {
     "name": "Humor Mill (1080p)",
     "type": "Comedy",
     "url": "https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8",
@@ -3696,6 +3768,12 @@
     "img": "https://i.imgur.com/Jj0wTFQ.png"
   },
   {
+    "name": "BET (United States) (720p)",
+    "type": "Entertainment",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8",
+    "img": "https://i.imgur.com/copIbc9.png"
+  },
+  {
     "name": "BET Classics Pluto TV",
     "type": "Entertainment",
     "url": "https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8",
@@ -3870,9 +3948,9 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png"
   },
   {
-    "name": "FXX (1080p)",
+    "name": "FXX (720p)",
     "type": "Entertainment",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
+    "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png"
   },
   {
@@ -5106,6 +5184,12 @@
     "img": "https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png"
   },
   {
+    "name": "Showtime 2 (480p)",
+    "type": "Movies;Series",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png"
+  },
+  {
     "name": "Star Trek: Deep Space Nine",
     "type": "Movies;Series",
     "url": "https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8",
@@ -5196,9 +5280,9 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png"
   },
   {
-    "name": "Disney Junior (United States) (720p) [Not 24/7]",
+    "name": "Disney Junior (United States) (576p) [Geo-blocked]",
     "type": "Kids",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
+    "url": "http://212.5.144.156/disneyjr/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png"
   },
   {
@@ -5280,9 +5364,9 @@
     "img": "https://i.imgur.com/PVt8OPN.png"
   },
   {
-    "name": "Nick Jr. (United States) (720p)",
+    "name": "Nick Jr. (United States) (1080p)",
     "type": "Kids",
-    "url": "http://212.5.144.156:8080/nickjr/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8",
     "img": "https://i.imgur.com/KT4tdQs.png"
   },
   {
@@ -6058,6 +6142,12 @@
     "type": "General",
     "url": "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8",
     "img": "https://i.imgur.com/nRiApdI.png"
+  },
+  {
+    "name": "Fox (1080p)",
+    "type": "General",
+    "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8",
+    "img": "https://imgx.fubo.tv/station_logos/fox_c.png"
   },
   {
     "name": "Fox KBSI (720p) [Not 24/7]",
@@ -7914,9 +8004,9 @@
     "img": "https://i.imgur.com/8s6aRwv.png"
   },
   {
-    "name": "American Heroes Channel (720p)",
+    "name": "American Heroes Channel (1080p)",
     "type": "Documentary",
-    "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png"
   },
   {
@@ -8088,6 +8178,12 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"
   },
   {
+    "name": "Oxygen True Crime (720p)",
+    "type": "Documentary",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png"
+  },
+  {
     "name": "Pluto TV History",
     "type": "Documentary",
     "url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
@@ -8102,7 +8198,7 @@
   {
     "name": "Reelz (720p)",
     "type": "Documentary",
-    "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png"
   },
   {
@@ -8148,10 +8244,16 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Freeform (720p)",
+    "name": "Freeform (480p)",
     "type": "Family",
-    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
     "img": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png"
+  },
+  {
+    "name": "Hallmark Channel (1080p)",
+    "type": "Family",
+    "url": "http://23.237.104.27:8080/USA_HALLMARK/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png"
   },
   {
     "name": "Positiv TV (1080p)",
@@ -8862,9 +8964,9 @@
     "img": "https://botflixkids.com/assets/img/bk-badge-160.webp"
   },
   {
-    "name": "Cartoon Network (United States) (720p) [Not 24/7;Geo-blocked]",
+    "name": "Cartoon Network (United States) (1080p)",
     "type": "Animation;Kids",
-    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
   },
   {
