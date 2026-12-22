@@ -1,12 +1,12 @@
 Group: Animation
-Name: ADN TV+ (720p)
-URL: https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-Logo: https://i.imgur.com/HQZQyWt.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Gong (1080p)
 URL: https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 Logo: https://i.imgur.com/lA9UFMG.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: ADN TV+ (720p)
+URL: https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+Logo: https://i.imgur.com/HQZQyWt.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Mangas (720p)
@@ -21,9 +21,9 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Animation;Kids
-Name: Detective Conan France (720p)
-URL: https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-Logo: https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512
+Name: Teletoon+ (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Mr Bean Animated FR (1080p)
@@ -31,26 +31,26 @@ URL: https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist
 Logo: https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
+Name: Detective Conan France (720p)
+URL: https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+Logo: https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
 Name: Pluto TV Retro Toons
 URL: https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
 Logo: https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Teletoon+ (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 
 Group: Auto
-Name: Automoto la chaine (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/ebf2uc7.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Motorvision+ (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/5cs5GkJ.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Automoto la chaine (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/ebf2uc7.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
@@ -62,12 +62,12 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Comedy
-Name: Comedy Central (France) (720p)
+Name: Comedy Central (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Comedy Central (France) HD (720p)
+Name: Comedy Central HD (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
@@ -112,24 +112,19 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Documentary
-Name: Canal+ Docs (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
-Logo: https://i.imgur.com/WFXhE8f.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Dossiers FBI
-URL: https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
-Logo: https://i.imgur.com/8Zx6dA7.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Francophonie24 (1080p)
 URL: https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
 Logo: https://i.imgur.com/uM1v1sd.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Histoire TV (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/hxuJXll.png
+Name: Canal+ Docs (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+Logo: https://i.imgur.com/WFXhE8f.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: NatureTime France (1080p)
+URL: https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+Logo: https://i.imgur.com/72JmyjM.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Into Crime (1080p)
@@ -137,14 +132,24 @@ URL: https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/pla
 Logo: https://i.imgur.com/43at4M2.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Documentary",Investigation Discovery (France)
+Name: Histoire TV (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/hxuJXll.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Pluto TV Histoire (720p)
+URL: https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
+Logo: https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Documentary",Investigation Discovery
 URL: http://192.99.186.30/stream/81/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: NatureTime France (1080p)
-URL: https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/72JmyjM.png
+Name: Dossiers FBI
+URL: https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
+Logo: https://i.imgur.com/8Zx6dA7.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Pluto TV Animaux
@@ -157,11 +162,6 @@ URL: https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8
 Logo: https://images.pluto.tv/channels/611e7811eb9daf000764cbfd/colorLogoPNG.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Pluto TV Histoire (720p)
-URL: https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
-Logo: https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 
 Group: Education
 Name: Animaux (720p)
@@ -171,39 +171,9 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Entertainment
-Name: 6ter (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/2nd5Cox.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: 13eme Rue (1080p)
-URL: http://92.5.166.217:3000/direct/1295685361
-Logo: https://i.imgur.com/k0DCMTL.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: AB1 (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/9C7UsOe.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: arte (France) (1080p)
+Name: arte (1080p)
 URL: http://5.180.164.197:8080/ARTEFR/index.m3u8
 Logo: https://i.imgur.com/ecXMjNl.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: C Star (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
-Logo: https://i.imgur.com/w4kAX1V.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Canal+ (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
-Logo: https://i.imgur.com/5HcyMnW.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Discovery Channel (France) (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Entertainment",M6 HD (1080p)
@@ -216,9 +186,69 @@ URL: https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playli
 Logo: https://i.imgur.com/7GVp3fW.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: MTV (France) (720p)
+Name: TF1 (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/QxHt9NC.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: W9 (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/reYeMuE.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: 13eme Rue (1080p)
+URL: http://92.5.166.217:3000/direct/1295685361
+Logo: https://i.imgur.com/k0DCMTL.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: C Star (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+Logo: https://i.imgur.com/w4kAX1V.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Canal+ (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+Logo: https://i.imgur.com/5HcyMnW.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Discovery Channel (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: 6ter (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/2nd5Cox.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: AB1 (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/9C7UsOe.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: MTV (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Turbo (720p)
+URL: https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
+Logo: https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoPNG.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Zee One French (720p)
+URL: https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: RTL9 (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/nFqjVNW.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: SciFi
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: MTV CLASSICS
@@ -246,39 +276,9 @@ URL: https://jmp2.uk/plu-699865ccac36b147e74619fe.m3u8
 Logo: https://images.pluto.tv/channels/699865ccac36b147e74619fe/colorLogoPNG_1779788356699.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: RTL9 (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/nFqjVNW.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: SciFi
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TF1 (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/QxHt9NC.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Turbo (720p)
-URL: https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
-Logo: https://images.pluto.tv/channels/66f55c3955567d0008ef9b68/colorLogoPNG.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: W9 (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/reYeMuE.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Y'a que la verite qui compte
 URL: https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 Logo: https://i.imgur.com/MDHN2Vc.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Zee One French (720p)
-URL: https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
@@ -290,26 +290,6 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: General
-Name: Alpe d'Huez TV (720p) [Not 24/7]
-URL: https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
-Logo: https://i.imgur.com/090tCQ5.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Antenne Reunion (720p) [Not 24/7]
-URL: https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
-Logo: https://i.imgur.com/EPIMMaB.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="General",BFM Alsace (1080p)
-URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
-Logo: https://i.imgur.com/iRsbEpg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Brionnais TV (720p)
-URL: https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
-Logo: https://i.imgur.com/y94bhqX.jpg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Cannes Lerins TV (1080p)
 URL: https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 Logo: https://i.imgur.com/atlgnum.png
@@ -323,11 +303,6 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 Name: France 3 (1080p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: France 3 Cote d'Azur (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/9/9c/France_3_Cote_d%27Azur_-_Logo_2018.svg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: France 3 Lorraine (1080p)
@@ -345,9 +320,44 @@ URL: https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 Logo: https://i.imgur.com/a8RuRUQ.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Moselle TV (720p) [Not 24/7]
-URL: https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
-Logo: https://i.imgur.com/hrm5QnU.png
+Name: T18 (1080p)
+URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TMC (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TV Alsace (1080p)
+URL: https://tvs.kasumay.international/hls/radioalsace.m3u8
+Logo: https://academie.kasumay.international/ico/radioalsace.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TV Mulhouse (1080p)
+URL: https://tvs.kasumay.international/hls/radiomulhouse.m3u8
+Logo: https://academie.kasumay.international/ico/radiomulhouse.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="General",BFM Alsace (1080p)
+URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8?end=END&start=LIVE
+Logo: https://i.imgur.com/iRsbEpg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TV Monaco (1080p)
+URL: https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Brionnais TV (720p)
+URL: https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
+Logo: https://i.imgur.com/y94bhqX.jpg
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: France 3 Cote d'Azur (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/9/9c/France_3_Cote_d%27Azur_-_Logo_2018.svg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: NOVO19 (720p)
@@ -360,31 +370,6 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/p
 Logo: https://i.imgur.com/ily4bEm.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Puissance TV
-URL: https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
-Logo: https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: T18 (1080p)
-URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Tebeo TV (576i)
-URL: https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
-Logo: https://i.imgur.com/WdZWBEd.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TeleGohelle
-URL: https://videas.agglo-lenslievin.fr/index.m3u8
-Logo: https://i.imgur.com/Oa3Pwbf.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TMC (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: TV3V (720p)
 URL: https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 Logo: https://i.ibb.co/X2yd0zL/logo-tv3v.jpg
@@ -395,24 +380,44 @@ URL: https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.liv
 Logo: https://i.imgur.com/WmRbudc.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
+Name: viaTelePaese (720p)
+URL: https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
+Logo: https://i.imgur.com/TLZsAKK.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Tebeo TV (576i)
+URL: https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
+Logo: https://i.imgur.com/WdZWBEd.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
 Name: TV7 Colmar (576p)
 URL: https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 Logo: https://i.imgur.com/kSdGi43.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TV Alsace (1080p)
-URL: https://tvs.kasumay.international/hls/radioalsace.m3u8
-Logo: https://academie.kasumay.international/ico/radioalsace.png
+Name: Puissance TV
+URL: https://event.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u8
+Logo: https://pbs.twimg.com/profile_images/1274572654016675842/A6v8Qo_X_400x400.jpg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TV Monaco (1080p)
-URL: https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png
+Name: TeleGohelle
+URL: https://videas.agglo-lenslievin.fr/index.m3u8
+Logo: https://i.imgur.com/Oa3Pwbf.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TV Mulhouse (1080p)
-URL: https://tvs.kasumay.international/hls/radiomulhouse.m3u8
-Logo: https://academie.kasumay.international/ico/radiomulhouse.png
+Name: Alpe d'Huez TV (720p) [Not 24/7]
+URL: https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
+Logo: https://i.imgur.com/090tCQ5.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Antenne Reunion (720p) [Not 24/7]
+URL: https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01
+Logo: https://i.imgur.com/EPIMMaB.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Moselle TV (720p) [Not 24/7]
+URL: https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
+Logo: https://i.imgur.com/hrm5QnU.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: ViaOccitanie (540p) [Not 24/7]
@@ -420,29 +425,14 @@ URL: https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
 Logo: https://i.imgur.com/NzuKt1R.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: viaTelePaese (720p)
-URL: https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
-Logo: https://i.imgur.com/TLZsAKK.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 
 Group: Kids
-Name: Boomerang (France) HD (720p)
-URL: http://41.205.93.154/BOOMERANG/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Caillou
-URL: https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
-Logo: https://i.imgur.com/RgKaoe4.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Canal J (1080p)
 URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Disney Jr. (France) (1080p)
+Name: Disney Jr. (1080p)
 URL: http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
@@ -457,7 +447,17 @@ URL: http://99.27.51.147:8080/Gulli/index.m3u8
 Logo: https://i.imgur.com/kqYssbW.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Nickelodeon (France) (720p)
+Name: TiJi (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+Logo: https://i.imgur.com/ZjsfAGb.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Boomerang HD (720p)
+URL: http://41.205.93.154/BOOMERANG/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Nickelodeon (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/E84jnP8.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
@@ -467,7 +467,7 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.li
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Nicktoons (France) (720p)
+Name: Nicktoons (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
@@ -475,11 +475,6 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 Name: Pluto TV Kids Classics FR (720p)
 URL: https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
 Logo: https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Pluto TV Super Kids
-URL: https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
-Logo: https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Pluto TV Teen FR (720p)
@@ -492,9 +487,14 @@ URL: https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
 Logo: https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TiJi (France) (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
-Logo: https://i.imgur.com/ZjsfAGb.png
+Name: Caillou
+URL: https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+Logo: https://i.imgur.com/RgKaoe4.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Pluto TV Super Kids
+URL: https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
+Logo: https://images.pluto.tv/channels/652557d93fd33c000802f995/colorLogoPNG_1733440546104.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
@@ -523,14 +523,14 @@ URL: https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7d
 Logo: https://i.ibb.co/fVGJyCC8/w512.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: HANDICAP TV
-URL: https://srv.webtvmanager.fr:3697/stream/play.m3u8
-Logo: https://i.imgur.com/vXbAeD0.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Monte Carlo Digital Television (1080p)
 URL: https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 Logo: https://i.imgur.com/99h8F1y.jpeg
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: HANDICAP TV
+URL: https://srv.webtvmanager.fr:3697/stream/play.m3u8
+Logo: https://i.imgur.com/vXbAeD0.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: TV5Monde Style
@@ -547,14 +547,79 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Movies
-Name: Action (540p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/Zv9VsVq.png
+Name: Cine+ Classic (1080p)
+URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+Logo: https://i.imgur.com/y2zeLS3.jpeg
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Sony One Favoris (1080p)
+URL: https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+Logo: https://i.imgur.com/RO4AM4b.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Sony One Hits Action (1080p)
+URL: https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+Logo: https://i.imgur.com/pXsZEsR.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Sony One Hits Comedie (1080p)
+URL: https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+Logo: https://i.imgur.com/8sHuxxS.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TF1 Series Films (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/4CJIDKQ.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Canal+ Box Office (1080p)
 URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 Logo: https://i.imgur.com/RPZFpcH.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Cine+ Emotion (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+Logo: https://i.imgur.com/upYjPvc.jpeg
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Cine+ Frisson (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+Logo: https://i.imgur.com/MwFtbnR.jpeg
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TCM Cinema (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+Logo: https://i.imgur.com/fT4XxM6.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Cine Nanar (1080p)
+URL: https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+Logo: https://i.imgur.com/YnUZd3W.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Cine Western (1080p)
+URL: https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+Logo: https://i.imgur.com/tteOFkL.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Emotion L (1080p)
+URL: https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+Logo: https://i.imgur.com/MP34aaj.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: ScreamIN (1080p)
+URL: https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+Logo: https://i.imgur.com/tGmKbil.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Action (540p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/Zv9VsVq.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Warner TV
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Cine 666 by Pluto TV
@@ -587,11 +652,6 @@ URL: https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
 Logo: https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Cine Nanar (1080p)
-URL: https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/YnUZd3W.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Cine Retro by Pluto TV
 URL: https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8
 Logo: https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png
@@ -612,69 +672,9 @@ URL: https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
 Logo: https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Cine Western (France) (1080p)
-URL: https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-Logo: https://i.imgur.com/tteOFkL.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Cine Western by Pluto TV
 URL: https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 Logo: https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Cine+ Classic (1080p)
-URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-Logo: https://i.imgur.com/y2zeLS3.jpeg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Cine+ Emotion (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
-Logo: https://i.imgur.com/upYjPvc.jpeg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Cine+ Frisson (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
-Logo: https://i.imgur.com/MwFtbnR.jpeg
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Emotion L (1080p)
-URL: https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
-Logo: https://i.imgur.com/MP34aaj.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: ScreamIN (1080p)
-URL: https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
-Logo: https://i.imgur.com/tGmKbil.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Sony One Favoris (1080p)
-URL: https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
-Logo: https://i.imgur.com/RO4AM4b.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Sony One Hits Action (1080p)
-URL: https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
-Logo: https://i.imgur.com/pXsZEsR.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Sony One Hits Comedie (1080p)
-URL: https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-Logo: https://i.imgur.com/8sHuxxS.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TCM Cinema (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-Logo: https://i.imgur.com/fT4XxM6.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TF1 Series Films (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/4CJIDKQ.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Warner TV (France)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
@@ -686,59 +686,9 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Music
-Name: Air Connect TV (576p)
-URL: https://tv.airconnectradio.com/live.m3u8
-Logo: https://airconnectradio.com/img/ac-grand-rouge.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Clubbing TV France
-URL: https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-Logo: https://i.imgur.com/MyiA92q.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: DBM TV (1080p)
-URL: https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
-Logo: https://i.imgur.com/ab6p2SW.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Littoral FM TV (720p)
-URL: https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
-Logo: https://i.imgur.com/DCZKAQ1.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: M6 Music (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-Logo: https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: MCM Pop
-URL: http://176.65.153.78:8201/play/a070/index.m3u8
-Logo: https://i.imgur.com/j31lBL7.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: MCM Top (France) (1080p)
-URL: http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
-Logo: https://i.imgur.com/EVtWQLd.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Melody (720p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/9GVyQ6x.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Mezzo (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
-Logo: https://i.imgur.com/auNdGeW.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: NRJ Hits
-URL: https://test.946985.filegear-sg.me/proxy/a23981548880f405
-Logo: https://i.imgur.com/2xDVwOh.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: P2M TV (720p)
-URL: https://vdo2.pro-fhi.net:3207/stream/play.m3u8
-Logo: https://i.imgur.com/TrecSeG.png
+Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Brazuca (1090p)
+URL: https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
+Logo: https://i.imgur.com/DFBocPu.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Qwest TV Jazz & Beyond (1080p)
@@ -746,29 +696,44 @@ URL: https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwe
 Logo: https://i.imgur.com/89yWH5L.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Africa (1080p)
-URL: https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
-Logo: https://i.imgur.com/kPUkoS7.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Afrikora (1080p)
-URL: https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
-Logo: https://i.imgur.com/CQDdnhp.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ayiti (1080p)
-URL: https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
-Logo: https://i.imgur.com/KkJ6fet.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Brazuca (1090p)
-URL: https://channels.trace.plus/Traceprod/BRAZIL_sd/index.m3u8
-Logo: https://i.imgur.com/DFBocPu.png
+Name: Trace Urban (1080p)
+URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+Logo: https://i.imgur.com/DLIbUMx.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Trace Brazuca HD (1080p)
 URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8
 Logo: https://i.imgur.com/DFBocPu.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: DBM TV (1080p)
+URL: https://dbmtv.vedge.infomaniak.com/livecast/dbmtv/playlist.m3u8
+Logo: https://i.imgur.com/ab6p2SW.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: M6 Music (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
+Logo: https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Mezzo (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
+Logo: https://i.imgur.com/auNdGeW.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: MCM Top (1080p)
+URL: http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+Logo: https://i.imgur.com/EVtWQLd.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Africa (1080p)
+URL: https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+Logo: https://i.imgur.com/kPUkoS7.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Ayiti (1080p)
+URL: https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
+Logo: https://i.imgur.com/KkJ6fet.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Caribbean (1080p)
@@ -811,9 +776,9 @@ URL: https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
 Logo: https://i.imgur.com/Rguekcp.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Trace Urban (1080p)
-URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/DLIbUMx.png
+Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Afrikora (1080p)
+URL: https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
+Logo: https://i.imgur.com/CQDdnhp.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Urban HD (1080p)
@@ -824,6 +789,41 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 Name: like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Music",Trace Vanilla Islands (1080p)
 URL: https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8
 Logo: https://i.imgur.com/ngF58fe.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Littoral FM TV (720p)
+URL: https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
+Logo: https://i.imgur.com/DCZKAQ1.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Melody (720p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/9GVyQ6x.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: P2M TV (720p)
+URL: https://vdo2.pro-fhi.net:3207/stream/play.m3u8
+Logo: https://i.imgur.com/TrecSeG.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Air Connect TV (576p)
+URL: https://tv.airconnectradio.com/live.m3u8
+Logo: https://airconnectradio.com/img/ac-grand-rouge.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: MCM Pop
+URL: http://176.65.153.78:8201/play/a070/index.m3u8
+Logo: https://i.imgur.com/j31lBL7.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: NRJ Hits
+URL: https://test.946985.filegear-sg.me/proxy/a23981548880f405
+Logo: https://i.imgur.com/2xDVwOh.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Clubbing TV France
+URL: https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
+Logo: https://i.imgur.com/MyiA92q.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: TZiK [Not 24/7]
@@ -855,9 +855,44 @@ URL: https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b7
 Logo: https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News",BFM Cote d'Azur (1080p)
-URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
-Logo: https://i.imgur.com/iiVFvIw.png
+Name: BFM TV (1080p)
+URL: https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/YJCcczD.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: CNews (1080p)
+URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
+Logo: https://i.imgur.com/sSNhk2g.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: CNEWS PRIME (1080p)
+URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+Logo: https://www.cnews.fr/themes/cnews/img/cnews-prime.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Europe 1 TV (1080p)
+URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
+Logo: https://i.ibb.co/rGqB5FcH/Europe1-TV.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: France 24 (1080p)
+URL: https://freem3u.xyz/api/live/play.m3u8?vid=10007
+Logo: https://i.imgur.com/u8N6uoj.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: LCI (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/DED8EXs.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: LCI HD (1080p)
+URL: http://151.80.18.177:86/LCI_HD/index.m3u8
+Logo: https://i.imgur.com/DED8EXs.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TV5Monde Info (1080p)
+URL: http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0
+Logo: https://i.imgur.com/AJx5Fy2.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News",BFM DICI Alpes du Sud (1080p)
@@ -890,14 +925,14 @@ URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?en
 Logo: https://i.imgur.com/h7t0l6q.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
+Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News",BFM Cote d'Azur (1080p)
+URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE
+Logo: https://i.imgur.com/iiVFvIw.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
 Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News",BFM Normandie (1080p)
 URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8?end=END&start=LIVE
 Logo: https://i.imgur.com/WWWQ44G.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: BFM TV (1080p)
-URL: https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/YJCcczD.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/108.0.0.0 Safari/537.36" group-title="News",BFM Var (1080p)
@@ -905,29 +940,9 @@ URL: https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?end=EN
 Logo: https://i.imgur.com/vp1oVj3.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: CNews (1080p)
-URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-dm.m3u8
-Logo: https://i.imgur.com/sSNhk2g.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: CNEWS PRIME (1080p)
-URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
-Logo: https://www.cnews.fr/themes/cnews/img/cnews-prime.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Euronews French (720p)
 URL: https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 Logo: https://i.imgur.com/8t9mdg9.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Europe 1 TV (1080p)
-URL: https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
-Logo: https://i.ibb.co/rGqB5FcH/Europe1-TV.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: France 24 (1080p)
-URL: https://freem3u.xyz/api/live/play.m3u8?vid=10007
-Logo: https://i.imgur.com/u8N6uoj.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Franceinfo (720p)
@@ -935,24 +950,9 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/play
 Logo: https://i.imgur.com/eITXz6A.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: LCI (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/DED8EXs.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: LCI HD (1080p)
-URL: http://151.80.18.177:86/LCI_HD/index.m3u8
-Logo: https://i.imgur.com/DED8EXs.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: RT France (1080p) [Geo-blocked]
 URL: https://rt-fra.rttv.com/dvr/rtfrance/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RT-France-logo.svg/960px-RT-France-logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TV5Monde Info (1080p)
-URL: http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0
-Logo: https://i.imgur.com/AJx5Fy2.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
@@ -985,14 +985,14 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Religious
-Name: BTL TV (Netherlands) (1080p)
-URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Evandis Gospel TV (1080p)
 URL: https://evandis.streamakaci.tv/str_evandis_evandis/str_evandis_multi/playlist.m3u8
 Logo: https://i.imgur.com/v8TiqhH.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: BTL TV (1080p)
+URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: KTO (404p) [Not 24/7]
@@ -1009,9 +1009,29 @@ Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Series
-Name: Alerte a Malibu
-URL: https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
-Logo: https://i.imgur.com/hBiB6uk.png
+Name: Sony One Blacklist (1080p)
+URL: https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+Logo: https://i.imgur.com/uJC8rXr.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Novelas TV (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+Logo: https://i.imgur.com/HZw19jM.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Planete+ Crime (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+Logo: https://i.imgur.com/xGGBbun.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Frequence Novelas (1080p)
+URL: https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+Logo: https://i.imgur.com/fEjNAps.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Pluto TV Dating (720p)
+URL: https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
+Logo: https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Crime District (540p)
@@ -1019,9 +1039,14 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/p
 Logo: https://i.imgur.com/WQJ6Lbk.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Frequence Novelas (1080p)
-URL: https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
-Logo: https://i.imgur.com/fEjNAps.png
+Name: Walker Texas Ranger
+URL: https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+Logo: https://i.imgur.com/0N7EhuD.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Alerte a Malibu
+URL: https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
+Logo: https://i.imgur.com/hBiB6uk.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Helene et les garcons
@@ -1059,24 +1084,9 @@ URL: https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 Logo: https://i.imgur.com/I1w7rFb.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Novelas TV (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
-Logo: https://i.imgur.com/HZw19jM.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Planete+ Crime (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
-Logo: https://i.imgur.com/xGGBbun.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Pluto TV Brigade Criminelle
 URL: https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8
 Logo: https://images.pluto.tv/channels/684bf01df7d8b74b625b7dd1/colorLogoPNG_1753890939606.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Pluto TV Dating (720p)
-URL: https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
-Logo: https://images.pluto.tv/channels/682318568e6c0f2f6c6e0038/colorLogoPNG_1750772750435.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Pluto TV Polar
@@ -1094,11 +1104,6 @@ URL: https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
 Logo: https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Sony One Blacklist (1080p)
-URL: https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
-Logo: https://i.imgur.com/uJC8rXr.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Tout le monde deteste Chris
 URL: https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
 Logo: https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png
@@ -1109,26 +1114,11 @@ URL: https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 Logo: https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Walker Texas Ranger
-URL: https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
-Logo: https://i.imgur.com/0N7EhuD.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 
 Group: Sports
-Name: beIN Sports 1 France (1080p)
-URL: http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-Logo: https://i.imgur.com/Vtk2cGI.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: beIN Sports 2 France
-URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-Logo: https://i.imgur.com/vUJZSvs.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Canal+ Foot (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png
+Name: Trace Sport Stars (1080p)
+URL: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+Logo: https://i.imgur.com/FabFP5A.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Equidia (1080p)
@@ -1146,24 +1136,14 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/play
 Logo: https://i.imgur.com/f56dHgR.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: FIFA+ French (720p)
-URL: https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: Kozoom TV (1080p)
-URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
-Logo: https://i.imgur.com/M1Ee79b.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: like Gecko) Chrome/133.0.0.0 Safari/537.36" group-title="Sports",L'Equipe (1080p)
 URL: https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 Logo: https://i.imgur.com/t35zhM9.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: MGG TV
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/TFXXcIB.png
+Name: Canal+ Foot (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: RMC Sport 1 (1080p)
@@ -1171,26 +1151,56 @@ URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 Logo: https://i.imgur.com/NsFTG7u.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Trace Sport Stars (1080p)
-URL: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/FabFP5A.png
+Name: beIN Sports 1 France (1080p)
+URL: http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+Logo: https://i.imgur.com/Vtk2cGI.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Kozoom TV (1080p)
+URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+Logo: https://i.imgur.com/M1Ee79b.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: FIFA+ French (720p)
+URL: https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: MGG TV
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/TFXXcIB.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: beIN Sports 2 France
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+Logo: https://i.imgur.com/vUJZSvs.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
 Group: Undefined
-Name: Generations TV (576p)
-URL: https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
-Logo: https://i.imgur.com/NgBrDMe.png
+Name: RMC Decouverte (1080p)
+URL: https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: ILTV (720p)
-URL: https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
-Logo: https://i.imgur.com/fVhrJHK.png
+Name: RMC Story (1080p)
+URL: https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: MDL (720p)
-URL: http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
-Logo: https://i.imgur.com/REN30bx.png
+Name: TFX (1080p)
+URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/d91GcVf.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: ViaMatele (1080p)
+URL: https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
+Logo: https://i.imgur.com/XVCV9rj.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: Sud1ere (1080p)
+URL: https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
+Logo: https://i.imgur.com/kBlGH1K.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Piwi+ (1080p)
@@ -1213,14 +1223,19 @@ URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 Logo: https://i.imgur.com/FVDTJxW.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: RMC Decouverte (1080p)
-URL: https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png
+Name: TV5 Monde (1080p)
+URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: RMC Story (1080p)
-URL: https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png
+Name: ILTV (720p)
+URL: https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
+Logo: https://i.imgur.com/fVhrJHK.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: MDL (720p)
+URL: http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
+Logo: https://i.imgur.com/REN30bx.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Serie Club (720p)
@@ -1228,39 +1243,14 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playl
 Logo: https://i.imgur.com/V8wRRg5.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: Sud1ere (1080p)
-URL: https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
-Logo: https://i.imgur.com/kBlGH1K.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy (France)
-URL: http://99.27.51.147:8080/SYFY/index.m3u8
-Logo: https://i.imgur.com/gUOXdjv.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Teva (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/kDW0hN5.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TFX (1080p)
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/d91GcVf.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TiVi5 Monde [Geo-blocked]
-URL: https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
-Logo: https://i.imgur.com/fVVKpmk.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
 Name: Toute l'Histoire (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/xRfyQYn.png
-Source: https://iptv-org.github.io/iptv/countries/fr.m3u
---------------------------------------------------
-Name: TV5 Monde (1080p)
-URL: http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_TV5_Monde_-_2021.svg/960px-Logo_TV5_Monde_-_2021.svg.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: TV78 (720p)
@@ -1273,7 +1263,7 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playli
 Logo: https://i.imgur.com/O8W4yhn.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: TVR (France) (720p)
+Name: TVR (720p)
 URL: https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8
 Logo: https://www.tvr.bzh/favicon-1024.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
@@ -1283,14 +1273,24 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist
 Logo: https://i.imgur.com/WjjlqbP.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
-Name: ViaMatele (1080p)
-URL: https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
-Logo: https://i.imgur.com/XVCV9rj.png
+Name: Generations TV (576p)
+URL: https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8
+Logo: https://i.imgur.com/NgBrDMe.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",Syfy
+URL: http://99.27.51.147:8080/SYFY/index.m3u8
+Logo: https://i.imgur.com/gUOXdjv.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 Name: Vosges TV (576p) [Not 24/7]
 URL: https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
 Logo: https://i.imgur.com/7y7ancc.png
+Source: https://iptv-org.github.io/iptv/countries/fr.m3u
+--------------------------------------------------
+Name: TiVi5 Monde [Geo-blocked]
+URL: https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
+Logo: https://i.imgur.com/fVVKpmk.png
 Source: https://iptv-org.github.io/iptv/countries/fr.m3u
 --------------------------------------------------
 
