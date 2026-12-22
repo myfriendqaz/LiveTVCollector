@@ -1031,12 +1031,12 @@ Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
 
 Group: Entertainment
-Name: AXN White (United States) Portugal (576p)
+Name: AXN White Portugal (576p)
 URL: http://188.115.15.121:8000/play/a01u
 Logo: https://i.imgur.com/47IKxmt.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Entertainment",Star Channel (Portugal)
+Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Entertainment",Star Channel
 URL: http://znty.dyndns.org:5010/hls/fox.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
@@ -1063,6 +1063,16 @@ Group: General
 Name: Porto Canal (720p)
 URL: https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 Logo: https://i.imgur.com/DwziwMY.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TVI (720p)
+URL: https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
+Logo: https://i.imgur.com/H9AZgJq.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: V+ TVI (720p)
+URL: https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+Logo: https://i.imgur.com/HHHCHCT.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 Name: RTP 1 (720p) [Not 24/7]
@@ -1098,16 +1108,6 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 Name: SIC (1080p) [Geo-blocked]
 URL: https://sic.live.impresa.pt/sic.m3u8
 Logo: https://i.imgur.com/SPMqiDG.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TVI (720p)
-URL: https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-Logo: https://i.imgur.com/H9AZgJq.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: V+ TVI (720p)
-URL: https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
-Logo: https://i.imgur.com/HHHCHCT.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
@@ -1434,7 +1434,7 @@ Source: https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/M3UPT.m3u
 --------------------------------------------------
 
 Group: Kids
-Name: Disney Channel (Portugal) (1080p)
+Name: Disney Channel (1080p)
 URL: http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
@@ -1448,19 +1448,24 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
 Group: Lifestyle
-Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Lifestyle",Star Crime (Portugal)
+Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Lifestyle",Star Crime
 URL: http://znty.dyndns.org:5010/hls/foxcrime.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Lifestyle",Star Life (Portugal)
+Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Lifestyle",Star Life
 URL: http://znty.dyndns.org:5010/hls/foxlife.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
 Group: Movies
-Name: AXN (Portugal) (1080p)
+Name: Kuriakos Cine (1080p)
+URL: https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
+Logo: https://i.imgur.com/CZViCwB.jpg
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: AXN (1080p)
 URL: http://188.115.15.121:8000/play/a02z
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
@@ -1470,11 +1475,6 @@ URL: http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 Logo: https://i.imgur.com/tJQckal.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
-Name: Kuriakos Cine (1080p)
-URL: https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
-Logo: https://i.imgur.com/CZViCwB.jpg
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
 Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Movies",Star Movies
 URL: http://znty.dyndns.org:5010/hls/foxm.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png
@@ -1482,19 +1482,14 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
 Group: Music
+Name: MCM Top (1080p)
+URL: http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+Logo: https://i.imgur.com/EVtWQLd.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
 Name: Kuriakos Music (1080p)
 URL: http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8
 Logo: https://i.imgur.com/Zl40NYi.jpg
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: MCM Pop
-URL: http://176.65.153.78:8201/play/a070/index.m3u8
-Logo: https://i.imgur.com/j31lBL7.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: MCM Top (France) (1080p)
-URL: http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
-Logo: https://i.imgur.com/EVtWQLd.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 Name: NPC Radio e TV (720p)
@@ -1502,8 +1497,18 @@ URL: https://stmv5.samcast.com.br/nasciparacantartv/nasciparacantartv/playlist.m
 Logo: https://i.imgur.com/mw1lYWE.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
+Name: MCM Pop
+URL: http://176.65.153.78:8201/play/a070/index.m3u8
+Logo: https://i.imgur.com/j31lBL7.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
 
 Group: News
+Name: Trailers UK (1080p)
+URL: https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
+Logo: https://i.imgur.com/RwZ1hCN.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
 Name: CNN Portugal (720p)
 URL: https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 Logo: https://i.imgur.com/bc6tYVZ.png
@@ -1517,11 +1522,6 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 Name: RTP Noticias SD (504p) [Not 24/7]
 URL: https://streaming-live.rtp.pt/livetvhlsDVR/rtpndvr.smil/playlist.m3u8
 Logo: https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: Trailers UK (1080p)
-URL: https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
-Logo: https://i.imgur.com/RwZ1hCN.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
@@ -1580,19 +1580,49 @@ URL: https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8
 Logo: https://i.ibb.co/HGfTJwt/ADBTV.jpg
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
-Name: Angel TV Portuguese (720p)
-URL: https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
-Logo: https://i.imgur.com/qKLEGU7.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: KTO (404p) [Not 24/7]
-URL: https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8
-Logo: https://i.imgur.com/EY6TsdV.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
 Name: Kuriakos TV (1080p)
 URL: https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
 Logo: https://i.imgur.com/xdAW0D5.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana 1 (1080p)
+URL: https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
+Logo: https://i.imgur.com/6jNqpTP.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana 2 (1080p)
+URL: https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
+Logo: https://i.imgur.com/VYNjVov.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana Brasil (1080p)
+URL: https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
+Logo: https://i.imgur.com/AFb712e.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana English (1080p)
+URL: https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
+Logo: https://i.imgur.com/I66IkCw.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana Espanhol (1080p)
+URL: https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
+Logo: https://i.imgur.com/sUlrSwP.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: TV Mana Russkiy (1080p)
+URL: https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
+Logo: https://i.imgur.com/fACHqmY.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: Way TV (1080p)
+URL: https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
+Logo: https://i.ibb.co/gdpvKpS/cropped-Asset-1.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
+Name: Angel TV Portuguese (720p)
+URL: https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
+Logo: https://i.imgur.com/qKLEGU7.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 Name: Mana Church Online (1080p) [Not 24/7]
@@ -1630,39 +1660,9 @@ URL: https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
 Logo: https://i.imgur.com/PZhdHvf.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
-Name: TV Mana 1 (1080p)
-URL: https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/playlist.m3u8
-Logo: https://i.imgur.com/6jNqpTP.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TV Mana 2 (1080p)
-URL: https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-Logo: https://i.imgur.com/VYNjVov.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TV Mana Brasil (1080p)
-URL: https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
-Logo: https://i.imgur.com/AFb712e.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TV Mana English (1080p)
-URL: https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-Logo: https://i.imgur.com/I66IkCw.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TV Mana Espanhol (1080p)
-URL: https://w1.manasat.com/tvmana-espanol/smil:tvmana-espanol.smil/playlist.m3u8
-Logo: https://i.imgur.com/sUlrSwP.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: TV Mana Russkiy (1080p)
-URL: https://w1.manasat.com/tvmana-leste/smil:tvmana-leste.smil/playlist.m3u8
-Logo: https://i.imgur.com/fACHqmY.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: Way TV (1080p)
-URL: https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
-Logo: https://i.ibb.co/gdpvKpS/cropped-Asset-1.png
+Name: KTO (404p) [Not 24/7]
+URL: https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8
+Logo: https://i.imgur.com/EY6TsdV.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
@@ -2101,6 +2101,11 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 
 Group: Sports
+Name: FIFA+ Portuguese (720p)
+URL: https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
+Source: https://iptv-org.github.io/iptv/countries/pt.m3u
+--------------------------------------------------
 Name: Eurosport 1 Portugal
 URL: http://185.228.163.146:8000/play/a03z/index.m3u8
 Logo: https://i.imgur.com/olQJgm7.png
@@ -2109,11 +2114,6 @@ Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 Name: Eurosport 2 Portugal
 URL: http://185.228.163.146:8000/play/a048/index.m3u8
 Logo: https://i.imgur.com/f56dHgR.png
-Source: https://iptv-org.github.io/iptv/countries/pt.m3u
---------------------------------------------------
-Name: FIFA+ Portuguese (720p)
-URL: https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png
 Source: https://iptv-org.github.io/iptv/countries/pt.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="Sports",Sport TV1
