@@ -86,7 +86,7 @@ URL: https://cdn-live.dltv.ac.th/dltv15.m3u8
 Logo: https://i.imgur.com/onJi2b6.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: ETV (Thailand) (1080p)
+Name: ETV (1080p)
 URL: http://150.95.66.20:1935/live/livestream/playlist.m3u8
 Logo: https://i.imgur.com/HTnQGcs.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
@@ -103,9 +103,9 @@ URL: https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Good Idea TV (720p) [Not 24/7]
-URL: http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
-Logo: https://i.imgur.com/ETgVyTy.png
+Name: MONO 29 (576p)
+URL: https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: Maya Channel
@@ -113,36 +113,31 @@ URL: http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u
 Logo: https://i.imgur.com/UropueN.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: MONO 29 (576p)
-URL: https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
 Name: World Entertainment TV 42
 URL: http://3bb.engatetv.com:25461/hstn/line/147
 Logo: https://i.imgur.com/03bcq49.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-
-Group: General
-Name: 3HD (576p)
-URL: https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
-Logo: https://i.imgur.com/YRiulCU.png
+Name: Good Idea TV (720p) [Not 24/7]
+URL: http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
+Logo: https://i.imgur.com/ETgVyTy.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Channel 5 (Thailand) (1080p)
+
+Group: General
+Name: NAT TV (1080p)
+URL: https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8
+Logo: https://i.imgur.com/a7tNaD5.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Channel 5 (1080p)
 URL: https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
 Logo: https://i.imgur.com/wOIaqg7.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Channel 7 (Thailand) (1080p)
+Name: Channel 7 (1080p)
 URL: https://lb1-live-mv.v2h-cdn.com/hls/ffac/gohg/gohg.m3u8
 Logo: https://i.imgur.com/SBCIwek.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Channel 8 (Thailand) (576p)
-URL: https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
-Logo: https://i.imgur.com/P3c5jAu.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: Charoen Cable 37 TV (1080p)
@@ -150,19 +145,14 @@ URL: http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
 Logo: https://www.cabletv.co.th/wp-content/uploads/2023/01/Artboard-3.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Dopa Channel
-URL: http://dopachannel.truegse.com/live/dopatv03.m3u8
-Logo: https://i.imgur.com/Z9vxti4.png
+Name: NBT 2 HD (1080p)
+URL: https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
+Logo: https://i.imgur.com/IJh6SHb.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: GMM 25 (720p)
-URL: https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8
-Logo: https://i.imgur.com/uARba6N.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Halal TV
-URL: https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8
-Logo: https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png
+Name: Vipa TV (1080p)
+URL: https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8
+Logo: https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Vipa%20TV.jpg
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: Mangorn (720p)
@@ -170,24 +160,9 @@ URL: http://49.0.87.24:1936/HDDragon/Dragon/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: MCOT HD (576p)
-URL: https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8
-Logo: https://i.imgur.com/ejPxGmU.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: NAT TV (1080p)
-URL: https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8
-Logo: https://i.imgur.com/a7tNaD5.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: NBT 2 HD (1080p)
-URL: https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
-Logo: https://i.imgur.com/IJh6SHb.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: NBT TV Chiang Mai
-URL: https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8
-Logo: https://i.imgur.com/u0Zv1yb.png
+Name: GMM 25 (720p)
+URL: https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8
+Logo: https://i.imgur.com/uARba6N.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: One 31 (720p)
@@ -195,9 +170,34 @@ URL: https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
 Logo: https://i.imgur.com/HXFNbuc.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Vipa TV (1080p)
-URL: https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8
-Logo: https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Vipa%20TV.jpg
+Name: 3HD (576p)
+URL: https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
+Logo: https://i.imgur.com/YRiulCU.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Channel 8 (576p)
+URL: https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
+Logo: https://i.imgur.com/P3c5jAu.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: MCOT HD (576p)
+URL: https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8
+Logo: https://i.imgur.com/ejPxGmU.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Dopa Channel
+URL: http://dopachannel.truegse.com/live/dopatv03.m3u8
+Logo: https://i.imgur.com/Z9vxti4.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Halal TV
+URL: https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8
+Logo: https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: NBT TV Chiang Mai
+URL: https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8
+Logo: https://i.imgur.com/u0Zv1yb.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 
@@ -300,6 +300,11 @@ URL: https://lb1-live-mv.v2h-cdn.com/hls/ffda/jkn18/jkn18.m3u8
 Logo: https://i.imgur.com/m4nPR2L.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
+Name: Top News (720p)
+URL: https://live.topnews.co.th/hls/topnews_a_720.m3u8
+Logo: https://i.imgur.com/tRFnV9M.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
 Name: Nation TV (576p)
 URL: https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
 Logo: https://i.imgur.com/h3TY38F.png
@@ -308,11 +313,6 @@ Source: https://iptv-org.github.io/iptv/countries/th.m3u
 Name: News1 (576p)
 URL: https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Top News (720p)
-URL: https://live.topnews.co.th/hls/topnews_a_720.m3u8
-Logo: https://i.imgur.com/tRFnV9M.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 
@@ -409,14 +409,14 @@ Source: https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u
 --------------------------------------------------
 
 Group: Religious
+Name: BTL TV (1080p)
+URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
 Name: Boonniyom TV (720p)
 URL: https://live.x2.co.th/live/bntv.m3u8
 Logo: https://i.imgur.com/KvdFCD5.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: BTL TV (Netherlands) (1080p)
-URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: TV Muslim Thailand
@@ -573,21 +573,6 @@ Source: https://raw.githubusercontent.com/kupjta/iptv/refs/heads/main/kupjtv.m3u
 --------------------------------------------------
 
 Group: Undefined
-Name: Baan Baan TV 73
-URL: https://vdo.plathong.net/live8794/live8794/playlist.m3u8
-Logo: https://i.imgur.com/JGLy1Pm.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Cool Channel
-URL: https://live-iptv.cool-channel.com/cool/live-720P.m3u8
-Logo: https://i.imgur.com/MU4E0A7.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Lanthung TV (576p)
-URL: https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
 Name: New TM (1080p)
 URL: https://vdo.plathong.net/flash7253/flash7253/playlist.m3u8
 Logo: https://i.imgur.com/BYEtAN5.png
@@ -598,14 +583,19 @@ URL: https://cdn-th-vip.livestreaming.in.th/policetv/policetv/playlist.m3u8
 Logo: https://i.imgur.com/GhboFGt.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Rama Channel
-URL: https://ramach.ddns.net/live/ramalive/index.m3u8
-Logo: https://i.imgur.com/pnbzE2V.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
 Name: SBB TV (1080p)
 URL: https://cdn-th-vip2.livestreaming.in.th/watsanghathan/watsanghathan/playlist.m3u8
 Logo: https://i.imgur.com/B1tyK1Z.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: White Channel (1080p)
+URL: http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
+Logo: https://i.imgur.com/Chx0AV9.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Workpoint TV (1080p)
+URL: https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
+Logo: https://i.imgur.com/zq6Xshf.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: SBT TV (720p)
@@ -623,24 +613,9 @@ URL: https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
 Logo: https://i.imgur.com/6AGKP0A.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Thai Chaiyo
-URL: https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
-Logo: https://i.imgur.com/uOfb3y1.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Thai PBS (576p)
-URL: https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
-Logo: https://i.imgur.com/CwalZjr.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Thaiban 83 (576p)
-URL: https://lb1-live-mv.v2h-cdn.com/hls/ffcd/thaibaan/thaibaan.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://iptv-org.github.io/iptv/countries/th.m3u
---------------------------------------------------
-Name: Thairath TV (576p)
-URL: https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
-Logo: https://i.imgur.com/qIorZoy.png
+Name: Zabb Channel (720p)
+URL: https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8
+Logo: https://i.imgur.com/4TMtUjW.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: TNN16 (720p)
@@ -653,24 +628,49 @@ URL: https://lb1-live-mv.v2h-cdn.com/hls/ffca/mifainp/mifainp.m3u8
 Logo: https://i.imgur.com/O6Xre1O.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
+Name: Lanthung TV (576p)
+URL: https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8
+Logo: https://buddytv.netlify.app/img/no-logo.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Thai PBS (576p)
+URL: https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8
+Logo: https://i.imgur.com/CwalZjr.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Thairath TV (576p)
+URL: https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
+Logo: https://i.imgur.com/qIorZoy.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
 Name: Umm TV (576p)
 URL: https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
 Logo: https://i.imgur.com/5AV0JpL.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: White Channel (1080p)
-URL: http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
-Logo: https://i.imgur.com/Chx0AV9.png
+Name: Thaiban 83 (576p)
+URL: https://lb1-live-mv.v2h-cdn.com/hls/ffcd/thaibaan/thaibaan.m3u8
+Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Workpoint TV (1080p)
-URL: https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
-Logo: https://i.imgur.com/zq6Xshf.png
+Name: Baan Baan TV 73
+URL: https://vdo.plathong.net/live8794/live8794/playlist.m3u8
+Logo: https://i.imgur.com/JGLy1Pm.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
-Name: Zabb Channel (720p)
-URL: https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8
-Logo: https://i.imgur.com/4TMtUjW.png
+Name: Cool Channel
+URL: https://live-iptv.cool-channel.com/cool/live-720P.m3u8
+Logo: https://i.imgur.com/MU4E0A7.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Rama Channel
+URL: https://ramach.ddns.net/live/ramalive/index.m3u8
+Logo: https://i.imgur.com/pnbzE2V.png
+Source: https://iptv-org.github.io/iptv/countries/th.m3u
+--------------------------------------------------
+Name: Thai Chaiyo
+URL: https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
+Logo: https://i.imgur.com/uOfb3y1.png
 Source: https://iptv-org.github.io/iptv/countries/th.m3u
 --------------------------------------------------
 Name: Zee Nung (1080p) [Geo-blocked]
