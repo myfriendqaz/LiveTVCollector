@@ -91,26 +91,6 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
 Group: Entertainment
-Name: Daily Drama Channel
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/KwiMqHN.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Eretz Nehederet
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
-Logo: https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Comedy 2
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Comedy
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Reality Channel
 URL: https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 Logo: https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png
@@ -121,31 +101,36 @@ URL: https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee
 Logo: https://static.g-cdn.app/streams/vacation-channel-il-hd.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
+Name: Daily Drama Channel
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/KwiMqHN.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
 Name: Vamos
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 Logo: https://antifriz.tv/storage/images/channel_logos/111d3098412cb6a5441bd9357cd16802.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
+Name: Eretz Nehederet
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
+Logo: https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Comedy
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Comedy 2
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
 
 Group: General
-Name: Channel 24 (Israel)
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/WLs67QI.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Hala TV (1080p) [Not 24/7]
-URL: https://stream.panet.com/edge/halaTV/playlist.m3u8
-Logo: https://i.imgur.com/028M4Ew.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Kan 11 (1080p)
 URL: https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Keshet 12
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/fY3eakc.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: Now 14 (1080p)
@@ -153,7 +138,7 @@ URL: https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.
 Logo: https://i.imgur.com/Iq2Kb69.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: One (Israel) (1080p)
+Name: One (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/hYrP2P0.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
@@ -161,6 +146,21 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 Name: Viva Istanbul (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8
 Logo: https://cdn.epg.one/img2/88006.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Keshet 12
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/fY3eakc.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Channel 24
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/WLs67QI.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Hala TV (1080p) [Not 24/7]
+URL: https://stream.panet.com/edge/halaTV/playlist.m3u8
+Logo: https://i.imgur.com/028M4Ew.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -934,24 +934,9 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: Kids
-Name: A+ Kids
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
-Logo: https://imgur.com/ZUVvwC0.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Arutz HaKochavim
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Arutz HaYeladim (720p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/n1KusFW.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FOMO
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
-Logo: https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: Junior (720p)
@@ -959,14 +944,19 @@ URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playl
 Logo: https://i.imgur.com/w8fYTnw.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
+Name: A+ Kids
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
+Logo: https://imgur.com/ZUVvwC0.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FOMO
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
+Logo: https://www.kidstv.co.il/wp-content/uploads/2024/07/fomo-logo-1024x576.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
 Name: Logi
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
 Logo: https://www.kidstv.co.il/wp-content/uploads/2024/07/logi-logo-1024x1024.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Pele
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-Logo: https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: Yalduti
@@ -982,6 +972,16 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 Name: Yoyo
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 Logo: https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Pele
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
+Logo: https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Arutz HaKochavim
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -1415,9 +1415,34 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: Movies
+Name: FreeTV Movies Feel Good
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+Logo: https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
 Name: FreeTV Movies 10 Stars
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 Logo: https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Movies Family
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Movies Romantic
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Movies Drama
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Movies Horror
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: FreeTV Movies Action
@@ -1430,34 +1455,9 @@ URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/liv
 Logo: https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: FreeTV Movies Drama
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Movies Family
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Movies Feel Good
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
-Logo: https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Movies Horror
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: FreeTV Movies Israeli
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
 Logo: https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Movies Romantic
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: FreeTV Movies Thriller
@@ -1467,14 +1467,14 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
 Group: Music
-Name: Karaoke Channel
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
-Logo: https://www.karaoketv.co.il/images/logo.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Music IL (720p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/tTVOc31.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Karaoke Channel
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
+Logo: https://www.karaoketv.co.il/images/logo.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -1521,7 +1521,7 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: News
-Name: Channel 9 (Israel) (1080p)
+Name: Channel 9 (1080p)
 URL: https://contact.gostreaming.tv/Con-11/index.m3u8
 Logo: https://i.imgur.com/pttM3KQ.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
@@ -6491,24 +6491,24 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: Religious
-Name: Angel TV Hebrew (720p)
-URL: https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
-Logo: https://i.imgur.com/qKLEGU7.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Hidabroot (1080p)
 URL: https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
 Logo: https://i.imgur.com/CTH4Hu2.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: Kabbalah for the People Israel (504p) [Not 24/7]
-URL: https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-Logo: https://i.imgur.com/VxAHOgr.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Shelanu.TV (720p)
 URL: https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
 Logo: https://i.imgur.com/UVz2Ojq.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Angel TV Hebrew (720p)
+URL: https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
+Logo: https://i.imgur.com/qKLEGU7.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Kabbalah for the People Israel (504p) [Not 24/7]
+URL: https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
+Logo: https://i.imgur.com/VxAHOgr.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -6545,9 +6545,9 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: Series
-Name: FreeTV Series Global
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp
+Name: Viva Telenovelas (1080p)
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+Logo: https://static.g-cdn.app/streams/viva-il.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 Name: Savri Maranan
@@ -6555,9 +6555,9 @@ URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playli
 Logo: https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: Viva Telenovelas (1080p)
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
-Logo: https://static.g-cdn.app/streams/viva-il.png
+Name: FreeTV Series Global
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -6587,11 +6587,6 @@ URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.li
 Logo: https://i.imgur.com/Msfhpqd.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: 5Sport
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-Logo: https://i.imgur.com/dRVsB89.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: 5Stars (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/IQtAKIa.png
@@ -6600,6 +6595,11 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 Name: One 2 (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/JQLhYEs.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: 5Sport
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+Logo: https://i.imgur.com/dRVsB89.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
@@ -6913,16 +6913,6 @@ Source: https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/C
 --------------------------------------------------
 
 Group: Undefined
-Name: Arutz HaTeva
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/teva1_729511e58c.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: Baby
-URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543
-Logo: https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: Channel 16 (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
 Logo: https://ch16israel.vod.immergo.tv/ch16israel/uploaded/bfbd4781-67a7-437e-8f7e-898a5cbc4ab4.png
@@ -6938,26 +6928,6 @@ URL: https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.l
 Logo: https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
-Name: FreeTV Doco
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/doco_921225597b.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Drama
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/drama_dd8e1de178.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Food
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/food_ce2f05de9f.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
-Name: FreeTV Music
-URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
-Logo: https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp
-Source: https://iptv-org.github.io/iptv/countries/il.m3u
---------------------------------------------------
 Name: One Doco (1080p)
 URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
 Logo: https://images.open-epg.com/18748370.png
@@ -6971,6 +6941,36 @@ Source: https://iptv-org.github.io/iptv/countries/il.m3u
 Name: The Israeli Network (540p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/wOsArb9.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Baby
+URL: https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543
+Logo: https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: Arutz HaTeva
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/teva1_729511e58c.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Drama
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/drama_dd8e1de178.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Doco
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/doco_921225597b.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Food
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/food_ce2f05de9f.webp
+Source: https://iptv-org.github.io/iptv/countries/il.m3u
+--------------------------------------------------
+Name: FreeTV Music
+URL: https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
+Logo: https://cms.freetv.tv/uploads/freetvmusic_b9f76bbef8.webp
 Source: https://iptv-org.github.io/iptv/countries/il.m3u
 --------------------------------------------------
 
