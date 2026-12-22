@@ -4583,14 +4583,14 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
 Group: Education
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Education",Dens Knowledge [Geo-blocked]
-URL: https://op-group1-swiftservehd-1.dens.tv/h/h236/index.m3u8
-Logo: https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1701335417_tvchannels_v1.jpg
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: Rinjani TV
 URL: https://rinjanitv.cloud/hls/tvkabel.m3u8
 Logo: https://lombokindustries.com/assunnah/zone/img/rinjanitv.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Education",Dens Knowledge [Geo-blocked]
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h236/index.m3u8
+Logo: https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1701335417_tvchannels_v1.jpg
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 
@@ -5458,14 +5458,49 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 --------------------------------------------------
 
 Group: General
-Name: AFBTV Kupang (1080p) [Not 24/7]
-URL: https://afbtv.siar.us/live/afbtv.m3u8
-Logo: https://i.postimg.cc/bJpyzPbB/afbtv.png
+Name: Garuda TV (1080p)
+URL: https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
+Logo: https://i.imgur.com/sXsAcZ3.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: AKTV (1080p) [Not 24/7]
-URL: https://akativi.siar.us/live/akativi.m3u8
-Logo: https://i.imgur.com/DUY5WXf.png
+Name: GTV HD (1080p)
+URL: http://202.150.172.59/GTVHD/index.m3u8
+Logo: https://i.imgur.com/jjuKnYs.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Indosiar HD (1080p)
+URL: http://202.150.172.59/Indosiar/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Magna Channel (1080p)
+URL: http://202.150.172.59/MagnaChannel/index.m3u8
+Logo: https://i.imgur.com/tfJo0SO.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: RCTI HD (1080p)
+URL: http://202.150.172.59/RCTIHD/index.m3u8
+Logo: https://i.imgur.com/iLFx8ia.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI HD (1080p)
+URL: http://202.150.172.59/TVRI/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI North Sulawesi (1080p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI North Sumatra (1080p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI West Papua (1080p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Astro Blitar TV (720p)
@@ -5478,54 +5513,9 @@ URL: http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8
 Logo: https://i.imgur.com/P3whqna.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: Batam TV (480p) [Not 24/7]
-URL: http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
-Logo: https://i.imgur.com/lo7YXnW.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Celebes TV [Not 24/7]
-URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/8/81/Logo_Celebes_TV_2020.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: dTVi
-URL: https://e.siar.us/live/dtvi.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_DTVI.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: Efarina TV (720p)
 URL: https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
 Logo: https://i.imgur.com/iYTimXh.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: FTV (Taiwan) (720p) [Not 24/7]
-URL: http://seb.sason.top/ptv/ftv.php?id=ms
-Logo: https://i.imgur.com/q8ahtbT.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Garuda TV (1080p)
-URL: https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
-Logo: https://i.imgur.com/sXsAcZ3.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: GTV (Indonesia) HD (1080p)
-URL: http://202.150.172.59/GTVHD/index.m3u8
-Logo: https://i.imgur.com/jjuKnYs.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Indosiar HD (1080p)
-URL: http://202.150.172.59/Indosiar/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Jambi TV
-URL: https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
-Logo: https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Jek TV (720p) [Not 24/7]
-URL: http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
-Logo: https://i.imgur.com/wh75d1f.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Jogja Istimewa TV (720p)
@@ -5538,9 +5528,59 @@ URL: http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
 Logo: https://i.imgur.com/mIDWIQk.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: JTV Madura (480p) [Not 24/7]
-URL: http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8
-Logo: https://i.imgur.com/mIDWIQk.png
+Name: KTV (720p)
+URL: https://flv.intechmedia.net/live/ch118.m3u8
+Logo: https://i.imgur.com/j3wtaDc.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Aceh (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Central Java (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI South Kalimantan (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI East Kalimantan (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Lampung (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI West Nusa Tenggara (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI West Sulawesi (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Central Sulawesi (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI West Sumatra (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Yogyakarta (720p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: JTV Malang (480p)
@@ -5548,59 +5588,9 @@ URL: http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
 Logo: https://i.imgur.com/mIDWIQk.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: Kilisuci TV
-URL: https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: KTV (Indonesia) (720p)
-URL: https://flv.intechmedia.net/live/ch118.m3u8
-Logo: https://i.imgur.com/j3wtaDc.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Magna Channel (1080p)
-URL: http://202.150.172.59/MagnaChannel/index.m3u8
-Logo: https://i.imgur.com/tfJo0SO.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: MGSTV (360p) [Not 24/7]
-URL: https://mgstv.siar.us/live/mgstv.m3u8
-Logo: https://i.imgur.com/MYU7dsZ.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: Moji (480p)
 URL: https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 Logo: https://i.imgur.com/mM9zapJ.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Padang TV (720p) [Not 24/7]
-URL: http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
-Logo: https://i.imgur.com/EL2BfxY.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: RBTV Jogja (1080p) [Not 24/7]
-URL: https://official.rbtvjogja.tv/live/mychannel.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/3/31/RBTV_Jogjakarta.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: RCTI HD (1080p)
-URL: http://202.150.172.59/RCTIHD/index.m3u8
-Logo: https://i.imgur.com/iLFx8ia.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: SCTV
-URL: http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
-Logo: https://i.imgur.com/EMmOvnQ.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="General",TVRI (480p) [Geo-blocked]
-URL: https://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Aceh (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: TVRI Bali (480p)
@@ -5618,98 +5608,8 @@ URL: https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI Central Java (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Central Kalimantan (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Central Sulawesi (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI East Kalimantan (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI East Nusa Tenggara (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: TVRI Gorontalo (480p)
 URL: https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI HD (1080p)
-URL: http://202.150.172.59/TVRI/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Jakarta (576i) [Not 24/7]
-URL: https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Jambi (720p) [Not 24/7]
-URL: https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Lampung (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Maluku (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI North Sulawesi (1080p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI North Sumatra (1080p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Papua (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Riau (720p) [Not 24/7]
-URL: https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI South Kalimantan (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI South Sulawesi (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI South Sumatra (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: TVRI Southeast Sulawesi (480p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
@@ -5723,28 +5623,128 @@ URL: https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI West Nusa Tenggara (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
+Name: TVRI Central Kalimantan (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI West Papua (1080p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
+Name: TVRI Maluku (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI West Sulawesi (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
+Name: TVRI East Nusa Tenggara (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI West Sumatra (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
+Name: TVRI Papua (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: TVRI Yogyakarta (720p)
-URL: https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
+Name: TVRI South Sulawesi (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Southeast Sulawesi (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI South Sumatra (480p)
+URL: https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: dTVi
+URL: https://e.siar.us/live/dtvi.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_DTVI.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Jambi TV
+URL: https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+Logo: https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Kilisuci TV
+URL: https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/e/e4/Kilisuci_TV_NEW_LOGO_2016.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: SCTV
+URL: http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
+Logo: https://i.imgur.com/EMmOvnQ.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: AFBTV Kupang (1080p) [Not 24/7]
+URL: https://afbtv.siar.us/live/afbtv.m3u8
+Logo: https://i.postimg.cc/bJpyzPbB/afbtv.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: AKTV (1080p) [Not 24/7]
+URL: https://akativi.siar.us/live/akativi.m3u8
+Logo: https://i.imgur.com/DUY5WXf.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: RBTV Jogja (1080p) [Not 24/7]
+URL: https://official.rbtvjogja.tv/live/mychannel.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/3/31/RBTV_Jogjakarta.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Jek TV (720p) [Not 24/7]
+URL: http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
+Logo: https://i.imgur.com/wh75d1f.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Padang TV (720p) [Not 24/7]
+URL: http://122.248.43.242:1935/PADANGTV/_definst_/myStream/playlist.m3u8
+Logo: https://i.imgur.com/EL2BfxY.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Jambi (720p) [Not 24/7]
+URL: https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Riau (720p) [Not 24/7]
+URL: https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: FTV (720p) [Not 24/7]
+URL: http://seb.sason.top/ptv/ftv.php?id=ms
+Logo: https://i.imgur.com/q8ahtbT.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: TVRI Jakarta (576i) [Not 24/7]
+URL: https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Batam TV (480p) [Not 24/7]
+URL: http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
+Logo: https://i.imgur.com/lo7YXnW.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: JTV Madura (480p) [Not 24/7]
+URL: http://122.248.43.242:1935/JTVMADURA/_definst_/myStream/playlist.m3u8
+Logo: https://i.imgur.com/mIDWIQk.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: MGSTV (360p) [Not 24/7]
+URL: https://mgstv.siar.us/live/mgstv.m3u8
+Logo: https://i.imgur.com/MYU7dsZ.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Celebes TV [Not 24/7]
+URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/8/81/Logo_Celebes_TV_2020.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="General",TVRI (480p) [Geo-blocked]
+URL: https://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
@@ -6055,7 +6055,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.p
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 03. INDOSIAR 2
-URL: https://astatv.karaa.web.id/api/s/1053.m3u8
+URL: http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34327
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6074,8 +6074,18 @@ URL: https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w26855752598_b
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
+Name: 04. TRANS TV 2
+URL: http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
 Name: 10. TRANS 7 1
 URL: https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8
+Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg
+Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
+Name: 10. TRANS 7 2
+URL: http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -8551,9 +8561,9 @@ URL: http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/index.m3u8
 Logo: https://i.imgur.com/J5QNqJ0.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: Kids TV
-URL: http://origin5.mediacdn.ru/live/kidstv/index.m3u8
-Logo: https://i.imgur.com/B5YiUIP.png
+Name: VTV HD (1080p)
+URL: http://202.150.172.59/VTVHD/index.m3u8
+Logo: https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: My Kidz (720p)
@@ -8566,9 +8576,9 @@ URL: http://103.165.207.108:8000/play/a00v/index.m3u8
 Logo: https://i.imgur.com/E84jnP8.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: VTV (Indonesia) HD (1080p)
-URL: http://202.150.172.59/VTVHD/index.m3u8
-Logo: https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png
+Name: Kids TV
+URL: http://origin5.mediacdn.ru/live/kidstv/index.m3u8
+Logo: https://i.imgur.com/B5YiUIP.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 
@@ -13208,6 +13218,11 @@ URL: https://dsgtq5sngxkde.cloudfront.net/idx/index.m3u8
 Logo: https://i.imgur.com/1zcrM6F.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
+Name: Indosiar
+URL: https://astatv.karaa.web.id/api/s/1053.m3u8
+Logo: https://i.imgur.com/CJajHRL.png
+Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
+--------------------------------------------------
 Name: iNews
 URL: https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 Logo: https://i.imgur.com/cNj0zNL.png
@@ -13810,14 +13825,14 @@ URL: https://xtdslboppkkv-pull.bpmedialive.com/live/beritasatu/abr.m3u8
 Logo: https://i.postimg.cc/6pycF7Vx/300px-IDTV.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
+Name: BTV (1080p)
+URL: https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
 Name: BN Channel (720p)
 URL: https://flv.intechmedia.net/live/ch112.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: BTV (Indonesia) (1080p)
-URL: https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="News",Kompas TV [Geo-blocked]
@@ -18231,9 +18246,14 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 --------------------------------------------------
 
 Group: Religious
-Name: Ahsan TV
-URL: https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
-Logo: https://i.imgur.com/dZdUbYd.png
+Name: Naajiya TV (720p)
+URL: https://www.naajiyatv.com/live/livestream.m3u8
+Logo: https://i.postimg.cc/Z5YTHPV8/KUbqm-Lq-Rx-Y-70-Ilj-LU4uyerh-Qz-PZ66-DVYoqm-BNDAT7-TSfk-G3-Fu015-Lxv-Ss-Esma6-VD3r-NYu0-Yw-s900-c-k-c0x00ffffff-no-r.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Nabawi TV (720p)
+URL: http://202.150.161.117:8000/play/NabawiTV
+Logo: https://i.imgur.com/O8WONFB.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Angel TV Indonesia (720p)
@@ -18246,29 +18266,24 @@ URL: https://tvstreamcast.com/tawaftv.m3u8
 Logo: https://static.promediateknologi.id/promedia/network/1167/desktop/images/logo.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: Fajar TV (720p) [Not 24/7]
-URL: http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
-Logo: https://i.imgur.com/mkuXxRK.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: I Am Channel (576p)
 URL: https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
 Logo: https://i.imgur.com/Gg6OcGT.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
+Name: Ahsan TV
+URL: https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+Logo: https://i.imgur.com/dZdUbYd.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Fajar TV (720p) [Not 24/7]
+URL: http://122.248.43.242:1935/FAJARTV/_definst_/myStream/playlist.m3u8
+Logo: https://i.imgur.com/mkuXxRK.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
 Name: MGI TV (720p) [Geo-blocked]
 URL: https://tv.rodja.live/tasik/ngrp:mgitv_all/playlist.m3u8
 Logo: https://i.imgur.com/xrNtabe.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Naajiya TV (720p)
-URL: https://www.naajiyatv.com/live/livestream.m3u8
-Logo: https://i.postimg.cc/Z5YTHPV8/KUbqm-Lq-Rx-Y-70-Ilj-LU4uyerh-Qz-PZ66-DVYoqm-BNDAT7-TSfk-G3-Fu015-Lxv-Ss-Esma6-VD3r-NYu0-Yw-s900-c-k-c0x00ffffff-no-r.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Nabawi TV (720p)
-URL: http://202.150.161.117:8000/play/NabawiTV
-Logo: https://i.imgur.com/O8WONFB.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 
@@ -26465,49 +26480,24 @@ URL: https://hgmtv.com:2020/hls/asthalive/asthalive.m3u8
 Logo: https://asthatv.com/wp-content/uploads/2026/02/Logo-Astha.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
+Name: RRI Net (1080p)
+URL: https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/RRI_NET_2023.svg/960px-RRI_NET_2023.svg.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: USM TV (1080p)
+URL: https://play.fsa-stream.my.id/hls/siaran.m3u8
+Logo: https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
 Name: Atambua TV (720p)
 URL: http://122.248.43.242:1935/ATAMBUATV/_definst_/myStream/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/7/72/Atambua_TV.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Channel Jowo [Geo-blocked]
-URL: https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8
-Logo: https://i.imgur.com/fksxiaS.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Davika TV (480p)
-URL: https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/6/60/Logo_Davika_TV.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Jak TV [Geo-blocked]
-URL: https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8
-Logo: https://i.imgur.com/xyLLLOi.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: Matrix TV Yogyakarta (720p)
 URL: https://stream.matrixtv.id/hls/0/stream.m3u8
 Logo: https://stream.matrixtv.id/logo
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: PKTV (480p)
-URL: https://streaming.id18.tunnel.my.id/hls/stream.m3u8
-Logo: https://i.imgur.com/mldv8Sf.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Puja TV Aceh (1080p) [Not 24/7]
-URL: https://pujatv.siar.us/live/pujatv.m3u8
-Logo: https://i.imgur.com/0TqABCL.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Radar Lampung TV (480p)
-URL: https://www.streaming.radartv.co.id/hls/test.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: RRI Net (1080p)
-URL: https://private-streaming.rri.go.id/memfs/6f77c7b5-feb2-4935-9f89-e7e9fca0a54a_output_0.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/RRI_NET_2023.svg/960px-RRI_NET_2023.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Salam TV (720p)
@@ -26520,24 +26510,9 @@ URL: https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 Logo: https://i.imgur.com/4rTNT8F.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: Selaparang TV (720p) [Not 24/7]
-URL: https://selaparangtv.siar.us/live/selaparangtv.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Simpang5 TV (360p) [Not 24/7]
-URL: http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/d/dc/Simpang5_TV.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: SMTV (720p)
 URL: https://e.siar.us/live/smtv.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/id/6/6e/Logo_SMTV_Sumedang.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: Sriwijaya TV (720p) [Not 24/7]
-URL: https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Stara TV Bojonegoro (720p)
@@ -26545,9 +26520,19 @@ URL: https://bojonegoro.staratv.id/hls/stream.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: STV (Indonesia) (720p) [Not 24/7]
-URL: http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
-Logo: https://i.imgur.com/EIrXgT8.png
+Name: Davika TV (480p)
+URL: https://5bf7b725107e5.streamlock.net/davika/davika/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/6/60/Logo_Davika_TV.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: PKTV (480p)
+URL: https://streaming.id18.tunnel.my.id/hls/stream.m3u8
+Logo: https://i.imgur.com/mldv8Sf.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Radar Lampung TV (480p)
+URL: https://www.streaming.radartv.co.id/hls/test.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/4/42/Logo_RadarTV_Lampung.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: Tegar TV Lampung (480p)
@@ -26555,19 +26540,49 @@ URL: http://wms.klikhost.com:1935/tegartv/tegartv/playlist.m3u8
 Logo: https://i.imgur.com/0Vp3f2J.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",tvOne [Geo-blocked]
-URL: https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
 Name: U Channel
 URL: https://srs.u-channel.tv/live/uchannel-tv.m3u8
 Logo: https://i.imgur.com/qxkb0cy.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
-Name: USM TV (1080p)
-URL: https://play.fsa-stream.my.id/hls/siaran.m3u8
-Logo: https://usmtv.id/wp-content/uploads/2024/01/logo-large-1.png
+Name: Puja TV Aceh (1080p) [Not 24/7]
+URL: https://pujatv.siar.us/live/pujatv.m3u8
+Logo: https://i.imgur.com/0TqABCL.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Selaparang TV (720p) [Not 24/7]
+URL: https://selaparangtv.siar.us/live/selaparangtv.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/c/ce/Logo_Selaparang_TV.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Sriwijaya TV (720p) [Not 24/7]
+URL: https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/7/75/SriwijayaTV_2014.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: STV (720p) [Not 24/7]
+URL: http://122.248.43.242:1935/SAMARINDATV/_definst_/myStream/playlist.m3u8
+Logo: https://i.imgur.com/EIrXgT8.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: Simpang5 TV (360p) [Not 24/7]
+URL: http://122.248.43.242:1935/SIMPANG5TV/_definst_/myStream/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/d/dc/Simpang5_TV.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Channel Jowo [Geo-blocked]
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h77/index.m3u8
+Logo: https://i.imgur.com/fksxiaS.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Jak TV [Geo-blocked]
+URL: https://op-group1-swiftservesd-1.dens.tv/s/s123/index2.m3u8
+Logo: https://i.imgur.com/xyLLLOi.png
+Source: https://iptv-org.github.io/iptv/countries/id.m3u
+--------------------------------------------------
+Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",tvOne [Geo-blocked]
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 
