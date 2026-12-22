@@ -93,7 +93,7 @@ Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playl
 --------------------------------------------------
 
 Group: Animation;Kids
-Name: Cartoon Network (Pakistan)
+Name: Cartoon Network
 URL: https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
@@ -330,7 +330,7 @@ Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playl
 --------------------------------------------------
 
 Group: Culture
-Name: Channel S (Bangladesh) (720p)
+Name: Channel S (720p)
 URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
 Logo: https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
@@ -597,6 +597,16 @@ Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playl
 --------------------------------------------------
 
 Group: General
+Name: Gazi TV (1080p)
+URL: http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
+Logo: https://i.imgur.com/2Lzhiq6.png
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
+Name: Rajdhani TV (1080p)
+URL: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+Logo: https://i.imgur.com/MBm2gPz.jpeg
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
 Name: ATN Bangla (720p)
 URL: https://tvsen5.aynaott.com/atnbangla/index.m3u8
 Logo: https://i.imgur.com/K1HmMRz.png
@@ -607,27 +617,12 @@ URL: https://tvsen5.aynaott.com/banglavision/index.m3u8
 Logo: https://i.imgur.com/nCWgp38.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
-Name: Gazi TV (1080p)
-URL: http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8
-Logo: https://i.imgur.com/2Lzhiq6.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
-Name: My TV (Bangladesh) (480p)
-URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-Logo: https://i.imgur.com/475qK5T.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
-Name: Nexus TV (576p)
-URL: https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-Logo: https://i.imgur.com/XcJZKg4.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
-Name: NTV (Bangladesh) (720p)
+Name: NTV (720p)
 URL: https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 Logo: https://i.imgur.com/l75bDTx.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
-Name: RTV (Bangladesh) (720p)
+Name: RTV (720p)
 URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8
 Logo: https://i.imgur.com/yu8ugqt.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
@@ -635,6 +630,16 @@ Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 Name: Vokta TV (720p)
 URL: https://vokta.raytahost.com/live/voktatv/index.m3u8
 Logo: https://i.imgur.com/szAGBCU.png
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
+Name: Nexus TV (576p)
+URL: https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
+Logo: https://i.imgur.com/XcJZKg4.png
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
+Name: My TV (480p)
+URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
+Logo: https://i.imgur.com/475qK5T.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
 
@@ -3542,16 +3547,6 @@ URL: https://tvsen6.aynaott.com/H5aeGVSj/index.m3u8?e=1784102558&u=ee5437a7-c16b
 Logo: https://s3.aynaott.com/storage/4ec06dcab54cbbf5b204f797555e6b31
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: DBC News (480p)
-URL: http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
-Logo: https://i.imgur.com/Qbt6q4z.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
-Name: NAN TV (720p)
-URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
-Logo: https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
 Name: News 21 Bangla TV (1080p)
 URL: http://103.190.133.68:1935/news21live/live/playlist.m3u8
 Logo: https://i.imgur.com/ijuJfmd.png
@@ -3560,6 +3555,16 @@ Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 Name: Probashi TV News (1080p)
 URL: http://158.69.24.53:8080/probashi_tv/index.m3u8
 Logo: https://i.imgur.com/7oTsfQ4.png
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
+Name: NAN TV (720p)
+URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+Logo: https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png
+Source: https://iptv-org.github.io/iptv/countries/bd.m3u
+--------------------------------------------------
+Name: DBC News (480p)
+URL: http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8
+Logo: https://i.imgur.com/Qbt6q4z.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
 
@@ -3641,12 +3646,12 @@ URL: https://tvsen6.aynaott.com/islam/index.m3u8?e=1784102629&u=ee5437a7-c16b-47
 Logo: https://s3.aynaott.com/storage/5e74c3498e10b3cd2dadfe676681d387
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Azan TV
-URL: https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
-Logo: https://i.imgur.com/JlqS6I4.jpeg
+Name: Peace TV Bangla (1080p)
+URL: https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+Logo: https://i.imgur.com/1ztVXUi.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
-Name: BTL TV (Netherlands) (1080p)
+Name: BTL TV (1080p)
 URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
@@ -3656,9 +3661,9 @@ URL: https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-
 Logo: https://i.imgur.com/vIJTVia.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
-Name: Peace TV Bangla (1080p)
-URL: https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
-Logo: https://i.imgur.com/1ztVXUi.png
+Name: Azan TV
+URL: https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8
+Logo: https://i.imgur.com/JlqS6I4.jpeg
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
 
@@ -5177,16 +5182,6 @@ Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playl
 --------------------------------------------------
 Name: Boishakhi TV
 URL: https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Rajdhani TV (1080p)
-URL: https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Rajdhani TV (1080p)
-URL: https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
