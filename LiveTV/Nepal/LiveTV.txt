@@ -1,12 +1,12 @@
 Group: Entertainment
-Name: like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",MTV (India) (396p)
-URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-Logo: https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
 Name: Nepal 1 (576p)
 URL: https://cdn.pishow.tv/ott/live/1490/master.m3u8
 Logo: https://i.ibb.co/bMZpdbYJ/Nepal-1.png
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",MTV (396p)
+URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+Logo: https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
 Name: Public 4K TV HD
@@ -16,13 +16,13 @@ Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
 
 Group: Entertainment;General
-Name: Ray TV HD
-URL: https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
+Name: Ray TV HD SD (576p)
+URL: https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
 Logo: https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
-Name: Ray TV HD SD (576p)
-URL: https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
+Name: Ray TV HD
+URL: https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
 Logo: https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
@@ -38,21 +38,6 @@ URL: https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8
 Logo: https://i.imgur.com/hb4bq1t.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
-Name: Capital TV HD HD
-URL: https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8
-Logo: https://i.imgur.com/hb4bq1t.png
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
-Name: Indigenous Television (720p)
-URL: https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8
-Logo: https://i.ibb.co/2MByL1X/indigenous-television.png
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
-Name: Kantipur TV
-URL: https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
-Logo: https://i.imgur.com/HEVo2Gc.png
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
 Name: Kantipur TV SD (1080p)
 URL: https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
 Logo: https://i.imgur.com/HEVo2Gc.png
@@ -61,6 +46,21 @@ Source: https://iptv-org.github.io/iptv/countries/np.m3u
 Name: Mithila Nepal TV (1080p)
 URL: http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
 Logo: https://i.ibb.co/CWn3fH9/1689333550464.jpg
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
+Name: Indigenous Television (720p)
+URL: https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8
+Logo: https://i.ibb.co/2MByL1X/indigenous-television.png
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
+Name: Capital TV HD HD
+URL: https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8
+Logo: https://i.imgur.com/hb4bq1t.png
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
+Name: Kantipur TV
+URL: https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
+Logo: https://i.imgur.com/HEVo2Gc.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
 
@@ -84,23 +84,23 @@ Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
 
 Group: Religious
+Name: BTL TV (1080p)
+URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
+Name: Divya Darshan TV HD (1080p)
+URL: https://live.divyadarshantv.com/hls/0/stream.m3u8
+Logo: https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png
+Source: https://iptv-org.github.io/iptv/countries/np.m3u
+--------------------------------------------------
 Name: Angel TV Nepal (720p)
 URL: https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8
 Logo: https://i.imgur.com/qKLEGU7.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------
-Name: BTL TV (Netherlands) (1080p)
-URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
-Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
 Name: Divya Darshan TV (720p)
 URL: http://live.divyadarshantv.com/hls/stream.m3u8
-Logo: https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png
-Source: https://iptv-org.github.io/iptv/countries/np.m3u
---------------------------------------------------
-Name: Divya Darshan TV HD (1080p)
-URL: https://live.divyadarshantv.com/hls/0/stream.m3u8
 Logo: https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png
 Source: https://iptv-org.github.io/iptv/countries/np.m3u
 --------------------------------------------------

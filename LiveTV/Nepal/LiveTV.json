@@ -1,7 +1,21 @@
 {
-  "date": "2026-12-22 10:34:09",
+  "date": "2026-12-22 20:58:30",
   "channels": {
     "Religious": [
+      {
+        "name": "BTL TV (1080p)",
+        "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
+      },
+      {
+        "name": "Divya Darshan TV HD (1080p)",
+        "logo": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://live.divyadarshantv.com/hls/0/stream.m3u8"
+      },
       {
         "name": "Angel TV Nepal (720p)",
         "logo": "https://i.imgur.com/qKLEGU7.png",
@@ -10,25 +24,11 @@
         "url": "https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8"
       },
       {
-        "name": "BTL TV (Netherlands) (1080p)",
-        "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
-      },
-      {
         "name": "Divya Darshan TV (720p)",
         "logo": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
         "url": "http://live.divyadarshantv.com/hls/stream.m3u8"
-      },
-      {
-        "name": "Divya Darshan TV HD (1080p)",
-        "logo": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://live.divyadarshantv.com/hls/0/stream.m3u8"
       }
     ],
     "General": [
@@ -38,27 +38,6 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
         "url": "https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8"
-      },
-      {
-        "name": "Capital TV HD HD",
-        "logo": "https://i.imgur.com/hb4bq1t.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8"
-      },
-      {
-        "name": "Indigenous Television (720p)",
-        "logo": "https://i.ibb.co/2MByL1X/indigenous-television.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8"
-      },
-      {
-        "name": "Kantipur TV",
-        "logo": "https://i.imgur.com/HEVo2Gc.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8"
       },
       {
         "name": "Kantipur TV SD (1080p)",
@@ -73,61 +52,27 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
         "url": "http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR="
-      }
-    ],
-    "Movies": [
-      {
-        "name": "Kantipur Max [Geo-blocked]",
-        "logo": "https://i.imgur.com/EZUyzhG.jpg",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8"
-      }
-    ],
-    "Entertainment": [
-      {
-        "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (India) (396p)",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8"
       },
       {
-        "name": "Nepal 1 (576p)",
-        "logo": "https://i.ibb.co/bMZpdbYJ/Nepal-1.png",
-        "group": "Entertainment",
+        "name": "Indigenous Television (720p)",
+        "logo": "https://i.ibb.co/2MByL1X/indigenous-television.png",
+        "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://cdn.pishow.tv/ott/live/1490/master.m3u8"
+        "url": "https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8"
       },
       {
-        "name": "Public 4K TV HD",
-        "logo": "https://i.imgur.com/JxEzgDP.png",
-        "group": "Entertainment",
+        "name": "Capital TV HD HD",
+        "logo": "https://i.imgur.com/hb4bq1t.png",
+        "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8"
-      }
-    ],
-    "Entertainment;General": [
-      {
-        "name": "Ray TV HD",
-        "logo": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png",
-        "group": "Entertainment;General",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8"
+        "url": "https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8"
       },
       {
-        "name": "Ray TV HD SD (576p)",
-        "logo": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png",
-        "group": "Entertainment;General",
+        "name": "Kantipur TV",
+        "logo": "https://i.imgur.com/HEVo2Gc.png",
+        "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8"
-      },
-      {
-        "name": "TV Today Janakpur",
-        "logo": "https://i.imgur.com/5fZF69m.png",
-        "group": "Entertainment;General",
-        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
-        "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8"
+        "url": "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8"
       }
     ],
     "Music": [
@@ -144,6 +89,61 @@
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
         "url": "https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8"
+      }
+    ],
+    "Entertainment": [
+      {
+        "name": "Nepal 1 (576p)",
+        "logo": "https://i.ibb.co/bMZpdbYJ/Nepal-1.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://cdn.pishow.tv/ott/live/1490/master.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (396p)",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8"
+      },
+      {
+        "name": "Public 4K TV HD",
+        "logo": "https://i.imgur.com/JxEzgDP.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8"
+      }
+    ],
+    "Entertainment;General": [
+      {
+        "name": "Ray TV HD SD (576p)",
+        "logo": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png",
+        "group": "Entertainment;General",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8"
+      },
+      {
+        "name": "Ray TV HD",
+        "logo": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png",
+        "group": "Entertainment;General",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8"
+      },
+      {
+        "name": "TV Today Janakpur",
+        "logo": "https://i.imgur.com/5fZF69m.png",
+        "group": "Entertainment;General",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8"
+      }
+    ],
+    "Movies": [
+      {
+        "name": "Kantipur Max [Geo-blocked]",
+        "logo": "https://i.imgur.com/EZUyzhG.jpg",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/np.m3u",
+        "url": "https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8"
       }
     ]
   }
