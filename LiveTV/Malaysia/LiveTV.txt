@@ -1,22 +1,22 @@
 Group: General
-Name: FTV (Taiwan) (720p) [Not 24/7]
-URL: http://seb.sason.top/ptv/ftv.php?id=ms
-Logo: https://i.imgur.com/q8ahtbT.png
-Source: https://iptv-org.github.io/iptv/countries/my.m3u
---------------------------------------------------
 Name: Okey (1080p)
 URL: https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 Logo: https://i.imgur.com/V2jREQ5.png
 Source: https://iptv-org.github.io/iptv/countries/my.m3u
 --------------------------------------------------
-Name: TV1 (Malaysia) (1080p)
+Name: TV1 (1080p)
 URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
 Logo: https://i.imgur.com/wSyPmiY.png
 Source: https://iptv-org.github.io/iptv/countries/my.m3u
 --------------------------------------------------
-Name: TV2 (Malaysia) (1080p)
+Name: TV2 (1080p)
 URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 Logo: https://i.imgur.com/LGEdeyJ.png
+Source: https://iptv-org.github.io/iptv/countries/my.m3u
+--------------------------------------------------
+Name: FTV (720p) [Not 24/7]
+URL: http://seb.sason.top/ptv/ftv.php?id=ms
+Logo: https://i.imgur.com/q8ahtbT.png
 Source: https://iptv-org.github.io/iptv/countries/my.m3u
 --------------------------------------------------
 
@@ -28,7 +28,7 @@ Source: https://iptv-org.github.io/iptv/countries/my.m3u
 --------------------------------------------------
 
 Group: Religious
-Name: BTL TV (Netherlands) (1080p)
+Name: BTL TV (1080p)
 URL: https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 Logo: https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo
 Source: https://iptv-org.github.io/iptv/countries/my.m3u
