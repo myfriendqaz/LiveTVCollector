@@ -42,12 +42,6 @@
     "img": "https://i.imgur.com/P50VjRX.png"
   },
   {
-    "name": "Telesur English (480p)",
-    "type": "News",
-    "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8",
-    "img": "https://i.imgur.com/P50VjRX.png"
-  },
-  {
     "name": "Telesur English HD (1080p)",
     "type": "News",
     "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8",
@@ -64,6 +58,12 @@
     "type": "News",
     "url": "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8",
     "img": "https://i.imgur.com/nGJlulj.png"
+  },
+  {
+    "name": "Telesur English (480p)",
+    "type": "News",
+    "url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8",
+    "img": "https://i.imgur.com/P50VjRX.png"
   },
   {
     "name": "Venezolana de Televisión (480p)",
@@ -162,40 +162,16 @@
     "img": "https://i.imgur.com/KLGeznX.png"
   },
   {
+    "name": "Teleguarico (1280p)",
+    "type": "General",
+    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
+    "img": "https://i.imgur.com/omZQfq0.jpeg"
+  },
+  {
     "name": "Canal C del Zulia (1080p)",
     "type": "General",
     "url": "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
     "img": "https://i.imgur.com/ew44KOZ.png"
-  },
-  {
-    "name": "GlobalTV (480p) [Not 24/7]",
-    "type": "General",
-    "url": "https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8",
-    "img": "https://imgur.com/hzM9D9L.jpg"
-  },
-  {
-    "name": "Globovision (720p)",
-    "type": "General",
-    "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
-    "img": "https://i.imgur.com/v6nRdxQ.png"
-  },
-  {
-    "name": "Grande TV",
-    "type": "General",
-    "url": "https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8",
-    "img": "https://i.imgur.com/jxCirrP.png"
-  },
-  {
-    "name": "Isla TV (480p)",
-    "type": "General",
-    "url": "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8",
-    "img": "https://i.imgur.com/l11Ixhi.jpeg"
-  },
-  {
-    "name": "IVC (480p)",
-    "type": "General",
-    "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
-    "img": "https://i.imgur.com/HyXYR2o.png"
   },
   {
     "name": "Latina TV (1080p)",
@@ -204,100 +180,10 @@
     "img": "https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1"
   },
   {
-    "name": "Monagas Vision (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8",
-    "img": "https://i.imgur.com/yfgTa2d.png"
-  },
-  {
-    "name": "Oasis Television (720p) [Not 24/7]",
-    "type": "General",
-    "url": "http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8",
-    "img": "https://i.imgur.com/TEr1U90.png"
-  },
-  {
-    "name": "Onza TV (1080p)",
-    "type": "General",
-    "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
-    "img": "https://i.imgur.com/usrP6T2.png"
-  },
-  {
-    "name": "Portuguesa Television (480p) [Not 24/7]",
-    "type": "General",
-    "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
-    "img": "https://i.imgur.com/jHUSfGz.png"
-  },
-  {
-    "name": "Siembra TV (Venezuela) (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
-    "img": "https://i.imgur.com/zRX91Xr.png"
-  },
-  {
-    "name": "Somos TV (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8",
-    "img": "https://i.imgur.com/jOroeJZ.png"
-  },
-  {
-    "name": "TAM TV",
-    "type": "General",
-    "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png"
-  },
-  {
-    "name": "Telebocono (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8",
-    "img": "https://i.imgur.com/YDE4Jsi.jpg"
-  },
-  {
-    "name": "Telecentro (Venezuela) (480p) [Not 24/7]",
-    "type": "General",
-    "url": "https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8",
-    "img": "https://i.imgur.com/QtRNfaj.png"
-  },
-  {
-    "name": "Teleguarico (1280p)",
-    "type": "General",
-    "url": "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8",
-    "img": "https://i.imgur.com/omZQfq0.jpeg"
-  },
-  {
     "name": "Televen (1080p)",
     "type": "General",
     "url": "http://38.134.250.110:8000/play/a02i/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png"
-  },
-  {
-    "name": "Torococo TV (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://us.streaminghd.cl/torococotelevision/video.m3u8",
-    "img": "https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png"
-  },
-  {
-    "name": "TRT (Venezuela) (410p) [Not 24/7]",
-    "type": "General",
-    "url": "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG"
-  },
-  {
-    "name": "Tu TV (720p)",
-    "type": "General",
-    "url": "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8",
-    "img": "https://i.imgur.com/OBEmXQF.png"
-  },
-  {
-    "name": "TV Andes (720p) [Not 24/7]",
-    "type": "General",
-    "url": "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8",
-    "img": "https://i.ibb.co/c1YHQ8K/tvandes.png"
-  },
-  {
-    "name": "TV FANB (576p)",
-    "type": "General",
-    "url": "http://200.59.191.177:8000/play/a0le/index.m3u8",
-    "img": "https://i.imgur.com/yaEyv29.png"
   },
   {
     "name": "TV Oasis Monay (1080i)",
@@ -318,28 +204,16 @@
     "img": "https://intervenhosting.net/imagenes/tvmparati.jpg"
   },
   {
-    "name": "TVS (Venezuela) (720p)",
+    "name": "Wata Vision (1080p)",
     "type": "General",
-    "url": "https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8",
-    "img": "https://i.imgur.com/J8ztiAN.png"
+    "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+    "img": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg"
   },
   {
-    "name": "Vale TV (480p) [Not 24/7]",
+    "name": "Onza TV (1080p)",
     "type": "General",
-    "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8",
-    "img": "https://i.imgur.com/NMI2Wed.png"
-  },
-  {
-    "name": "Venevision (576p)",
-    "type": "General",
-    "url": "http://181.78.8.199:8000/play/a0if/index.m3u8",
-    "img": "https://i.imgur.com/gm1m8hW.png"
-  },
-  {
-    "name": "Venevision Internacional (720p)",
-    "type": "General",
-    "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
-    "img": "https://i.imgur.com/vtGED07.jpg"
+    "url": "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
+    "img": "https://i.imgur.com/usrP6T2.png"
   },
   {
     "name": "Venezolana de Television (1080p)",
@@ -348,10 +222,136 @@
     "img": "https://i.imgur.com/FeRTDqz.png"
   },
   {
-    "name": "Wata Vision (1080p)",
+    "name": "Globovision (720p)",
     "type": "General",
-    "url": "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
-    "img": "https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg"
+    "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
+    "img": "https://i.imgur.com/v6nRdxQ.png"
+  },
+  {
+    "name": "Tu TV (720p)",
+    "type": "General",
+    "url": "https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8",
+    "img": "https://i.imgur.com/OBEmXQF.png"
+  },
+  {
+    "name": "TVS (720p)",
+    "type": "General",
+    "url": "https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8",
+    "img": "https://i.imgur.com/J8ztiAN.png"
+  },
+  {
+    "name": "Venevision Internacional (720p)",
+    "type": "General",
+    "url": "https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8",
+    "img": "https://i.imgur.com/vtGED07.jpg"
+  },
+  {
+    "name": "TV FANB (576p)",
+    "type": "General",
+    "url": "http://200.59.191.177:8000/play/a0le/index.m3u8",
+    "img": "https://i.imgur.com/yaEyv29.png"
+  },
+  {
+    "name": "Venevision (576p)",
+    "type": "General",
+    "url": "http://181.78.8.199:8000/play/a0if/index.m3u8",
+    "img": "https://i.imgur.com/gm1m8hW.png"
+  },
+  {
+    "name": "Isla TV (480p)",
+    "type": "General",
+    "url": "https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8",
+    "img": "https://i.imgur.com/l11Ixhi.jpeg"
+  },
+  {
+    "name": "IVC (480p)",
+    "type": "General",
+    "url": "http://200.59.191.177:8000/play/a00j/index.m3u8",
+    "img": "https://i.imgur.com/HyXYR2o.png"
+  },
+  {
+    "name": "Grande TV",
+    "type": "General",
+    "url": "https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8",
+    "img": "https://i.imgur.com/jxCirrP.png"
+  },
+  {
+    "name": "TAM TV",
+    "type": "General",
+    "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png"
+  },
+  {
+    "name": "Monagas Vision (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8",
+    "img": "https://i.imgur.com/yfgTa2d.png"
+  },
+  {
+    "name": "Oasis Television (720p) [Not 24/7]",
+    "type": "General",
+    "url": "http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8",
+    "img": "https://i.imgur.com/TEr1U90.png"
+  },
+  {
+    "name": "Siembra TV (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8",
+    "img": "https://i.imgur.com/zRX91Xr.png"
+  },
+  {
+    "name": "Somos TV (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8",
+    "img": "https://i.imgur.com/jOroeJZ.png"
+  },
+  {
+    "name": "Telebocono (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8",
+    "img": "https://i.imgur.com/YDE4Jsi.jpg"
+  },
+  {
+    "name": "Torococo TV (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://us.streaminghd.cl/torococotelevision/video.m3u8",
+    "img": "https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png"
+  },
+  {
+    "name": "TV Andes (720p) [Not 24/7]",
+    "type": "General",
+    "url": "https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8",
+    "img": "https://i.ibb.co/c1YHQ8K/tvandes.png"
+  },
+  {
+    "name": "GlobalTV (480p) [Not 24/7]",
+    "type": "General",
+    "url": "https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8",
+    "img": "https://imgur.com/hzM9D9L.jpg"
+  },
+  {
+    "name": "Portuguesa Television (480p) [Not 24/7]",
+    "type": "General",
+    "url": "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8",
+    "img": "https://i.imgur.com/jHUSfGz.png"
+  },
+  {
+    "name": "Telecentro (480p) [Not 24/7]",
+    "type": "General",
+    "url": "https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8",
+    "img": "https://i.imgur.com/QtRNfaj.png"
+  },
+  {
+    "name": "Vale TV (480p) [Not 24/7]",
+    "type": "General",
+    "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8",
+    "img": "https://i.imgur.com/NMI2Wed.png"
+  },
+  {
+    "name": "TRT (410p) [Not 24/7]",
+    "type": "General",
+    "url": "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG"
   },
   {
     "name": "Televisora de Oriente (480p)",
@@ -378,28 +378,28 @@
     "img": "https://masnetwork.com.ve/wp-content/uploads/2019/01/xmas-netw-470x470.png.pagespeed.ic_.CXtjneejLe.png"
   },
   {
-    "name": "BTA TV (720p)",
-    "type": "Music",
-    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8",
-    "img": "https://i.imgur.com/vygOosC.png"
-  },
-  {
-    "name": "Italianissimo (360p) [Not 24/7]",
-    "type": "Music",
-    "url": "https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8",
-    "img": "https://i.imgur.com/JCpbUZB.png"
-  },
-  {
     "name": "LaPuraCrema Television (1080p)",
     "type": "Music",
     "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
     "img": "https://i.imgur.com/EJf1eRt.png"
   },
   {
+    "name": "BTA TV (720p)",
+    "type": "Music",
+    "url": "https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8",
+    "img": "https://i.imgur.com/vygOosC.png"
+  },
+  {
     "name": "Optiradio FM SD (480i) [Not 24/7]",
     "type": "Music",
     "url": "https://cdn.kift.live/live/optiradiotv/index.m3u8",
     "img": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png"
+  },
+  {
+    "name": "Italianissimo (360p) [Not 24/7]",
+    "type": "Music",
+    "url": "https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8",
+    "img": "https://i.imgur.com/JCpbUZB.png"
   },
   {
     "name": "Oxigeno TV (360p) [Not 24/7]",
@@ -426,22 +426,52 @@
     "img": "https://i.imgur.com/qj1qBn1.png"
   },
   {
-    "name": "Aguacate TV (1080p)",
-    "type": "Entertainment",
-    "url": "https://stream.aguacatetv.com:3949/hybrid/play.m3u8",
-    "img": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg"
-  },
-  {
     "name": "FX Latin America (1080p)",
     "type": "Entertainment",
     "url": "http://15.204.246.24:8080/FXHD/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png"
   },
   {
-    "name": "Guaro TV (720p)",
+    "name": "Lifetime Latin America (1080p)",
     "type": "Entertainment",
-    "url": "https://stream.guarotv.net:3592/hybrid/play.m3u8",
-    "img": "https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg"
+    "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png"
+  },
+  {
+    "name": "MTV Latin America (1080p)",
+    "type": "Entertainment",
+    "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"
+  },
+  {
+    "name": "TNT Latin America (1080p)",
+    "type": "Entertainment",
+    "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png"
+  },
+  {
+    "name": "Aguacate TV (1080p)",
+    "type": "Entertainment",
+    "url": "https://stream.aguacatetv.com:3949/hybrid/play.m3u8",
+    "img": "https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg"
+  },
+  {
+    "name": "Inter TV (1080p)",
+    "type": "Entertainment",
+    "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+    "img": "https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg"
+  },
+  {
+    "name": "Mas Talk (1080p)",
+    "type": "Entertainment",
+    "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
+    "img": "https://i.imgur.com/unE2LGz.jpg"
+  },
+  {
+    "name": "Nortena Tv (1080p)",
+    "type": "Entertainment",
+    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU"
   },
   {
     "name": "Hola! TV Latin America (720p)",
@@ -450,10 +480,16 @@
     "img": "https://i.imgur.com/i0Qexxd.png"
   },
   {
-    "name": "Inter TV (Venezuela) (1080p)",
+    "name": "Guaro TV (720p)",
     "type": "Entertainment",
-    "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
-    "img": "https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg"
+    "url": "https://stream.guarotv.net:3592/hybrid/play.m3u8",
+    "img": "https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg"
+  },
+  {
+    "name": "Ve Plus (720p)",
+    "type": "Entertainment",
+    "url": "http://186.148.196.100:8000/play/a01d",
+    "img": "https://i.imgur.com/uc3zqcP.png"
   },
   {
     "name": "La Tele Tuya (576p)",
@@ -468,46 +504,10 @@
     "img": "https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg"
   },
   {
-    "name": "Lifetime Latin America (1080p)",
-    "type": "Entertainment",
-    "url": "http://138.121.15.230:9002/LIFETIME/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png"
-  },
-  {
-    "name": "Mas Talk (1080p)",
-    "type": "Entertainment",
-    "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
-    "img": "https://i.imgur.com/unE2LGz.jpg"
-  },
-  {
     "name": "Maxima TV",
     "type": "Entertainment",
     "url": "https://maximatv.net/hls/stream.m3u8",
     "img": "https://i.imgur.com/HMZRVL5.jpeg"
-  },
-  {
-    "name": "MTV Latin America (1080p)",
-    "type": "Entertainment",
-    "url": "http://15.204.246.24:8080/MTVHD/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png"
-  },
-  {
-    "name": "Nortena Tv (1080p)",
-    "type": "Entertainment",
-    "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
-    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU"
-  },
-  {
-    "name": "TNT Latin America (1080p)",
-    "type": "Entertainment",
-    "url": "http://45.171.64.30:6060/play/a03i/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png"
-  },
-  {
-    "name": "Ve Plus (720p)",
-    "type": "Entertainment",
-    "url": "http://186.148.196.100:8000/play/a01d",
-    "img": "https://i.imgur.com/uc3zqcP.png"
   },
   {
     "name": "LGD TV (480p)",
@@ -528,22 +528,22 @@
     "img": "https://i.imgur.com/iZMDddR.png"
   },
   {
-    "name": "Alcance TV (Venezuela) (720p)",
+    "name": "Alcance TV (720p)",
     "type": "Religious",
     "url": "https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8",
     "img": "https://i.imgur.com/veeuqS1.png"
-  },
-  {
-    "name": "Audaz TV (432p) [Not 24/7]",
-    "type": "Religious",
-    "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
-    "img": "https://i.imgur.com/QtCgtZq.jpg"
   },
   {
     "name": "LGD Television (720p)",
     "type": "Religious",
     "url": "https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8",
     "img": "https://i.imgur.com/a9E0DTY.jpeg"
+  },
+  {
+    "name": "Audaz TV (432p) [Not 24/7]",
+    "type": "Religious",
+    "url": "https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8",
+    "img": "https://i.imgur.com/QtCgtZq.jpg"
   },
   {
     "name": "Proclamacion TV [Not 24/7]",
@@ -558,16 +558,16 @@
     "img": "https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png"
   },
   {
-    "name": "Canal Diplomatico",
-    "type": "Culture",
-    "url": "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8",
-    "img": "https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png"
-  },
-  {
     "name": "Diaspora TV",
     "type": "Culture",
     "url": "https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8",
     "img": "https://i.imgur.com/lppmyxD.png"
+  },
+  {
+    "name": "Canal Diplomatico",
+    "type": "Culture",
+    "url": "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8",
+    "img": "https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png"
   },
   {
     "name": "MotorSport TV (480p)",
@@ -594,34 +594,10 @@
     "img": "https://i.pinimg.com/736x/bd/ab/68/bdab6851e7bb4bee055f6d6f55900de2.jpg"
   },
   {
-    "name": "AS3 Sport TV (1080p)",
-    "type": "Sports",
-    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
-    "img": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg"
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
-    "type": "Sports",
-    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png"
-  },
-  {
-    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
-    "type": "Sports",
-    "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png"
-  },
-  {
     "name": "ESPN 5 Latin America (1080p)",
     "type": "Sports",
     "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png"
-  },
-  {
-    "name": "ESPN 6 Latin America (1080p)",
-    "type": "Sports",
-    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
-    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png"
   },
   {
     "name": "ESPN 7 Latin America (1080p)",
@@ -636,16 +612,40 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png"
   },
   {
-    "name": "Meridiano TV (576p)",
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 3 Latin America (1080p)",
     "type": "Sports",
-    "url": "http://181.78.8.199:8000/play/a0fr/index.m3u8",
-    "img": "https://i.imgur.com/I6gsUqD.png"
+    "url": "https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png"
+  },
+  {
+    "name": "like Gecko) Chrome/154.0.0.0 Safari/537.36\" group-title=\"Sports\",ESPN 4 Latin America (1080p)",
+    "type": "Sports",
+    "url": "https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png"
+  },
+  {
+    "name": "ESPN 6 Latin America (1080p)",
+    "type": "Sports",
+    "url": "http://38.250.174.39:8199/play/a01a/index.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png"
+  },
+  {
+    "name": "AS3 Sport TV (1080p)",
+    "type": "Sports",
+    "url": "https://streamtv.as3sport.online:3394/hybrid/play.m3u8",
+    "img": "https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg"
   },
   {
     "name": "SportsMax News (1080p)",
     "type": "Sports",
     "url": "http://181.79.86.130:8000/play/a081/index.m3u8",
     "img": "https://i.imgur.com/IjN1Nhm.png"
+  },
+  {
+    "name": "Meridiano TV (576p)",
+    "type": "Sports",
+    "url": "http://181.78.8.199:8000/play/a0fr/index.m3u8",
+    "img": "https://i.imgur.com/I6gsUqD.png"
   },
   {
     "name": "TeleSUR HD (720p)",
@@ -816,30 +816,6 @@
     "img": "https://i.imgur.com/BB93NQP.png"
   },
   {
-    "name": "123TV (480p)",
-    "type": "Kids",
-    "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8",
-    "img": "https://i.imgur.com/xXGeZms.png"
-  },
-  {
-    "name": "Nickelodeon Latin America (1080p)",
-    "type": "Kids",
-    "url": "http://181.78.79.131:8000/play/a0qm",
-    "img": "https://i.imgur.com/E84jnP8.png"
-  },
-  {
-    "name": "ANTV (Venezuela) (720p)",
-    "type": "Legislative",
-    "url": "http://181.78.8.199:8000/play/a0fo/index.m3u8",
-    "img": "https://i.imgur.com/Qm88HT0.png"
-  },
-  {
-    "name": "Cartoon Network Latin America North Atlantic (1080p)",
-    "type": "Animation;Kids",
-    "url": "http://45.173.12.70:8000/play/a0fj",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
-  },
-  {
     "name": "Disney Channel Latin America (1080p)",
     "type": "Animation;Kids",
     "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
@@ -852,15 +828,21 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg"
   },
   {
-    "name": "Disney Jr. Latin America (1080p)",
-    "type": "Animation;Kids",
-    "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
-  },
-  {
     "name": "Disney Jr. Latin America North HD (1080p)",
     "type": "Animation;Kids",
     "url": "http://181.78.14.26:4000/play/a073/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
+  },
+  {
+    "name": "Cartoon Network Latin America North Atlantic (1080p)",
+    "type": "Animation;Kids",
+    "url": "http://45.173.12.70:8000/play/a0fj",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
+  },
+  {
+    "name": "Disney Jr. Latin America (1080p)",
+    "type": "Animation;Kids",
+    "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
   },
   {
@@ -868,36 +850,6 @@
     "type": "Animation;Kids",
     "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
     "img": "https://i.imgur.com/3yXRbQy.png"
-  },
-  {
-    "name": "Cinecanal (1080p)",
-    "type": "Movies",
-    "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png"
-  },
-  {
-    "name": "Colombeia (576p)",
-    "type": "Education",
-    "url": "http://200.59.191.177:8000/play/a0la/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png"
-  },
-  {
-    "name": "Vive (576p)",
-    "type": "Education",
-    "url": "http://200.59.191.177:8000/play/a0l6/index.m3u8",
-    "img": "https://i.imgur.com/VEYhkDq.png"
-  },
-  {
-    "name": "Comedy Central Latin America (1080p)",
-    "type": "Comedy",
-    "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"
-  },
-  {
-    "name": "Conexion TV (1080p)",
-    "type": "Undefined",
-    "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8",
-    "img": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png"
   },
   {
     "name": "Space Alternate (1080p)",
@@ -924,16 +876,22 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png"
   },
   {
-    "name": "E! Latin America Andes (720p)",
-    "type": "Entertainment;News",
-    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png"
+    "name": "Conexion TV (1080p)",
+    "type": "Undefined",
+    "url": "https://stream.conexion.com.ve:3468/hybrid/play.m3u8",
+    "img": "https://intervenhosting.net/roku/conexiontv/conexiontv1.png"
   },
   {
-    "name": "EXC TV (720p) [Not 24/7]",
-    "type": "Science",
-    "url": "https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8",
-    "img": "https://i.imgur.com/Znd1Ml9.png"
+    "name": "Cinecanal (1080p)",
+    "type": "Movies",
+    "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png"
+  },
+  {
+    "name": "Comedy Central Latin America (1080p)",
+    "type": "Comedy",
+    "url": "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png"
   },
   {
     "name": "Food Network Latin America (1080p)",
@@ -954,28 +912,34 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png"
   },
   {
-    "name": "Investigation Discovery Latin America (1080p)",
-    "type": "Documentary",
-    "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
-  },
-  {
     "name": "National Geographic Latin America (1080p)",
     "type": "Documentary",
     "url": "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
   },
   {
-    "name": "Mas Network Television (720p)",
-    "type": "Entertainment;Music",
-    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
-    "img": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg"
+    "name": "Animal Planet Latin America HD (1080p)",
+    "type": "Documentary",
+    "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png"
   },
   {
-    "name": "ShowVen TV (720p)",
-    "type": "Culture;Music",
-    "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
-    "img": "https://i.imgur.com/AJIN8Dc.png"
+    "name": "Investigation Discovery Latin America (1080p)",
+    "type": "Documentary",
+    "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
+  },
+  {
+    "name": "Nickelodeon Latin America (1080p)",
+    "type": "Kids",
+    "url": "http://181.78.79.131:8000/play/a0qm",
+    "img": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
+    "name": "123TV (480p)",
+    "type": "Kids",
+    "url": "http://200.59.191.177:8000/play/a0lb/index.m3u8",
+    "img": "https://i.imgur.com/xXGeZms.png"
   },
   {
     "name": "Star Channel Latin America (1080p)",
@@ -984,21 +948,63 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png"
   },
   {
-    "name": "Sun Channel (720p)",
-    "type": "Travel",
-    "url": "http://168.196.127.137:6001/play/a06p/index.m3u8",
-    "img": "https://i.imgur.com/B26qL3e.png"
-  },
-  {
     "name": "TNT Series Latin America (1080p)",
     "type": "Series",
     "url": "http://168.196.127.137:6001/play/a095/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png"
   },
   {
+    "name": "E! Latin America Andes (720p)",
+    "type": "Entertainment;News",
+    "url": "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png"
+  },
+  {
+    "name": "ANTV (720p)",
+    "type": "Legislative",
+    "url": "http://181.78.8.199:8000/play/a0fo/index.m3u8",
+    "img": "https://i.imgur.com/Qm88HT0.png"
+  },
+  {
+    "name": "ShowVen TV (720p)",
+    "type": "Culture;Music",
+    "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
+    "img": "https://i.imgur.com/AJIN8Dc.png"
+  },
+  {
+    "name": "Sun Channel (720p)",
+    "type": "Travel",
+    "url": "http://168.196.127.137:6001/play/a06p/index.m3u8",
+    "img": "https://i.imgur.com/B26qL3e.png"
+  },
+  {
     "name": "TV Familia (720p)",
     "type": "Family",
     "url": "https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8",
     "img": "https://i.imgur.com/A3bU5e7.png"
+  },
+  {
+    "name": "Mas Network Television (720p)",
+    "type": "Entertainment;Music",
+    "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+    "img": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg"
+  },
+  {
+    "name": "Colombeia (576p)",
+    "type": "Education",
+    "url": "http://200.59.191.177:8000/play/a0la/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Logo_Colombeia.png"
+  },
+  {
+    "name": "Vive (576p)",
+    "type": "Education",
+    "url": "http://200.59.191.177:8000/play/a0l6/index.m3u8",
+    "img": "https://i.imgur.com/VEYhkDq.png"
+  },
+  {
+    "name": "EXC TV (720p) [Not 24/7]",
+    "type": "Science",
+    "url": "https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8",
+    "img": "https://i.imgur.com/Znd1Ml9.png"
   }
 ]

@@ -1,9 +1,4 @@
 Group: Animation;Kids
-Name: Cartoon Network Latin America North Atlantic (1080p)
-URL: http://45.173.12.70:8000/play/a0fj
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Disney Channel Latin America (1080p)
 URL: http://45.185.163.75:8000/play/a02j/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
@@ -14,13 +9,18 @@ URL: http://181.78.8.199:8000/play/a0dn/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Disney Jr. Latin America (1080p)
-URL: http://190.14.10.19:16000/play/a02d/index.m3u8
+Name: Disney Jr. Latin America North HD (1080p)
+URL: http://181.78.14.26:4000/play/a073/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Disney Jr. Latin America North HD (1080p)
-URL: http://181.78.14.26:4000/play/a073/index.m3u8
+Name: Cartoon Network Latin America North Atlantic (1080p)
+URL: http://45.173.12.70:8000/play/a0fj
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Disney Jr. Latin America (1080p)
+URL: http://190.14.10.19:16000/play/a02d/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
@@ -50,14 +50,14 @@ URL: https://vcp.myplaytv.com/canaldiplomatico/canaldiplomatico/playlist.m3u8
 Logo: https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_xtraplus_102420.m3u
 --------------------------------------------------
-Name: Canal Diplomatico
-URL: https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
-Logo: https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Diaspora TV
 URL: https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8
 Logo: https://i.imgur.com/lppmyxD.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Canal Diplomatico
+URL: https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
+Logo: https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -69,14 +69,19 @@ Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
 Group: Documentary
-Name: Investigation Discovery Latin America (1080p)
-URL: http://38.250.174.39:8199/play/a03f/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: National Geographic Latin America (1080p)
 URL: http://15.204.246.24:8080/NatGeoHD/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Animal Planet Latin America HD (1080p)
+URL: https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Investigation Discovery Latin America (1080p)
+URL: http://38.250.174.39:8199/play/a03f/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -108,19 +113,44 @@ URL: https://vcp.myplaytv.com/panavision/panavision/chunklist_w1563195636.m3u8
 Logo: https://i.imgur.com/qj1qBn1.png
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_xtraplus_102420.m3u
 --------------------------------------------------
-Name: Aguacate TV (1080p)
-URL: https://stream.aguacatetv.com:3949/hybrid/play.m3u8
-Logo: https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: FX Latin America (1080p)
 URL: http://15.204.246.24:8080/FXHD/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Guaro TV (720p)
-URL: https://stream.guarotv.net:3592/hybrid/play.m3u8
-Logo: https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg
+Name: Lifetime Latin America (1080p)
+URL: http://138.121.15.230:9002/LIFETIME/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: MTV Latin America (1080p)
+URL: http://15.204.246.24:8080/MTVHD/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TNT Latin America (1080p)
+URL: http://45.171.64.30:6060/play/a03i/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Aguacate TV (1080p)
+URL: https://stream.aguacatetv.com:3949/hybrid/play.m3u8
+Logo: https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Inter TV (1080p)
+URL: https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
+Logo: https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Mas Talk (1080p)
+URL: https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
+Logo: https://i.imgur.com/unE2LGz.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Nortena Tv (1080p)
+URL: https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
+Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: Hola! TV Latin America (720p)
@@ -128,9 +158,14 @@ URL: https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 Logo: https://i.imgur.com/i0Qexxd.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Inter TV (Venezuela) (1080p)
-URL: https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
-Logo: https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg
+Name: Guaro TV (720p)
+URL: https://stream.guarotv.net:3592/hybrid/play.m3u8
+Logo: https://i.ibb.co/LN92K6h/IMG-20230705-154347.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Ve Plus (720p)
+URL: http://186.148.196.100:8000/play/a01d
+Logo: https://i.imgur.com/uc3zqcP.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: La Tele Tuya (576p)
@@ -143,39 +178,9 @@ URL: https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
 Logo: https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Lifetime Latin America (1080p)
-URL: http://138.121.15.230:9002/LIFETIME/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Mas Talk (1080p)
-URL: https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
-Logo: https://i.imgur.com/unE2LGz.jpg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Maxima TV
 URL: https://maximatv.net/hls/stream.m3u8
 Logo: https://i.imgur.com/HMZRVL5.jpeg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: MTV Latin America (1080p)
-URL: http://15.204.246.24:8080/MTVHD/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Nortena Tv (1080p)
-URL: https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: TNT Latin America (1080p)
-URL: http://45.171.64.30:6060/play/a03i/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Ve Plus (720p)
-URL: http://186.148.196.100:8000/play/a01d
-Logo: https://i.imgur.com/uc3zqcP.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -396,34 +401,14 @@ URL: https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 Logo: https://i.imgur.com/KLGeznX.png
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_92430.m3u
 --------------------------------------------------
+Name: Teleguarico (1280p)
+URL: https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
+Logo: https://i.imgur.com/omZQfq0.jpeg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
 Name: Canal C del Zulia (1080p)
 URL: https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8
 Logo: https://i.imgur.com/ew44KOZ.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: GlobalTV (480p) [Not 24/7]
-URL: https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8
-Logo: https://imgur.com/hzM9D9L.jpg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Globovision (720p)
-URL: https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
-Logo: https://i.imgur.com/v6nRdxQ.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Grande TV
-URL: https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
-Logo: https://i.imgur.com/jxCirrP.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Isla TV (480p)
-URL: https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
-Logo: https://i.imgur.com/l11Ixhi.jpeg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: IVC (480p)
-URL: http://200.59.191.177:8000/play/a00j/index.m3u8
-Logo: https://i.imgur.com/HyXYR2o.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: Latina TV (1080p)
@@ -431,84 +416,9 @@ URL: https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 Logo: https://i0.wp.com/latinamedios.com/wp-content/uploads/2023/03/LOGO-LATINA-TV-H-500.png?w=500&ssl=1
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Monagas Vision (720p) [Not 24/7]
-URL: https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
-Logo: https://i.imgur.com/yfgTa2d.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Oasis Television (720p) [Not 24/7]
-URL: http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
-Logo: https://i.imgur.com/TEr1U90.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Onza TV (1080p)
-URL: https://streaming.hostpannel.lat/hls/video_156/index.m3u8
-Logo: https://i.imgur.com/usrP6T2.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Portuguesa Television (480p) [Not 24/7]
-URL: https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
-Logo: https://i.imgur.com/jHUSfGz.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Siembra TV (Venezuela) (720p) [Not 24/7]
-URL: https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
-Logo: https://i.imgur.com/zRX91Xr.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Somos TV (720p) [Not 24/7]
-URL: https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
-Logo: https://i.imgur.com/jOroeJZ.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: TAM TV
-URL: https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Telebocono (720p) [Not 24/7]
-URL: https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
-Logo: https://i.imgur.com/YDE4Jsi.jpg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Telecentro (Venezuela) (480p) [Not 24/7]
-URL: https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
-Logo: https://i.imgur.com/QtRNfaj.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Teleguarico (1280p)
-URL: https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
-Logo: https://i.imgur.com/omZQfq0.jpeg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Televen (1080p)
 URL: http://38.134.250.110:8000/play/a02i/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Televen_%282024%29.svg/1920px-Televen_%282024%29.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Torococo TV (720p) [Not 24/7]
-URL: https://us.streaminghd.cl/torococotelevision/video.m3u8
-Logo: https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: TRT (Venezuela) (410p) [Not 24/7]
-URL: https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Tu TV (720p)
-URL: https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
-Logo: https://i.imgur.com/OBEmXQF.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: TV Andes (720p) [Not 24/7]
-URL: https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
-Logo: https://i.ibb.co/c1YHQ8K/tvandes.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: TV FANB (576p)
-URL: http://200.59.191.177:8000/play/a0le/index.m3u8
-Logo: https://i.imgur.com/yaEyv29.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: TV Oasis Monay (1080i)
@@ -526,24 +436,14 @@ URL: https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 Logo: https://intervenhosting.net/imagenes/tvmparati.jpg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: TVS (Venezuela) (720p)
-URL: https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
-Logo: https://i.imgur.com/J8ztiAN.png
+Name: Wata Vision (1080p)
+URL: https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
+Logo: https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Vale TV (480p) [Not 24/7]
-URL: https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
-Logo: https://i.imgur.com/NMI2Wed.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Venevision (576p)
-URL: http://181.78.8.199:8000/play/a0if/index.m3u8
-Logo: https://i.imgur.com/gm1m8hW.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Venevision Internacional (720p)
-URL: https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
-Logo: https://i.imgur.com/vtGED07.jpg
+Name: Onza TV (1080p)
+URL: https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+Logo: https://i.imgur.com/usrP6T2.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: Venezolana de Television (1080p)
@@ -551,9 +451,114 @@ URL: https://cdnbarinas.tvzamora.com/vtv/index.m3u8
 Logo: https://i.imgur.com/FeRTDqz.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Wata Vision (1080p)
-URL: https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
-Logo: https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6957c378f20b5c77b1942a25/240b9ab5a_IMG_1222.jpeg
+Name: Globovision (720p)
+URL: https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+Logo: https://i.imgur.com/v6nRdxQ.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Tu TV (720p)
+URL: https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
+Logo: https://i.imgur.com/OBEmXQF.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TVS (720p)
+URL: https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
+Logo: https://i.imgur.com/J8ztiAN.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Venevision Internacional (720p)
+URL: https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+Logo: https://i.imgur.com/vtGED07.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TV FANB (576p)
+URL: http://200.59.191.177:8000/play/a0le/index.m3u8
+Logo: https://i.imgur.com/yaEyv29.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Venevision (576p)
+URL: http://181.78.8.199:8000/play/a0if/index.m3u8
+Logo: https://i.imgur.com/gm1m8hW.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Isla TV (480p)
+URL: https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
+Logo: https://i.imgur.com/l11Ixhi.jpeg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: IVC (480p)
+URL: http://200.59.191.177:8000/play/a00j/index.m3u8
+Logo: https://i.imgur.com/HyXYR2o.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Grande TV
+URL: https://vs20.live.opencaster.com/grande41_0b593479/index.m3u8
+Logo: https://i.imgur.com/jxCirrP.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TAM TV
+URL: https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Monagas Vision (720p) [Not 24/7]
+URL: https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
+Logo: https://i.imgur.com/yfgTa2d.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Oasis Television (720p) [Not 24/7]
+URL: http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
+Logo: https://i.imgur.com/TEr1U90.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Siembra TV (720p) [Not 24/7]
+URL: https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
+Logo: https://i.imgur.com/zRX91Xr.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Somos TV (720p) [Not 24/7]
+URL: https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
+Logo: https://i.imgur.com/jOroeJZ.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Telebocono (720p) [Not 24/7]
+URL: https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
+Logo: https://i.imgur.com/YDE4Jsi.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Torococo TV (720p) [Not 24/7]
+URL: https://us.streaminghd.cl/torococotelevision/video.m3u8
+Logo: https://i.ibb.co/9N7Scn8/1400-Torococo-TV.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TV Andes (720p) [Not 24/7]
+URL: https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
+Logo: https://i.ibb.co/c1YHQ8K/tvandes.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: GlobalTV (480p) [Not 24/7]
+URL: https://streamtv.intervenhosting.net:3179/live/globaltvlive.m3u8
+Logo: https://imgur.com/hzM9D9L.jpg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Portuguesa Television (480p) [Not 24/7]
+URL: https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
+Logo: https://i.imgur.com/jHUSfGz.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Telecentro (480p) [Not 24/7]
+URL: https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+Logo: https://i.imgur.com/QtRNfaj.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Vale TV (480p) [Not 24/7]
+URL: https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
+Logo: https://i.imgur.com/NMI2Wed.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: TRT (410p) [Not 24/7]
+URL: https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -592,19 +597,19 @@ Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_p
 --------------------------------------------------
 
 Group: Kids
-Name: 123TV (480p)
-URL: http://200.59.191.177:8000/play/a0lb/index.m3u8
-Logo: https://i.imgur.com/xXGeZms.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Nickelodeon Latin America (1080p)
 URL: http://181.78.79.131:8000/play/a0qm
 Logo: https://i.imgur.com/E84jnP8.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
+Name: 123TV (480p)
+URL: http://200.59.191.177:8000/play/a0lb/index.m3u8
+Logo: https://i.imgur.com/xXGeZms.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
 
 Group: Legislative
-Name: ANTV (Venezuela) (720p)
+Name: ANTV (720p)
 URL: http://181.78.8.199:8000/play/a0fo/index.m3u8
 Logo: https://i.imgur.com/Qm88HT0.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
@@ -657,24 +662,24 @@ URL: http://204.157.96.12:25461/play/qouZrBRqisw6-KaJYNM6fIIobVGd6tURpgKPISfEUb6
 Logo: https://masnetwork.com.ve/wp-content/uploads/2019/01/xmas-netw-470x470.png.pagespeed.ic_.CXtjneejLe.png
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_xtraplus_102420.m3u
 --------------------------------------------------
-Name: BTA TV (720p)
-URL: https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
-Logo: https://i.imgur.com/vygOosC.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Italianissimo (360p) [Not 24/7]
-URL: https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
-Logo: https://i.imgur.com/JCpbUZB.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: LaPuraCrema Television (1080p)
 URL: https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 Logo: https://i.imgur.com/EJf1eRt.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
+Name: BTA TV (720p)
+URL: https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
+Logo: https://i.imgur.com/vygOosC.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
 Name: Optiradio FM SD (480i) [Not 24/7]
 URL: https://cdn.kift.live/live/optiradiotv/index.m3u8
 Logo: https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Italianissimo (360p) [Not 24/7]
+URL: https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8
+Logo: https://i.imgur.com/JCpbUZB.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: Oxigeno TV (360p) [Not 24/7]
@@ -719,11 +724,6 @@ URL: http://181.78.211.244:8005/play/a0cc/index.m3u8
 Logo: https://i.imgur.com/P50VjRX.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Telesur English (480p)
-URL: https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
-Logo: https://i.imgur.com/P50VjRX.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Telesur English HD (1080p)
 URL: https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8
 Logo: https://i.imgur.com/P50VjRX.png
@@ -737,6 +737,11 @@ Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 Name: UN24 (720p)
 URL: https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
 Logo: https://i.imgur.com/nGJlulj.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Telesur English (480p)
+URL: https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
+Logo: https://i.imgur.com/P50VjRX.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -763,19 +768,19 @@ URL: https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 Logo: https://i.imgur.com/iZMDddR.png
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_xtraplus_102420.m3u
 --------------------------------------------------
-Name: Alcance TV (Venezuela) (720p)
+Name: Alcance TV (720p)
 URL: https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8
 Logo: https://i.imgur.com/veeuqS1.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: Audaz TV (432p) [Not 24/7]
-URL: https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
-Logo: https://i.imgur.com/QtCgtZq.jpg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: LGD Television (720p)
 URL: https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8
 Logo: https://i.imgur.com/a9E0DTY.jpeg
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Audaz TV (432p) [Not 24/7]
+URL: https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8
+Logo: https://i.imgur.com/QtCgtZq.jpg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: Proclamacion TV [Not 24/7]
@@ -819,29 +824,9 @@ URL: https://epg.provider.plex.tv/library/parts/608049affa2b8ae93c2c42d2-666337f
 Logo: https://i.pinimg.com/736x/bd/ab/68/bdab6851e7bb4bee055f6d6f55900de2.jpg
 Source: https://raw.githubusercontent.com/Nuelmaos/ipTV/refs/heads/Inicio/modo_prueba_92430.m3u
 --------------------------------------------------
-Name: AS3 Sport TV (1080p)
-URL: https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-Logo: https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports",ESPN 3 Latin America (1080p)
-URL: https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports",ESPN 4 Latin America (1080p)
-URL: https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: ESPN 5 Latin America (1080p)
 URL: http://181.78.12.119:16123/play/ch19/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
-Name: ESPN 6 Latin America (1080p)
-URL: http://38.250.174.39:8199/play/a01a/index.m3u8
-Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: ESPN 7 Latin America (1080p)
@@ -854,14 +839,34 @@ URL: http://181.78.211.244:8005/play/a08q/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
-Name: Meridiano TV (576p)
-URL: http://181.78.8.199:8000/play/a0fr/index.m3u8
-Logo: https://i.imgur.com/I6gsUqD.png
+Name: like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports",ESPN 3 Latin America (1080p)
+URL: https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports",ESPN 4 Latin America (1080p)
+URL: https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: ESPN 6 Latin America (1080p)
+URL: http://38.250.174.39:8199/play/a01a/index.m3u8
+Logo: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: AS3 Sport TV (1080p)
+URL: https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+Logo: https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 Name: SportsMax News (1080p)
 URL: http://181.79.86.130:8000/play/a081/index.m3u8
 Logo: https://i.imgur.com/IjN1Nhm.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Meridiano TV (576p)
+URL: http://181.78.8.199:8000/play/a0fr/index.m3u8
+Logo: https://i.imgur.com/I6gsUqD.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
@@ -873,11 +878,6 @@ Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
 Group: Undefined
-Name: Conexion TV (1080p)
-URL: https://stream.conexion.com.ve:3468/hybrid/play.m3u8
-Logo: https://intervenhosting.net/roku/conexiontv/conexiontv1.png
-Source: https://iptv-org.github.io/iptv/countries/ve.m3u
---------------------------------------------------
 Name: Space Alternate (1080p)
 URL: https://cdnbarinas.tvzamora.com/space/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png
@@ -896,6 +896,11 @@ Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 Name: USA Network Latin America (1080p)
 URL: http://138.121.15.230:9002/USA/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ve.m3u
+--------------------------------------------------
+Name: Conexion TV (1080p)
+URL: https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+Logo: https://intervenhosting.net/roku/conexiontv/conexiontv1.png
 Source: https://iptv-org.github.io/iptv/countries/ve.m3u
 --------------------------------------------------
 
