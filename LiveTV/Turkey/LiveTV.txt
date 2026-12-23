@@ -12224,19 +12224,19 @@ Source: https://raw.githubusercontent.com/Efeisot/iptv/refs/heads/main/index.m3u
 --------------------------------------------------
 
 Group: Animation;Kids
-Name: Cartoon Network
+Name: Cartoon Network (Turkiye)
 URL: http://176.65.153.40:6002/play/a013/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Disney Jr. (Turkiye) (1080p) [Geo-blocked]
+URL: https://saran-live.ercdn.net/disneyjunior/index.m3u8
+Logo: https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Spacetoon Turkey (720p) [Not 24/7]
 URL: https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Disney Jr. (1080p) [Geo-blocked]
-URL: https://saran-live.ercdn.net/disneyjunior/index.m3u8
-Logo: https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
@@ -12302,13 +12302,23 @@ Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
 Group: Education;Outdoor
-Name: Agro TV (1080p)
+Name: Agro TV (Turkiye) (1080p)
 URL: https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 Logo: https://i.imgur.com/ls9NLa4.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
 Group: Entertainment
+Name: 4U TV (720p)
+URL: https://hls.4utv.live/hls/stream.m3u8
+Logo: https://i.imgur.com/PexhKwp.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",BBC First Turkiye
+URL: http://88.212.7.14/live/bbc_first/index.m3u8
+Logo: https://i.imgur.com/UBoBYUI.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Edessa TV (1080p)
 URL: https://canli.edessatv.com/hls/stream.m3u8
 Logo: https://i.imgur.com/rhU6j9I.png
@@ -12319,9 +12329,9 @@ URL: https://parsa-tv.ya267961.workers.dev/Euro-Star
 Logo: https://i.imgur.com/kb165Ot.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: 4U TV (720p)
-URL: https://hls.4utv.live/hls/stream.m3u8
-Logo: https://i.imgur.com/PexhKwp.png
+Name: Kanal 7 Avrupa (720p) [Not 24/7]
+URL: https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+Logo: https://i.imgur.com/wlfyj5l.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: NOW (720p)
@@ -12334,106 +12344,11 @@ URL: https://turkhls.persiana.live/hls/stream.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",BBC First Turkiye
-URL: http://88.212.7.14/live/bbc_first/index.m3u8
-Logo: https://i.imgur.com/UBoBYUI.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kanal 7 Avrupa (720p) [Not 24/7]
-URL: https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
-Logo: https://i.imgur.com/wlfyj5l.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 
 Group: General
 Name: A2TV (1080p)
 URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 Logo: https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Anadolu Net TV (1080p)
-URL: https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
-Logo: https://www.anadolunettv.com/d/r/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: ATV (1080p)
-URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-Logo: https://i.imgur.com/HyVUwFC.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: ATV Alanya (1080p)
-URL: https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-Logo: https://i.imgur.com/bUwarR0.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Bi Kanal (1080p)
-URL: https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
-Logo: https://www.bikanal.com/frontend/img/logo.webp
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Cine 1 (1080p)
-URL: https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-Logo: https://www.cine1.com.tr/img/cine1loogo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kanal 23 (1080p)
-URL: https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
-Logo: https://i.imgur.com/3br8RCq.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kanal D (1080p)
-URL: https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-Logo: https://i.imgur.com/9o1atM6.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kocaeli TV (1080p)
-URL: https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
-Logo: https://i.imgur.com/LeTP4zq.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Meltem TV (1080p)
-URL: https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
-Logo: https://i.imgur.com/C3m6w5S.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: NTV (1080p)
-URL: https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Pati TV (1080p)
-URL: https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
-Logo: https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Sozcu TV (1080p)
-URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
-Logo: https://i.imgur.com/BxpdvsG.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TV8 (1080p)
-URL: https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-Logo: https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Moj TV (1080p)
-URL: https://mojhls.wns.live/hls/stream.m3u8
-Logo: https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kayi TV (1080p)
-URL: https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
-Logo: https://www.kayitv.tv/assets/kayi-tv-logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: On4 TV (1080p)
-URL: https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
-Logo: https://i.imgur.com/qGRa1KI.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: YOL TV (720p)
-URL: https://live.yoltv.com/hls/stream.m3u8
-Logo: https://i.imgur.com/rTBX6lS.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Aksu TV (720p)
@@ -12446,6 +12361,56 @@ URL: https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 Logo: https://i.imgur.com/XaJ7fp6.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Anadolu Net TV (1080p)
+URL: https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
+Logo: https://www.anadolunettv.com/d/r/logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Aras TV (576p) [Not 24/7]
+URL: http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
+Logo: https://i.imgur.com/JsDCyWG.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: ATV (Turkiye) (1080p)
+URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+Logo: https://i.imgur.com/HyVUwFC.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: ATV Alanya (1080p)
+URL: https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
+Logo: https://i.imgur.com/bUwarR0.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Benguturk TV (720p) [Not 24/7]
+URL: https://tv.ensonhaber.com/benguturk/benguturk.m3u8
+Logo: https://i.imgur.com/p3ON1oX.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Bi Kanal (1080p)
+URL: https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
+Logo: https://www.bikanal.com/frontend/img/logo.webp
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Cay TV (720p) [Geo-blocked]
+URL: https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
+Logo: https://i.imgur.com/ndupxwu.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Cine 1 (1080p)
+URL: https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+Logo: https://www.cine1.com.tr/img/cine1loogo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Elsharq TV (1080p) [Not 24/7]
+URL: https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
+Logo: https://i.imgur.com/8vmfZb5.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: ERTV (1080p) [Geo-blocked]
+URL: https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
+Logo: https://i.imgur.com/VDGEPrD.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: ETV Kayseri (720p)
 URL: https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 Logo: https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj
@@ -12456,39 +12421,19 @@ URL: https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 Logo: https://i.imgur.com/x9kHsXo.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Hunat TV (720p) [Geo-blocked]
+URL: https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
+Logo: https://i.imgur.com/NrxHGnb.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Kanal 12 (720p)
 URL: https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
 Logo: https://i.imgur.com/51xCkXG.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Konya Olay TV (720p)
-URL: https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
-Logo: https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: MTurk TV (720p)
-URL: https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
-Logo: https://i.imgur.com/xj1gvrq.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Van 65 TV (720p)
-URL: https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
-Logo: https://van65tv.com/assets/images/logo/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Elsharq TV (1080p) [Not 24/7]
-URL: https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-Logo: https://i.imgur.com/8vmfZb5.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kent Turk (1080p) [Not 24/7]
-URL: https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
-Logo: https://i.imgur.com/FQKPjsm.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Benguturk TV (720p) [Not 24/7]
-URL: https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-Logo: https://i.imgur.com/p3ON1oX.png
+Name: Kanal 23 (1080p)
+URL: https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
+Logo: https://i.imgur.com/3br8RCq.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Kanal 26 (720p) [Not 24/7]
@@ -12501,34 +12446,14 @@ URL: https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Kanal D (Turkiye) (1080p)
+URL: https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+Logo: https://i.imgur.com/9o1atM6.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Kanal Firat (720p) [Not 24/7]
 URL: https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
 Logo: https://i.imgur.com/3o8Rokp.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Line TV (720p) [Not 24/7]
-URL: https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
-Logo: https://i.imgur.com/6GNp7f8.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Aras TV (576p) [Not 24/7]
-URL: http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-Logo: https://i.imgur.com/JsDCyWG.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: ERTV (1080p) [Geo-blocked]
-URL: https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-Logo: https://i.imgur.com/VDGEPrD.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Cay TV (720p) [Geo-blocked]
-URL: https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
-Logo: https://i.imgur.com/ndupxwu.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Hunat TV (720p) [Geo-blocked]
-URL: https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
-Logo: https://i.imgur.com/NrxHGnb.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Kay TV (576p) [Geo-blocked]
@@ -12536,11 +12461,86 @@ URL: https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 Logo: https://i.imgur.com/MymuDJ1.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Kayi TV (1080p)
+URL: https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+Logo: https://www.kayitv.tv/assets/kayi-tv-logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Kent Turk (1080p) [Not 24/7]
+URL: https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
+Logo: https://i.imgur.com/FQKPjsm.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Kocaeli TV (1080p)
+URL: https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
+Logo: https://i.imgur.com/LeTP4zq.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Konya Olay TV (720p)
+URL: https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+Logo: https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Line TV (720p) [Not 24/7]
+URL: https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
+Logo: https://i.imgur.com/6GNp7f8.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Meltem TV (1080p)
+URL: https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
+Logo: https://i.imgur.com/C3m6w5S.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Moj TV (1080p)
+URL: https://mojhls.wns.live/hls/stream.m3u8
+Logo: https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: MTurk TV (720p)
+URL: https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
+Logo: https://i.imgur.com/xj1gvrq.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: NTV (Turkiye) (1080p)
+URL: https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: On4 TV (1080p)
+URL: https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
+Logo: https://i.imgur.com/qGRa1KI.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Pati TV (1080p)
+URL: https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
+Logo: https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Sozcu TV (1080p)
+URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
+Logo: https://i.imgur.com/BxpdvsG.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TV8 (Turkiye) (1080p)
+URL: https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+Logo: https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/960px-Tv8_Yeni_Logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Van 65 TV (720p)
+URL: https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
+Logo: https://van65tv.com/assets/images/logo/logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: YOL TV (720p)
+URL: https://live.yoltv.com/hls/stream.m3u8
+Logo: https://i.imgur.com/rTBX6lS.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 
 Group: Kids
-Name: TRT Cocuk (1440p)
-URL: https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png
+Name: BabyTV Turkiye [Geo-blocked]
+URL: https://saran-live.ercdn.net/babytv/index.m3u8
+Logo: https://i.imgur.com/4BDJ5FT.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Minika Cocuk (720p)
@@ -12553,26 +12553,26 @@ URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 Logo: https://i.imgur.com/qIoipDq.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: TRT Cocuk (1440p)
+URL: https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: TRT Diyanet Cocuk (720p)
 URL: https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 Logo: https://i.imgur.com/8PmXz9t.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: BabyTV Turkiye [Geo-blocked]
-URL: https://saran-live.ercdn.net/babytv/index.m3u8
-Logo: https://i.imgur.com/4BDJ5FT.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 
 Group: Lifestyle
+Name: DMAX (Turkiye) (1080p)
+URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Fortuna TV (1080p)
 URL: https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 Logo: https://i.imgur.com/ZbUSlOC.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: DMAX (1080p)
-URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
@@ -12584,14 +12584,44 @@ Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
 Group: Music
+Name: Dream Turk (720p)
+URL: https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
+Logo: https://i.imgur.com/vJ8VaZi.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: KN Music TV (1080p)
 URL: https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 Logo: https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Kral Pop TV (720p)
+URL: https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
+Logo: https://i.imgur.com/ch365lh.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Med Muzik (1080p)
 URL: http://54.36.110.140/live3/live3.m3u8
 Logo: https://i.imgur.com/gtUFmCD.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Number 1 Ask (720p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+Logo: https://i.imgur.com/slwbux7.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Number 1 Damar (720p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+Logo: https://i.imgur.com/rYtbAGZ.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Number 1 Dance (720p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
+Logo: https://i.imgur.com/ZM4PSyq.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Number 1 TV (720p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
+Logo: https://i.imgur.com/02cDIBi.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Power Dance (1080p)
@@ -12619,76 +12649,11 @@ URL: https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 Logo: https://i.imgur.com/a5nW3HU.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Dream Turk (720p)
-URL: https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
-Logo: https://i.imgur.com/vJ8VaZi.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Kral Pop TV (720p)
-URL: https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
-Logo: https://i.imgur.com/ch365lh.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Number 1 Ask (720p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
-Logo: https://i.imgur.com/slwbux7.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Number 1 Damar (720p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
-Logo: https://i.imgur.com/rYtbAGZ.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Number 1 Dance (720p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-Logo: https://i.imgur.com/ZM4PSyq.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Number 1 TV (720p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-Logo: https://i.imgur.com/02cDIBi.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 
 Group: News
-Name: A Haber (1080p)
-URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: CNN Turk (1080p)
-URL: http://85.117.61.84/cnnturk/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Flash Haber TV (1080p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Halk TV SD (1080p)
-URL: https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-Logo: https://i.imgur.com/xM0HA30.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Mekameleen TV (1080p)
-URL: https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
-Logo: https://i.imgur.com/q7iVchl.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TurkHaber TV (1080p)
-URL: https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
-Logo: https://i.imgur.com/2AcRKdL.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: A Para (1080p)
-URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
-Logo: https://i.imgur.com/GjHnq0c.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: A News (1080p)
-URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
-Logo: https://i.imgur.com/6tWCzTp.png
+Name: 24 TV (1080p)
+URL: https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
+Logo: https://i.imgur.com/8FO41es.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: 360 (1080p)
@@ -12696,14 +12661,44 @@ URL: https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 Logo: https://i.imgur.com/agn47sQ.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: 24 TV (1080p)
-URL: https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
-Logo: https://i.imgur.com/8FO41es.png
+Name: A Haber (1080p)
+URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: AS TV (900p)
+Name: A News (1080p)
+URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+Logo: https://i.imgur.com/6tWCzTp.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: A Para (1080p)
+URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
+Logo: https://i.imgur.com/GjHnq0c.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Almahriah TV (576p)
+URL: https://starmenajo.com/hls/almahriah/index.m3u8
+Logo: https://i.imgur.com/GgEeTNr.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: AS TV (Turkiye) (900p)
 URL: https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 Logo: https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: CBC (Azerbaijan) [Geo-blocked]
+URL: http://185.118.50.218/cbc/video.m3u8
+Logo: https://i.imgur.com/wVT0dwO.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: CNN Turk (1080p)
+URL: http://85.117.61.84/cnnturk/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: DHA (720p) [Not 24/7]
+URL: https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+Logo: https://i.imgur.com/VZhag2x.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Ekoturk (720p)
@@ -12716,29 +12711,14 @@ URL: https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 Logo: https://i.ibb.co/wBwmB1T/iY0osc7.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Flash Haber TV (1080p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
+Logo: https://buddytv.netlify.app/img/no-logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Guneydogu TV (720p)
 URL: https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 Logo: https://i.imgur.com/JT5pp3Y.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TGRT Haber (720p)
-URL: https://canli.tgrthaber.com/tgrt.m3u8
-Logo: https://i.imgur.com/PrxwKDw.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TRT Haber (720p)
-URL: https://tv-trthaber.medya.trt.com.tr/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Almahriah TV (576p)
-URL: https://starmenajo.com/hls/almahriah/index.m3u8
-Logo: https://i.imgur.com/GgEeTNr.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: DHA (720p) [Not 24/7]
-URL: https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
-Logo: https://i.imgur.com/VZhag2x.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Haber61 TV (720p) [Not 24/7]
@@ -12756,18 +12736,48 @@ URL: https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 Logo: https://i.imgur.com/6Tw3rUp.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: Halk TV SD (1080p)
+URL: https://halktv-live.daioncdn.net/halktv/halktv.m3u8
+Logo: https://i.imgur.com/xM0HA30.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Mekameleen TV (1080p)
+URL: https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+Logo: https://i.imgur.com/q7iVchl.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: OlayTurk TV (720p) [Geo-blocked]
 URL: https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 Logo: https://i.imgur.com/e9ca6gc.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: CBC [Geo-blocked]
-URL: http://185.118.50.218/cbc/video.m3u8
-Logo: https://i.imgur.com/wVT0dwO.png
+Name: TGRT Haber (720p)
+URL: https://canli.tgrthaber.com/tgrt.m3u8
+Logo: https://i.imgur.com/PrxwKDw.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TRT Haber (720p)
+URL: https://tv-trthaber.medya.trt.com.tr/master.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TurkHaber TV (1080p)
+URL: https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
+Logo: https://i.imgur.com/2AcRKdL.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
 Group: Religious
+Name: Al-Rafidain TV (720p) [Not 24/7]
+URL: https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
+Logo: https://i.imgur.com/rjXDCN5.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Al-Zahra TV Turkic (720p) [Not 24/7]
+URL: https://live.al-zahratv.com/live/playlist.m3u8
+Logo: https://i.imgur.com/QEHKGnG.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: Diyar TV (720p)
 URL: https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
 Logo: https://i.imgur.com/qWkHjRA.png
@@ -12783,66 +12793,36 @@ URL: http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 Logo: https://i.imgur.com/u02FSgI.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Al-Rafidain TV (720p) [Not 24/7]
-URL: https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
-Logo: https://i.imgur.com/rjXDCN5.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Al-Zahra TV Turkic (720p) [Not 24/7]
-URL: https://live.al-zahratv.com/live/playlist.m3u8
-Logo: https://i.imgur.com/QEHKGnG.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 
 Group: Sports
-Name: Eurosport 1 Turkiye (1080p)
-URL: https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
-Logo: https://i.imgur.com/olQJgm7.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 Name: A Spor SD (1080p)
 URL: https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 Logo: https://i.imgur.com/ZhkZzLf.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: HTSpor TV (1080p)
-URL: https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-Logo: https://www.htspor.com/images/manifest/social-share-logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TJK TV (1080p)
-URL: https://tjktv-live.tjk.org/tjktv.m3u8
-Logo: https://i.imgur.com/3zHdkYG.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Tivibu Spor (1080p)
-URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-Logo: https://i.imgur.com/qvrKQY3.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 Name: beIN Sports 1 Turk (1080p)
-URL: http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
+URL: http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: beIN Sports 2 Turk (1080p)
-URL: http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+URL: http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: beIN Sports 3 Turk (1080p)
-URL: http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+URL: http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: beIN Sports 4 Turk (1080p)
-URL: http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+URL: http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: FB TV (720p)
-URL: http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
-Logo: https://i.imgur.com/qBVqtYd.png
+Name: Eurosport 1 Turkiye (1080p)
+URL: https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85
+Logo: https://i.imgur.com/olQJgm7.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: Eurosport 2 Turkiye
@@ -12850,8 +12830,28 @@ URL: https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 Logo: https://i.imgur.com/f56dHgR.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: FB TV (720p)
+URL: http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
+Logo: https://i.imgur.com/qBVqtYd.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: HTSpor TV (1080p)
+URL: https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+Logo: https://www.htspor.com/images/manifest/social-share-logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Tivibu Spor (1080p)
+URL: https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+Logo: https://i.imgur.com/qvrKQY3.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: TJK TV 2 (1080p) [Not 24/7]
 URL: https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
+Logo: https://i.imgur.com/3zHdkYG.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TJK TV (1080p)
+URL: https://tjktv-live.tjk.org/tjktv.m3u8
 Logo: https://i.imgur.com/3zHdkYG.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
@@ -12886,59 +12886,14 @@ Source: https://raw.githubusercontent.com/Efeisot/iptv/refs/heads/main/index.m3u
 --------------------------------------------------
 
 Group: Undefined
-Name: TRT 1 (1440p)
-URL: https://tv-trt1.medya.trt.com.tr/master.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Ilke TV (1080p)
-URL: https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-Logo: https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Power TV (1080p)
-URL: https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
-Logo: https://i.imgur.com/XSL1gd7.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Sat 7 Turk (1080p)
-URL: https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
-Logo: https://i.imgur.com/cKQIK4i.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Tele 1 (1080p)
-URL: https://tele1-live.ercdn.net/tele1/tele1.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TV 264 (1080p)
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-Logo: https://i.imgur.com/tudXdOZ.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Vav TV (1080p)
-URL: https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-Logo: https://i.imgur.com/jw0gB8L.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TV 42 (1080p)
-URL: https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
-Logo: https://www.tv42.com.tr/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Show Turk (1080p)
-URL: https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
-Logo: https://i.imgur.com/fdZpGDj.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: TV 4 (1080p)
-URL: https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
-Logo: https://i.imgur.com/UpsQsbd.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
 Name: Bir TV (720p)
 URL: https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 Logo: https://birtv.tv/assets/upload/637f83951df60.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Bric ve Satranc TV (480p) [Not 24/7]
+URL: http://139.162.182.79/live/test/index.m3u8
+Logo: https://i.imgur.com/TXDV1ty.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: ES TV (720p)
@@ -12946,12 +12901,67 @@ URL: https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 Logo: https://i.imgur.com/epAEBrp.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
+Name: ETV Manisa (1080p) [Not 24/7]
+URL: https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
+Logo: https://i.ibb.co/QKXtdkz/sOd3INg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: FX (Turkiye) [Geo-blocked]
+URL: https://saran-live.ercdn.net/fx/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Icel TV (1080p) [Not 24/7]
+URL: https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
+Logo: https://i.imgur.com/CGwImKv.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Ilke TV (1080p)
+URL: https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
+Logo: https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Mercan TV (576p) [Not 24/7]
+URL: https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
+Logo: https://i.imgur.com/3CWV8bS.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: OBB TV (480p)
+URL: https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
+Logo: https://obbtv.com/obbtv-yeni/assets/logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Power TV (Turkiye) (1080p)
+URL: https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
+Logo: https://i.imgur.com/XSL1gd7.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
 Name: PowerTurk TV (720p)
 URL: https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
 Logo: https://i.imgur.com/9OPoXQG.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Star TV (720p)
+Name: Sat 7 Turk (1080p)
+URL: https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
+Logo: https://i.imgur.com/cKQIK4i.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Semerkand TV (1080p) [Not 24/7]
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
+Logo: https://i.imgur.com/UVGGrQd.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Show Turk (1080p)
+URL: https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+Logo: https://i.imgur.com/fdZpGDj.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Show TV (1080p) [Geo-blocked]
+URL: https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
+Logo: https://i.imgur.com/1l7SCCu.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Star TV (Turkiye) (720p)
 URL: https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 Logo: https://i.imgur.com/9O3DHRB.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
@@ -12959,6 +12969,26 @@ Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 Name: TBMM TV (720p)
 URL: https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/TBMM_TV_logo.svg/960px-TBMM_TV_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Tele 1 (1080p)
+URL: https://tele1-live.ercdn.net/tele1/tele1.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/tr/4/43/Tele1_logosu.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: Trabzon Buyuksehir Belediyesi TV
+URL: https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
+Logo: https://tbbweb.tv/img/logo.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TRT 1 (1440p)
+URL: https://tv-trt1.medya.trt.com.tr/master.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png
+Source: https://iptv-org.github.io/iptv/countries/tr.m3u
+--------------------------------------------------
+Name: TRT 2 (1440p) [Geo-blocked]
+URL: https://tv-trt2.medya.trt.com.tr/master.m3u8
+Logo: https://i.imgur.com/iOCQdyD.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: TRT Avaz (720p)
@@ -12976,44 +13006,19 @@ URL: https://tv-trtturk.medya.trt.com.tr/master.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: TV 1 (720p)
+Name: TV 1 (Turkiye) (720p)
 URL: https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 Logo: https://i.imgur.com/8CtrYVb.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Urfa Natik TV (720p)
-URL: https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
-Logo: https://i.imgur.com/8KO0uxn.png
+Name: TV 4 (1080p)
+URL: https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
+Logo: https://i.imgur.com/UpsQsbd.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Zarok TV (720p)
-URL: https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-Logo: https://i.imgur.com/o0eevnb.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: OBB TV (480p)
-URL: https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
-Logo: https://obbtv.com/obbtv-yeni/assets/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Trabzon Buyuksehir Belediyesi TV
-URL: https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
-Logo: https://tbbweb.tv/img/logo.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: ETV Manisa (1080p) [Not 24/7]
-URL: https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
-Logo: https://i.ibb.co/QKXtdkz/sOd3INg.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Icel TV (1080p) [Not 24/7]
-URL: https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
-Logo: https://i.imgur.com/CGwImKv.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: Semerkand TV (1080p) [Not 24/7]
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-Logo: https://i.imgur.com/UVGGrQd.png
+Name: TV 42 (1080p)
+URL: https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+Logo: https://www.tv42.com.tr/logo.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: TV 52 (720p) [Not 24/7]
@@ -13021,9 +13026,9 @@ URL: https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 Logo: https://i.imgur.com/k4R5CzO.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Mercan TV (576p) [Not 24/7]
-URL: https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
-Logo: https://i.imgur.com/3CWV8bS.png
+Name: TV 264 (1080p)
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
+Logo: https://i.imgur.com/tudXdOZ.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 Name: TV Den (576p) [Not 24/7]
@@ -13031,24 +13036,19 @@ URL: http://canli.tvden.com.tr/hls/live.m3u8
 Logo: https://i.imgur.com/Uhg95Ze.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Bric ve Satranc TV (480p) [Not 24/7]
-URL: http://139.162.182.79/live/test/index.m3u8
-Logo: https://i.imgur.com/TXDV1ty.png
+Name: Urfa Natik TV (720p)
+URL: https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
+Logo: https://i.imgur.com/8KO0uxn.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: TRT 2 (1440p) [Geo-blocked]
-URL: https://tv-trt2.medya.trt.com.tr/master.m3u8
-Logo: https://i.imgur.com/iOCQdyD.png
+Name: Vav TV (1080p)
+URL: https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
+Logo: https://i.imgur.com/jw0gB8L.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
-Name: Show TV (1080p) [Geo-blocked]
-URL: https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
-Logo: https://i.imgur.com/1l7SCCu.png
-Source: https://iptv-org.github.io/iptv/countries/tr.m3u
---------------------------------------------------
-Name: FX [Geo-blocked]
-URL: https://saran-live.ercdn.net/fx/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png
+Name: Zarok TV (720p)
+URL: https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+Logo: https://i.imgur.com/o0eevnb.png
 Source: https://iptv-org.github.io/iptv/countries/tr.m3u
 --------------------------------------------------
 
