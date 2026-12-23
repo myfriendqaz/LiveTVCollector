@@ -792,13 +792,13 @@
     "img": "https://i.imgur.com/vylHBC8.png"
   },
   {
-    "name": "NAT TV (1080p)",
+    "name": "3HD (576p)",
     "type": "General",
-    "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/a7tNaD5.png"
+    "url": "https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8",
+    "img": "https://i.imgur.com/YRiulCU.png"
   },
   {
-    "name": "Channel 5 (1080p)",
+    "name": "Channel 5 (Thailand) (1080p)",
     "type": "General",
     "url": "https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8",
     "img": "https://i.imgur.com/wOIaqg7.png"
@@ -810,58 +810,16 @@
     "img": "https://i.imgur.com/SBCIwek.png"
   },
   {
-    "name": "Charoen Cable 37 TV (1080p)",
-    "type": "General",
-    "url": "http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8",
-    "img": "https://www.cabletv.co.th/wp-content/uploads/2023/01/Artboard-3.png"
-  },
-  {
-    "name": "NBT 2 HD (1080p)",
-    "type": "General",
-    "url": "https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8",
-    "img": "https://i.imgur.com/IJh6SHb.png"
-  },
-  {
-    "name": "Vipa TV (1080p)",
-    "type": "General",
-    "url": "https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8",
-    "img": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Vipa%20TV.jpg"
-  },
-  {
-    "name": "Mangorn (720p)",
-    "type": "General",
-    "url": "http://49.0.87.24:1936/HDDragon/Dragon/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "GMM 25 (720p)",
-    "type": "General",
-    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8",
-    "img": "https://i.imgur.com/uARba6N.png"
-  },
-  {
-    "name": "One 31 (720p)",
-    "type": "General",
-    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8",
-    "img": "https://i.imgur.com/HXFNbuc.png"
-  },
-  {
-    "name": "3HD (576p)",
-    "type": "General",
-    "url": "https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8",
-    "img": "https://i.imgur.com/YRiulCU.png"
-  },
-  {
-    "name": "Channel 8 (576p)",
+    "name": "Channel 8 (Thailand) (576p)",
     "type": "General",
     "url": "https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8",
     "img": "https://i.imgur.com/P3c5jAu.png"
   },
   {
-    "name": "MCOT HD (576p)",
+    "name": "Charoen Cable 37 TV (1080p)",
     "type": "General",
-    "url": "https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8",
-    "img": "https://i.imgur.com/ejPxGmU.png"
+    "url": "http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8",
+    "img": "https://www.cabletv.co.th/wp-content/uploads/2023/01/Artboard-3.png"
   },
   {
     "name": "Dopa Channel",
@@ -870,10 +828,40 @@
     "img": "https://i.imgur.com/Z9vxti4.png"
   },
   {
+    "name": "GMM 25 (720p)",
+    "type": "General",
+    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8",
+    "img": "https://i.imgur.com/uARba6N.png"
+  },
+  {
     "name": "Halal TV",
     "type": "General",
     "url": "https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8",
     "img": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/halal-tv-th.png"
+  },
+  {
+    "name": "Mangorn (720p)",
+    "type": "General",
+    "url": "http://49.0.87.24:1936/HDDragon/Dragon/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "MCOT HD (576p)",
+    "type": "General",
+    "url": "https://live-us1.thaimomo.com/live-as/chmcothd-3/playlist.m3u8",
+    "img": "https://i.imgur.com/ejPxGmU.png"
+  },
+  {
+    "name": "NAT TV (1080p)",
+    "type": "General",
+    "url": "https://livefta.malimarcdn.com/ftaedge00/nat.sdp/playlist.m3u8",
+    "img": "https://i.imgur.com/a7tNaD5.png"
+  },
+  {
+    "name": "NBT 2 HD (1080p)",
+    "type": "General",
+    "url": "https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8",
+    "img": "https://i.imgur.com/IJh6SHb.png"
   },
   {
     "name": "NBT TV Chiang Mai",
@@ -882,22 +870,16 @@
     "img": "https://i.imgur.com/u0Zv1yb.png"
   },
   {
-    "name": "BTL TV (1080p)",
-    "type": "Religious",
-    "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
-    "img": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
+    "name": "One 31 (720p)",
+    "type": "General",
+    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8",
+    "img": "https://i.imgur.com/HXFNbuc.png"
   },
   {
-    "name": "Boonniyom TV (720p)",
-    "type": "Religious",
-    "url": "https://live.x2.co.th/live/bntv.m3u8",
-    "img": "https://i.imgur.com/KvdFCD5.png"
-  },
-  {
-    "name": "TV Muslim Thailand",
-    "type": "Religious",
-    "url": "https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8",
-    "img": "https://i.imgur.com/aCFpuzW.png"
+    "name": "Vipa TV (1080p)",
+    "type": "General",
+    "url": "https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8",
+    "img": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Vipa%20TV.jpg"
   },
   {
     "name": "13 Siam Thai (1080p)",
@@ -912,12 +894,6 @@
     "img": "https://i.imgur.com/m4nPR2L.png"
   },
   {
-    "name": "Top News (720p)",
-    "type": "News",
-    "url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
-    "img": "https://i.imgur.com/tRFnV9M.png"
-  },
-  {
     "name": "Nation TV (576p)",
     "type": "News",
     "url": "https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8",
@@ -928,6 +904,12 @@
     "type": "News",
     "url": "https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "Top News (720p)",
+    "type": "News",
+    "url": "https://live.topnews.co.th/hls/topnews_a_720.m3u8",
+    "img": "https://i.imgur.com/tRFnV9M.png"
   },
   {
     "name": "ALTV (1080p)",
@@ -1026,7 +1008,7 @@
     "img": "https://i.imgur.com/onJi2b6.png"
   },
   {
-    "name": "ETV (1080p)",
+    "name": "ETV (Thailand) (1080p)",
     "type": "Education",
     "url": "http://150.95.66.20:1935/live/livestream/playlist.m3u8",
     "img": "https://i.imgur.com/HTnQGcs.png"
@@ -1036,6 +1018,54 @@
     "type": "Education",
     "url": "http://180.180.243.239/streams/3/hls",
     "img": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png"
+  },
+  {
+    "name": "Amarin TV (576p)",
+    "type": "Entertainment",
+    "url": "https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8",
+    "img": "https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512"
+  },
+  {
+    "name": "Good Idea TV (720p) [Not 24/7]",
+    "type": "Entertainment",
+    "url": "http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8",
+    "img": "https://i.imgur.com/ETgVyTy.png"
+  },
+  {
+    "name": "Maya Channel",
+    "type": "Entertainment",
+    "url": "http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8",
+    "img": "https://i.imgur.com/UropueN.png"
+  },
+  {
+    "name": "MONO 29 (576p)",
+    "type": "Entertainment",
+    "url": "https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png"
+  },
+  {
+    "name": "World Entertainment TV 42",
+    "type": "Entertainment",
+    "url": "http://3bb.engatetv.com:25461/hstn/line/147",
+    "img": "https://i.imgur.com/03bcq49.png"
+  },
+  {
+    "name": "Baan Baan TV 73",
+    "type": "Undefined",
+    "url": "https://vdo.plathong.net/live8794/live8794/playlist.m3u8",
+    "img": "https://i.imgur.com/JGLy1Pm.png"
+  },
+  {
+    "name": "Cool Channel",
+    "type": "Undefined",
+    "url": "https://live-iptv.cool-channel.com/cool/live-720P.m3u8",
+    "img": "https://i.imgur.com/MU4E0A7.png"
+  },
+  {
+    "name": "Lanthung TV (576p)",
+    "type": "Undefined",
+    "url": "https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
     "name": "New TM (1080p)",
@@ -1050,22 +1080,16 @@
     "img": "https://i.imgur.com/GhboFGt.png"
   },
   {
+    "name": "Rama Channel",
+    "type": "Undefined",
+    "url": "https://ramach.ddns.net/live/ramalive/index.m3u8",
+    "img": "https://i.imgur.com/pnbzE2V.png"
+  },
+  {
     "name": "SBB TV (1080p)",
     "type": "Undefined",
     "url": "https://cdn-th-vip2.livestreaming.in.th/watsanghathan/watsanghathan/playlist.m3u8",
     "img": "https://i.imgur.com/B1tyK1Z.png"
-  },
-  {
-    "name": "White Channel (1080p)",
-    "type": "Undefined",
-    "url": "http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8",
-    "img": "https://i.imgur.com/Chx0AV9.png"
-  },
-  {
-    "name": "Workpoint TV (1080p)",
-    "type": "Undefined",
-    "url": "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8",
-    "img": "https://i.imgur.com/zq6Xshf.png"
   },
   {
     "name": "SBT TV (720p)",
@@ -1086,10 +1110,28 @@
     "img": "https://i.imgur.com/6AGKP0A.png"
   },
   {
-    "name": "Zabb Channel (720p)",
+    "name": "Thai Chaiyo",
     "type": "Undefined",
-    "url": "https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8",
-    "img": "https://i.imgur.com/4TMtUjW.png"
+    "url": "https://live.thaichaiyo.tv/tcy/live-transmux.m3u8",
+    "img": "https://i.imgur.com/uOfb3y1.png"
+  },
+  {
+    "name": "Thai PBS (576p)",
+    "type": "Undefined",
+    "url": "https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8",
+    "img": "https://i.imgur.com/CwalZjr.png"
+  },
+  {
+    "name": "Thaiban 83 (576p)",
+    "type": "Undefined",
+    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffcd/thaibaan/thaibaan.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "Thairath TV (576p)",
+    "type": "Undefined",
+    "url": "https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8",
+    "img": "https://i.imgur.com/qIorZoy.png"
   },
   {
     "name": "TNN16 (720p)",
@@ -1104,64 +1146,58 @@
     "img": "https://i.imgur.com/O6Xre1O.png"
   },
   {
-    "name": "Lanthung TV (576p)",
-    "type": "Undefined",
-    "url": "https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
-    "name": "Thai PBS (576p)",
-    "type": "Undefined",
-    "url": "https://live-us1.thaimomo.com/live-as/chThaipbshd-2/playlist.m3u8",
-    "img": "https://i.imgur.com/CwalZjr.png"
-  },
-  {
-    "name": "Thairath TV (576p)",
-    "type": "Undefined",
-    "url": "https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8",
-    "img": "https://i.imgur.com/qIorZoy.png"
-  },
-  {
     "name": "Umm TV (576p)",
     "type": "Undefined",
     "url": "https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8",
     "img": "https://i.imgur.com/5AV0JpL.png"
   },
   {
-    "name": "Thaiban 83 (576p)",
+    "name": "White Channel (1080p)",
     "type": "Undefined",
-    "url": "https://lb1-live-mv.v2h-cdn.com/hls/ffcd/thaibaan/thaibaan.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
+    "url": "http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8",
+    "img": "https://i.imgur.com/Chx0AV9.png"
   },
   {
-    "name": "Baan Baan TV 73",
+    "name": "Workpoint TV (1080p)",
     "type": "Undefined",
-    "url": "https://vdo.plathong.net/live8794/live8794/playlist.m3u8",
-    "img": "https://i.imgur.com/JGLy1Pm.png"
+    "url": "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8",
+    "img": "https://i.imgur.com/zq6Xshf.png"
   },
   {
-    "name": "Cool Channel",
+    "name": "Zabb Channel (720p)",
     "type": "Undefined",
-    "url": "https://live-iptv.cool-channel.com/cool/live-720P.m3u8",
-    "img": "https://i.imgur.com/MU4E0A7.png"
+    "url": "https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8",
+    "img": "https://i.imgur.com/4TMtUjW.png"
   },
   {
-    "name": "Rama Channel",
-    "type": "Undefined",
-    "url": "https://ramach.ddns.net/live/ramalive/index.m3u8",
-    "img": "https://i.imgur.com/pnbzE2V.png"
+    "name": "Boom (576p)",
+    "type": "Kids",
+    "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png"
   },
   {
-    "name": "Thai Chaiyo",
-    "type": "Undefined",
-    "url": "https://live.thaichaiyo.tv/tcy/live-transmux.m3u8",
-    "img": "https://i.imgur.com/uOfb3y1.png"
+    "name": "Boonniyom TV (720p)",
+    "type": "Religious",
+    "url": "https://live.x2.co.th/live/bntv.m3u8",
+    "img": "https://i.imgur.com/KvdFCD5.png"
   },
   {
-    "name": "Zee Nung (1080p) [Geo-blocked]",
-    "type": "Undefined",
-    "url": "https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8",
-    "img": "https://i.imgur.com/OqlxU7t.png"
+    "name": "BTL TV (Netherlands) (1080p)",
+    "type": "Religious",
+    "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
+    "img": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
+  },
+  {
+    "name": "TV Muslim Thailand",
+    "type": "Religious",
+    "url": "https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8",
+    "img": "https://i.imgur.com/aCFpuzW.png"
+  },
+  {
+    "name": "Cartoon Network Asia Thailand",
+    "type": "Animation;Kids",
+    "url": "http://103.148.210.190:8000/play/a14r",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
   },
   {
     "name": "Drama Channel (1080p)",
@@ -1176,52 +1212,10 @@
     "img": "https://i.imgur.com/q6cQzbv.png"
   },
   {
-    "name": "Amarin TV (576p)",
-    "type": "Entertainment",
-    "url": "https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8",
-    "img": "https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512"
-  },
-  {
-    "name": "MONO 29 (576p)",
-    "type": "Entertainment",
-    "url": "https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Mono_29_Logo.png"
-  },
-  {
-    "name": "Maya Channel",
-    "type": "Entertainment",
-    "url": "http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8",
-    "img": "https://i.imgur.com/UropueN.png"
-  },
-  {
-    "name": "World Entertainment TV 42",
-    "type": "Entertainment",
-    "url": "http://3bb.engatetv.com:25461/hstn/line/147",
-    "img": "https://i.imgur.com/03bcq49.png"
-  },
-  {
-    "name": "Good Idea TV (720p) [Not 24/7]",
-    "type": "Entertainment",
-    "url": "http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8",
-    "img": "https://i.imgur.com/ETgVyTy.png"
-  },
-  {
-    "name": "Boom (576p)",
-    "type": "Kids",
-    "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png"
-  },
-  {
     "name": "T Sports 7 (240p)",
     "type": "Sports",
     "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8",
     "img": "https://i.imgur.com/KyI0s5n.png"
-  },
-  {
-    "name": "Cartoon Network Asia Thailand",
-    "type": "Animation;Kids",
-    "url": "http://103.148.210.190:8000/play/a14r",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
   },
   {
     "name": "Thai Parliament Television (1080p) [Not 24/7]",
