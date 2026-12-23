@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 02:48:23",
+  "date": "2026-12-23 10:59:36",
   "channels": {
     "Uncategorized": [
       {
@@ -1109,107 +1109,265 @@
         "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8"
       }
     ],
-    "Outdoor;Sports": [
+    "Shop": [
       {
-        "name": "Red Bull TV BR (1080p)",
-        "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
-        "group": "Outdoor;Sports",
+        "name": "1001 Noites (480p)",
+        "logo": "https://i.imgur.com/dWA9y2J.png",
+        "group": "Shop",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+        "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+      }
+    ],
+    "Entertainment;General;Movies;Music": [
+      {
+        "name": "+MaisUm (720p)",
+        "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+        "group": "Entertainment;General;Movies;Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+      }
+    ],
+    "Entertainment": [
+      {
+        "name": "A&E Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14551"
+      },
+      {
+        "name": "BET Pluto TV BR",
+        "logo": "https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8"
+      },
+      {
+        "name": "Blitstv",
+        "logo": "https://i.imgur.com/FO4QTRf.jpeg",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8"
+      },
+      {
+        "name": "Cabo Frio TV (720p)",
+        "logo": "https://i.imgur.com/mPi6Wp3.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8"
+      },
+      {
+        "name": "Chroma TV (480p)",
+        "logo": "https://i.imgur.com/SnaIMgj.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8"
+      },
+      {
+        "name": "Conecta Mais TV (720p)",
+        "logo": "https://i.imgur.com/qHwTWlz.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
+      },
+      {
+        "name": "Discovery World Brazil (720p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/yNFmUkE.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8"
+      },
+      {
+        "name": "Elemental Channel (1080p)",
+        "logo": "https://i.imgur.com/8upyApg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8"
+      },
+      {
+        "name": "ElyTV (360p)",
+        "logo": "https://i.imgur.com/1eHNe91.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8"
+      },
+      {
+        "name": "Lifetime Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/LIFETIME/index.m3u8"
+      },
+      {
+        "name": "Loading (720p)",
+        "logo": "https://i.imgur.com/R0aflu1.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
+      },
+      {
+        "name": "MTV Catfish BR (720p)",
+        "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8"
+      },
+      {
+        "name": "MTV Drag",
+        "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8"
+      },
+      {
+        "name": "MTV Jovens e Maes (720p)",
+        "logo": "https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8"
+      },
+      {
+        "name": "MTV Pluto TV BR",
+        "logo": "https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8"
+      },
+      {
+        "name": "MTV Reality (720p)",
+        "logo": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8"
+      },
+      {
+        "name": "MTV Rocks",
+        "logo": "https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8"
+      },
+      {
+        "name": "MTV Shore",
+        "logo": "https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8"
+      },
+      {
+        "name": "Petlovers TV (720p)",
+        "logo": "https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Canal UOL (720p)",
+        "logo": "https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8"
+      },
+      {
+        "name": "Pluto TV Retro",
+        "logo": "https://i.imgur.com/wztO3GM.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8"
+      },
+      {
+        "name": "Rede NGT (1080p)",
+        "logo": "https://i.imgur.com/ZFN1R4B.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
+      },
+      {
+        "name": "Show do Milhao (1080p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8"
+      },
+      {
+        "name": "Sony Channel (Brazil) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
+      },
+      {
+        "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://15.204.246.24:8080/TNTHD/index.m3u8"
+      },
+      {
+        "name": "TV Curuca (360p)",
+        "logo": "https://i.imgur.com/JdCKNZ4.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"
+      },
+      {
+        "name": "TV Digital Birigui (640p)",
+        "logo": "https://i.imgur.com/B5ZTMzY.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8"
+      },
+      {
+        "name": "TV Empire (720p)",
+        "logo": "https://i.imgur.com/tT1NVfV.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8"
+      },
+      {
+        "name": "TV GRANDE NATAL HDTV BRASIL (1080p)",
+        "logo": "https://i.imgur.com/MTuErdw.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8"
+      },
+      {
+        "name": "TV Mega Brejo HD (1080i)",
+        "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
+      },
+      {
+        "name": "TV Vicosa (480p)",
+        "logo": "https://i.imgur.com/TZF55f9.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
+      },
+      {
+        "name": "TV+Pet",
+        "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
+      },
+      {
+        "name": "UMA TV",
+        "logo": "https://i.imgur.com/m0RVb79.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
+      },
+      {
+        "name": "VRT Channel (720p)",
+        "logo": "https://i.imgur.com/crszh3d.png",
+        "group": "Entertainment",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8"
       }
     ],
     "General": [
-      {
-        "name": "TELE 6 (1080p)",
-        "logo": "https://i.imgur.com/p7tt72X.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
-      },
-      {
-        "name": "Canal Sete (1080p)",
-        "logo": "https://i.imgur.com/0cq0BPp.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8"
-      },
-      {
-        "name": "Canal UOL (1080p)",
-        "logo": "https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video24.mais.uol.com.br/live/6146.m3u8"
-      },
-      {
-        "name": "Primer TV (1080p)",
-        "logo": "https://i.imgur.com/PMptSP3.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8"
-      },
-      {
-        "name": "Rede Brasil (1080p)",
-        "logo": "https://i.imgur.com/TXJKwzZ.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
-      },
-      {
-        "name": "RedeTV! Parana (1080p)",
-        "logo": "https://i.imgur.com/D8R0Af4.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
-      },
-      {
-        "name": "TV Difusora Leste (1080p)",
-        "logo": "https://i.imgur.com/hEd25Cr.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8"
-      },
-      {
-        "name": "TV Futuro (1080p)",
-        "logo": "https://i.imgur.com/xonrNBf.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8"
-      },
-      {
-        "name": "TV Mais Marica (1080p)",
-        "logo": "https://i.imgur.com/lgCRX7q.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
-      },
-      {
-        "name": "TV Caravelas (1080p)",
-        "logo": "https://i.imgur.com/naVyW1Z.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
-      },
-      {
-        "name": "EUTV (1080p)",
-        "logo": "https://i.imgur.com/8PxpamC.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
-      },
-      {
-        "name": "TV BRICS Portuguese (1080p)",
-        "logo": "https://i.imgur.com/vLpm8tN.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
-      },
-      {
-        "name": "SBT Cuiaba (818p)",
-        "logo": "https://i.imgur.com/EZJWQ3i.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8"
-      },
       {
         "name": "Adesso TV (720p)",
         "logo": "https://i.imgur.com/KgetM8j.png",
@@ -1223,6 +1381,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8"
+      },
+      {
+        "name": "Araruna TV (614p)",
+        "logo": "https://i.imgur.com/jl39ula.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
       },
       {
         "name": "Band (720p)",
@@ -1239,11 +1404,53 @@
         "url": "https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8"
       },
       {
+        "name": "Canal Ricos (480p)",
+        "logo": "https://i.imgur.com/hs2YVJ3.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8"
+      },
+      {
+        "name": "Canal Sete (1080p)",
+        "logo": "https://i.imgur.com/0cq0BPp.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8"
+      },
+      {
+        "name": "Canal UOL (1080p)",
+        "logo": "https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video24.mais.uol.com.br/live/6146.m3u8"
+      },
+      {
         "name": "Catve2 (720p)",
         "logo": "https://i.imgur.com/qiVfsfB.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8"
+      },
+      {
+        "name": "Catve FM (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/w89yw36.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8"
+      },
+      {
+        "name": "Catve Master TV (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/4m7Iazm.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8"
+      },
+      {
+        "name": "Cinturao Verde",
+        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://play.redecinturaoverde.com.br/playlist.m3u8"
       },
       {
         "name": "COM Brasil (720p)",
@@ -1288,6 +1495,48 @@
         "url": "https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8"
       },
       {
+        "name": "EUTV (1080p)",
+        "logo": "https://i.imgur.com/8PxpamC.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
+      },
+      {
+        "name": "Fala Litoral (480p)",
+        "logo": "https://i.imgur.com/NF6PL8O.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
+      },
+      {
+        "name": "MBC Brasil TV",
+        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://play.mbcbrasil.tv.br/playlist.m3u8"
+      },
+      {
+        "name": "MKK Web TV (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/A8Yhtid.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8"
+      },
+      {
+        "name": "O Dia TV (450p)",
+        "logo": "https://i.imgur.com/1LUbAVP.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+      },
+      {
+        "name": "Primer TV (1080p)",
+        "logo": "https://i.imgur.com/PMptSP3.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8"
+      },
+      {
         "name": "RBATV (720p)",
         "logo": "https://i.imgur.com/ZWFxlU1.png",
         "group": "General",
@@ -1295,11 +1544,53 @@
         "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
       },
       {
+        "name": "RCTV Brasil",
+        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8"
+      },
+      {
         "name": "Record (720p)",
         "logo": "https://i.imgur.com/sz9gTTr.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "http://170.84.165.204/Record_HD/index.m3u8"
+      },
+      {
+        "name": "RecordTV Interior SP",
+        "logo": "https://i.imgur.com/VcHy0fu.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152"
+      },
+      {
+        "name": "RecordTV Sao Paulo (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
+      },
+      {
+        "name": "Rede Brasil (1080p)",
+        "logo": "https://i.imgur.com/TXJKwzZ.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
+      },
+      {
+        "name": "Rede CNT Salvador (576i)",
+        "logo": "https://i.imgur.com/jcasAmw.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://168.205.87.198:8555/live/1368/123456/150.m3u8"
+      },
+      {
+        "name": "Rede SPTV (360p)",
+        "logo": "https://i.imgur.com/kh3LGAP.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8"
       },
       {
         "name": "Rede TV! SD (720p)",
@@ -1314,6 +1605,20 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8"
+      },
+      {
+        "name": "RedeTV! Parana (1080p)",
+        "logo": "https://i.imgur.com/D8R0Af4.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8"
+      },
+      {
+        "name": "SBT Cuiaba (818p)",
+        "logo": "https://i.imgur.com/EZJWQ3i.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/sbtcuiaba/sbtcuiaba/playlist.m3u8"
       },
       {
         "name": "SBT Interior (720p)",
@@ -1337,6 +1642,13 @@
         "url": "https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8"
       },
       {
+        "name": "TELE 6 (1080p)",
+        "logo": "https://i.imgur.com/p7tt72X.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8"
+      },
+      {
         "name": "TV 3 Curitiba (720p)",
         "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png",
         "group": "General",
@@ -1358,11 +1670,25 @@
         "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
       },
       {
+        "name": "TV Alternativa (410p)",
+        "logo": "https://i.imgur.com/wM9xXhc.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
+      },
+      {
         "name": "TV Arapuan (720p)",
         "logo": "https://i.imgur.com/3395A2h.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      },
+      {
+        "name": "TV Birigui (640p)",
+        "logo": "https://i.imgur.com/z7VlNLR.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8"
       },
       {
         "name": "TV Brasil Oeste (720p)",
@@ -1372,11 +1698,67 @@
         "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
       },
       {
+        "name": "TV BRICS Portuguese (1080p)",
+        "logo": "https://i.imgur.com/vLpm8tN.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
+      },
+      {
+        "name": "TV Caravelas (1080p)",
+        "logo": "https://i.imgur.com/naVyW1Z.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8"
+      },
+      {
+        "name": "TV Comunitaria (360p)",
+        "logo": "https://i.imgur.com/uxefHY3.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR="
+      },
+      {
+        "name": "TV Destak (360p)",
+        "logo": "https://i.imgur.com/YoCVrav.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8"
+      },
+      {
+        "name": "TV Diario Macapa (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/yAW2Z5j.jpg",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8"
+      },
+      {
         "name": "TV Difusao (720p)",
         "logo": "https://storage.googleapis.com/soultv-prod-media/media/brand/LOGO_TV_DIFUS%C3%83O_100x100px_doiivZN.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8"
+      },
+      {
+        "name": "TV Difusora Leste (1080p)",
+        "logo": "https://i.imgur.com/hEd25Cr.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8"
+      },
+      {
+        "name": "TV Encontro das Aguas",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8"
+      },
+      {
+        "name": "TV Futuro (1080p)",
+        "logo": "https://i.imgur.com/xonrNBf.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8"
       },
       {
         "name": "TV Grao Para (720p)",
@@ -1400,11 +1782,25 @@
         "url": "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
       },
       {
+        "name": "TV Mais Marica (1080p)",
+        "logo": "https://i.imgur.com/lgCRX7q.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
+      },
+      {
         "name": "TV Marajoara (720p)",
         "logo": "https://i.imgur.com/9d9vBN7.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8"
+      },
+      {
+        "name": "TV Metropole (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/bJyjLpg.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
       },
       {
         "name": "TV Passo Fundo (720p)",
@@ -1421,11 +1817,39 @@
         "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8"
       },
       {
+        "name": "TV Sao Raimundo (268p)",
+        "logo": "https://i.imgur.com/f34CQIG.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
+      },
+      {
         "name": "TV Sul de Minas (720p)",
         "logo": "https://i.imgur.com/hPh8cxK.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8"
+      },
+      {
+        "name": "TV Thathi (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/w9yKTxE.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8"
+      },
+      {
+        "name": "TVC-Rio",
+        "logo": "https://i.imgur.com/WDiikWv.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8"
+      },
+      {
+        "name": "TVCOM Maceio (480p)",
+        "logo": "https://i.imgur.com/IE7IZzi.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
       },
       {
         "name": "TVitape (720p)",
@@ -1447,1493 +1871,29 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
-      },
-      {
-        "name": "Rede TV! (720p)",
-        "logo": "https://i.imgur.com/ZJgD38F.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
-      },
-      {
-        "name": "RecordTV Sao Paulo (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/10/Logotipo_da_Record.png/960px-Logotipo_da_Record.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
-      },
-      {
-        "name": "Band RS (720p)",
-        "logo": "https://i.imgur.com/qgYBM8k.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
-      },
-      {
-        "name": "TV Birigui (640p)",
-        "logo": "https://i.imgur.com/z7VlNLR.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8"
-      },
-      {
-        "name": "Araruna TV (614p)",
-        "logo": "https://i.imgur.com/jl39ula.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
-      },
-      {
-        "name": "Rede CNT Salvador (576i)",
-        "logo": "https://i.imgur.com/jcasAmw.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://168.205.87.198:8555/live/1368/123456/150.m3u8"
-      },
-      {
-        "name": "Canal Ricos (480p)",
-        "logo": "https://i.imgur.com/hs2YVJ3.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8"
-      },
-      {
-        "name": "Fala Litoral (480p)",
-        "logo": "https://i.imgur.com/NF6PL8O.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8"
-      },
-      {
-        "name": "TVCOM Maceio (480p)",
-        "logo": "https://i.imgur.com/IE7IZzi.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
-      },
-      {
-        "name": "O Dia TV (450p)",
-        "logo": "https://i.imgur.com/1LUbAVP.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
-      },
-      {
-        "name": "TV Alternativa (410p)",
-        "logo": "https://i.imgur.com/wM9xXhc.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8"
-      },
-      {
-        "name": "Rede SPTV (360p)",
-        "logo": "https://i.imgur.com/kh3LGAP.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8"
-      },
-      {
-        "name": "TV Destak (360p)",
-        "logo": "https://i.imgur.com/YoCVrav.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://tv02.logicahost.com.br:1935/pascoal/pascoal/live.m3u8"
-      },
-      {
-        "name": "TV Comunitaria (360p)",
-        "logo": "https://i.imgur.com/uxefHY3.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR="
-      },
-      {
-        "name": "TV Sao Raimundo (268p)",
-        "logo": "https://i.imgur.com/f34CQIG.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8"
-      },
-      {
-        "name": "Cinturao Verde",
-        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775688612576-u0628igjimf.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://play.redecinturaoverde.com.br/playlist.m3u8"
-      },
-      {
-        "name": "MBC Brasil TV",
-        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1775702325773-d10vtu076za.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://play.mbcbrasil.tv.br/playlist.m3u8"
-      },
-      {
-        "name": "RCTV Brasil",
-        "logo": "https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776378749826-jef0fj1ekwq.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8"
-      },
-      {
-        "name": "RecordTV Interior SP",
-        "logo": "https://i.imgur.com/VcHy0fu.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://200.77.176.130:8000/udp/224.0.0.4:49152"
-      },
-      {
-        "name": "TV Encontro das Aguas",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/playlist.m3u8"
-      },
-      {
-        "name": "TVC-Rio",
-        "logo": "https://i.imgur.com/WDiikWv.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8"
-      },
-      {
-        "name": "TV Diario Macapa (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/yAW2Z5j.jpg",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5ad482a77183d.streamlock.net/marliomelohotmail.com/marliomelohotmail.com/playlist.m3u8"
-      },
-      {
-        "name": "Catve FM (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/w89yw36.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5b33b873179a2.streamlock.net:1443/radiocamera/livestream/playlist.m3u8"
-      },
-      {
-        "name": "Catve Master TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/4m7Iazm.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8"
-      },
-      {
-        "name": "MKK Web TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/A8Yhtid.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8"
-      },
-      {
-        "name": "TV Metropole (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/bJyjLpg.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
-      },
-      {
-        "name": "TV Thathi (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/w9yKTxE.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8"
-      }
-    ],
-    "Undefined": [
-      {
-        "name": "Amazon Sat (1080p)",
-        "logo": "https://i.imgur.com/7rjCS5i.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
-      },
-      {
-        "name": "Boas Novas (1080p)",
-        "logo": "https://i.imgur.com/ZqhizdP.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
-      },
-      {
-        "name": "Globoplay Novelas (1080p)",
-        "logo": "https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14455"
-      },
-      {
-        "name": "L!ke (1080p)",
-        "logo": "https://i.imgur.com/chHsCzB.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
-      },
-      {
-        "name": "Rede Globo (1080p)",
-        "logo": "https://i.imgur.com/O02TF2r.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq"
-      },
-      {
-        "name": "SBT Nacional (1080p)",
-        "logo": "https://i.imgur.com/tc1ALuu.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
-      },
-      {
-        "name": "SESC TV (1080p)",
-        "logo": "https://i.imgur.com/Mu8O6CV.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8"
-      },
-      {
-        "name": "TV A Critica (1080p)",
-        "logo": "https://i.imgur.com/j51rBro.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/129.0.0.0 Safari/537.36\" group-title=\"Undefined\",TV Bahia (1080i)",
-        "logo": "https://i.imgur.com/sJOrvHg.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8"
-      },
-      {
-        "name": "TV Globo Brasilia (1080p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14173"
-      },
-      {
-        "name": "TVE Bahia (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
-      },
-      {
-        "name": "SBT Nova Mutum (818p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8"
-      },
-      {
-        "name": "Space Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8"
-      },
-      {
-        "name": "Canal do Boi (720p)",
-        "logo": "https://i.imgur.com/pVM5MhS.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8"
-      },
-      {
-        "name": "Play TV (720p)",
-        "logo": "https://i.imgur.com/Ikrj3lk.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/PLAY_TV/index.m3u8"
-      },
-      {
-        "name": "Rede CNT Rio de Janeiro (720p)",
-        "logo": "https://i.imgur.com/jcasAmw.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.84.165.204/CNT_HD/index.m3u8"
-      },
-      {
-        "name": "Rede Familia (720p)",
-        "logo": "https://i.imgur.com/7KVFCrQ.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/rede_familia/index.m3u8"
-      },
-      {
-        "name": "Rede Meio Norte (720p)",
-        "logo": "https://i.imgur.com/KVdTi0M.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
-      },
-      {
-        "name": "SBT Rondonopolis (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8"
-      },
-      {
-        "name": "SIC TV (720p)",
-        "logo": "https://i.imgur.com/mHxQyB2.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
-      },
-      {
-        "name": "TV Brasil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TV_BRASIL/index.m3u8"
-      },
-      {
-        "name": "TV Cancao Nova (720p)",
-        "logo": "https://i.imgur.com/OaM9hkH.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8"
-      },
-      {
-        "name": "TV Clube (720p)",
-        "logo": "https://i.imgur.com/CpXjcyE.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
-      },
-      {
-        "name": "TV Cultura (720p)",
-        "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TV_CULTURA/index.m3u8"
-      },
-      {
-        "name": "TV Gazeta (720p)",
-        "logo": "https://i.imgur.com/0sksWse.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/gazeta/index.m3u8"
-      },
-      {
-        "name": "TV Globo Sao Paulo (720p)",
-        "logo": "https://i.imgur.com/OoSUg78.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.84.165.204/Globo_HD/index.m3u8"
-      },
-      {
-        "name": "TV Justica (720p)",
-        "logo": "https://i.imgur.com/rOQKiMO.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
-      },
-      {
-        "name": "TV Ra Tim Bum (720p)",
-        "logo": "https://i.imgur.com/JIQwz0w.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8"
-      },
-      {
-        "name": "TV Senado (720p)",
-        "logo": "https://i.imgur.com/duy6waL.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/TV_SENADO/index.m3u8"
-      },
-      {
-        "name": "TV Vila Real (720p)",
-        "logo": "https://i.imgur.com/Z1uWe7g.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
-      },
-      {
-        "name": "TVMatic Crafts (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/crafts.m3u8"
-      },
-      {
-        "name": "TVMatic Facebook (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/facebook.m3u8"
-      },
-      {
-        "name": "TVMatic Funny (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/funny.m3u8"
-      },
-      {
-        "name": "TVMatic TikTok (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/tiktok.m3u8"
-      },
-      {
-        "name": "WooHoo (720p)",
-        "logo": "https://i.imgur.com/me622pa.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/WOOHOO/index.m3u8"
-      },
-      {
-        "name": "Discovery Theater (720p)",
-        "logo": "https://i.imgur.com/T07gvEb.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
-      },
-      {
-        "name": "TV Escola (720p)",
-        "logo": "https://i.imgur.com/OF6aGQj.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
-      },
-      {
-        "name": "Studio Universal Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://187.102.210.46/universo/index.m3u8"
-      },
-      {
-        "name": "TCM Latin America Brazil (720p)",
-        "logo": "https://i.imgur.com/QpDkrmT.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
-      },
-      {
-        "name": "TV Fronteira (480i)",
-        "logo": "https://i.imgur.com/NtcoW6G.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8"
-      },
-      {
-        "name": "TV Interlagos (360p)",
-        "logo": "https://i.imgur.com/iuQVDpq.jpg",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8"
-      },
-      {
-        "name": "TV Sul Bahia (320p)",
-        "logo": "https://i.imgur.com/qM6nMWm.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-      },
-      {
-        "name": "TV Cidade Verde Cuiaba",
-        "logo": "https://i.imgur.com/e67h04h.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8"
-      },
-      {
-        "name": "TV Profissao",
-        "logo": "https://i.imgur.com/c33suOT.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Historia",
-        "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
-      },
-      {
-        "name": "Nova Era TV (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/IK3F9Uq.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8"
-      },
-      {
-        "name": "TV Cidade de Petropolis (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/xUs8gHV.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8"
-      },
-      {
-        "name": "Rede RC (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/y9dqo3f.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8"
-      },
-      {
-        "name": "TV Guara (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/8PErNBT.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
-      },
-      {
-        "name": "TV Liberdade (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/W6bHHqE.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8"
-      },
-      {
-        "name": "TV Sol Comunidade (480p) [Not 24/7]",
-        "logo": "https://i.imgur.com/5cGnb4r.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8"
-      },
-      {
-        "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-        "logo": "https://i.imgur.com/7igGMwH.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
-      },
-      {
-        "name": "TV Pantanal MS (360p) [Not 24/7]",
-        "logo": "https://i.imgur.com/0FOmktl.png",
-        "group": "Undefined",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8"
-      }
-    ],
-    "News": [
-      {
-        "name": "Aratu On (1080p)",
-        "logo": "https://i.imgur.com/Ht4jCab.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
-      },
-      {
-        "name": "BandNews (1080p)",
-        "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8"
-      },
-      {
-        "name": "CNN Brasil (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8"
-      },
-      {
-        "name": "GloboNews (1080p)",
-        "logo": "https://i.imgur.com/3yZyaCm.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14093"
-      },
-      {
-        "name": "GNT (1080p)",
-        "logo": "https://i.imgur.com/XymcvMy.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.82.202.31/GNT/index.m3u8"
-      },
-      {
-        "name": "TCM 10 HD (1080p)",
-        "logo": "https://i.imgur.com/aMuMVvB.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
-      },
-      {
-        "name": "VEJA+ TV (1080p)",
-        "logo": "https://i.imgur.com/n0pxHo4.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
-      },
-      {
-        "name": "AgroMais (720p)",
-        "logo": "https://i.imgur.com/sFcOZeo.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/agromais/index.m3u8"
-      },
-      {
-        "name": "Canal 38 (720p)",
-        "logo": "https://i.imgur.com/co7TCWC.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
-      },
-      {
-        "name": "Jovem Pan News (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/jp_news/index.m3u8"
-      },
-      {
-        "name": "Plena TV (720p)",
-        "logo": "https://i.imgur.com/lH4RT7b.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
-      },
-      {
-        "name": "Record News (720p)",
-        "logo": "https://i.imgur.com/HZDRG0K.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8"
-      },
-      {
-        "name": "SBT News (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
-      },
-      {
-        "name": "Times Brasil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
-      },
-      {
-        "name": "TV A Folha (720p)",
-        "logo": "https://i.imgur.com/I7XGMhj.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-      },
-      {
-        "name": "TV Brusque (720p)",
-        "logo": "https://i.imgur.com/J2EAZPS.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
-      },
-      {
-        "name": "TV Sim Cachoeiro (720p)",
-        "logo": "https://i.imgur.com/t5oUK3C.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
-      },
-      {
-        "name": "TV Sim Sao Mateus (720p)",
-        "logo": "https://i.imgur.com/t5oUK3C.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
-      },
-      {
-        "name": "BM&C News (720p)",
-        "logo": "https://i.imgur.com/pOUY2Uz.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
-      },
-      {
-        "name": "Pluto TV Record News (720p)",
-        "logo": "https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8"
-      },
-      {
-        "name": "BR8 TV",
-        "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8"
-      },
-      {
-        "name": "Canal Metropolitano de Noticias",
-        "logo": "https://i.imgur.com/G0x4xqa.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
-      },
-      {
-        "name": "J3NEWS TV",
-        "logo": "https://i.imgur.com/lezIQyL.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
-      },
-      {
-        "name": "TVideoNews (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/vstHOYx.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8"
-      }
-    ],
-    "Sports": [
-      {
-        "name": "Band Sports (1080p)",
-        "logo": "https://i.imgur.com/EuPvzJe.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8"
-      },
-      {
-        "name": "ESPN (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
-      },
-      {
-        "name": "ESPN 3 (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://190.83.2.182:8090/ESPN3/index.m3u8"
-      },
-      {
-        "name": "ESPN 4 (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
-      },
-      {
-        "name": "N Sports (1080p)",
-        "logo": "https://i.imgur.com/7QnJojr.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8"
-      },
-      {
-        "name": "SporTV 2 (1080p)",
-        "logo": "https://i.imgur.com/pBiUnb2.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://195.178.110.110/sportv2/index.m3u8"
-      },
-      {
-        "name": "SporTV 3 (1080p)",
-        "logo": "https://i.imgur.com/mWOR8pi.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://195.178.110.110/sportv3/index.m3u8"
-      },
-      {
-        "name": "Combate (720p)",
-        "logo": "https://i.imgur.com/ZPYK5jr.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://143.14.134.107/167/index.m3u8"
-      },
-      {
-        "name": "TVMatic Fight (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/fight.m3u8"
-      },
-      {
-        "name": "ESPN HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
-      },
-      {
-        "name": "ESPN 3 HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
-      },
-      {
-        "name": "ESPN 4 HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
-      },
-      {
-        "name": "FIFA+ Portuguese (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Esportes",
-        "logo": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
-      },
-      {
-        "name": "Canal do Inter (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/TQFWEIS.png",
-        "group": "Sports",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.soultv.com.br/internacional/internacional/playlist.m3u8"
-      }
-    ],
-    "Culture;Education": [
-      {
-        "name": "Bem Mais TV (1080p)",
-        "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
-        "group": "Culture;Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
-      },
-      {
-        "name": "TVE RS (1080p)",
-        "logo": "https://i.imgur.com/MQ6lJpS.png",
-        "group": "Culture;Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
-      },
-      {
-        "name": "Unisul TV (720p)",
-        "logo": "https://i.imgur.com/N0TvAFz.png",
-        "group": "Culture;Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
-      }
-    ],
-    "Outdoor": [
-      {
-        "name": "Canal do Criador (1080p)",
-        "logo": "https://i.imgur.com/k29So6X.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8"
-      },
-      {
-        "name": "Canal Rural (720p)",
-        "logo": "https://i.imgur.com/w9R9IIX.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/canal_rural/index.m3u8"
-      },
-      {
-        "name": "Fish TV (720p)",
-        "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/FISH_TV/index.m3u8"
-      },
-      {
-        "name": "Terra Viva (720p)",
-        "logo": "https://i.imgur.com/wnYsE3O.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TERRAVIVA/index.m3u8"
-      },
-      {
-        "name": "AgroBrasil TV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/aNkP7Zd.png",
-        "group": "Outdoor",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8"
-      }
-    ],
-    "Education;General": [
-      {
-        "name": "Canal FDR (1080p)",
-        "logo": "https://i.imgur.com/7SE4CkE.png",
-        "group": "Education;General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
-      }
-    ],
-    "Entertainment": [
-      {
-        "name": "Elemental Channel (1080p)",
-        "logo": "https://i.imgur.com/8upyApg.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8"
-      },
-      {
-        "name": "Rede NGT (1080p)",
-        "logo": "https://i.imgur.com/ZFN1R4B.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://isaocorp.cloudecast.com/ngt/index.m3u8"
-      },
-      {
-        "name": "TV GRANDE NATAL HDTV BRASIL (1080p)",
-        "logo": "https://i.imgur.com/MTuErdw.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8"
-      },
-      {
-        "name": "TV Mega Brejo HD (1080i)",
-        "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
-      },
-      {
-        "name": "Cabo Frio TV (720p)",
-        "logo": "https://i.imgur.com/mPi6Wp3.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8"
-      },
-      {
-        "name": "Conecta Mais TV (720p)",
-        "logo": "https://i.imgur.com/qHwTWlz.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
-      },
-      {
-        "name": "Loading (720p)",
-        "logo": "https://i.imgur.com/R0aflu1.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
-      },
-      {
-        "name": "Petlovers TV (720p)",
-        "logo": "https://petloverstv.com.br/storage/357/config/yqP4nOugWRxRFCmgLqXF4gRKyM9ybsAOfHgUaqPt.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8"
-      },
-      {
-        "name": "Sony Channel (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/SONY_CHANNEL/index.m3u8"
-      },
-      {
-        "name": "TV Empire (720p)",
-        "logo": "https://i.imgur.com/tT1NVfV.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8"
-      },
-      {
-        "name": "VRT Channel (720p)",
-        "logo": "https://i.imgur.com/crszh3d.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8"
-      },
-      {
-        "name": "MTV Catfish BR (720p)",
-        "logo": "https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8"
-      },
-      {
-        "name": "MTV Jovens e Maes (720p)",
-        "logo": "https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8"
-      },
-      {
-        "name": "MTV Reality (720p)",
-        "logo": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8"
-      },
-      {
-        "name": "Pluto TV Canal UOL (720p)",
-        "logo": "https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8"
-      },
-      {
-        "name": "A&E Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14551"
-      },
-      {
-        "name": "Lifetime Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/LIFETIME/index.m3u8"
-      },
-      {
-        "name": "TNT Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
-      },
-      {
-        "name": "Discovery Channel Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
-      },
-      {
-        "name": "Discovery World Brazil (720p)",
-        "logo": "https://i.imgur.com/yNFmUkE.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8"
-      },
-      {
-        "name": "TV Digital Birigui (640p)",
-        "logo": "https://i.imgur.com/B5ZTMzY.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8"
-      },
-      {
-        "name": "Chroma TV (480p)",
-        "logo": "https://i.imgur.com/SnaIMgj.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8"
-      },
-      {
-        "name": "TV Vicosa (480p)",
-        "logo": "https://i.imgur.com/TZF55f9.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
-      },
-      {
-        "name": "ElyTV (360p)",
-        "logo": "https://i.imgur.com/1eHNe91.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvsite.com/ely/ely/playlist.m3u8"
-      },
-      {
-        "name": "TV Curuca (360p)",
-        "logo": "https://i.imgur.com/JdCKNZ4.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8"
-      },
-      {
-        "name": "Blitstv",
-        "logo": "https://i.imgur.com/FO4QTRf.jpeg",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8"
-      },
-      {
-        "name": "TV+Pet",
-        "logo": "https://www.tvmaispet.com.br/images/tvpet-logo.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
-      },
-      {
-        "name": "UMA TV",
-        "logo": "https://i.imgur.com/m0RVb79.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://umatv.nuvemplay.live/hls/stream.m3u8"
-      },
-      {
-        "name": "BET Pluto TV BR",
-        "logo": "https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8"
-      },
-      {
-        "name": "MTV Pluto TV BR",
-        "logo": "https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8"
-      },
-      {
-        "name": "MTV Rocks",
-        "logo": "https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8"
-      },
-      {
-        "name": "MTV Drag",
-        "logo": "https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8"
-      },
-      {
-        "name": "MTV Shore",
-        "logo": "https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8"
-      },
-      {
-        "name": "Pluto TV Retro",
-        "logo": "https://i.imgur.com/wztO3GM.png",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8"
-      },
-      {
-        "name": "Show do Milhao (1080p) [Geo-blocked]",
-        "logo": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp",
-        "group": "Entertainment",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8"
-      }
-    ],
-    "Animation;Kids;Religious": [
-      {
-        "name": "Kuriakos Kids (1080p)",
-        "logo": "https://i.imgur.com/SRX6EPY.png",
-        "group": "Animation;Kids;Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
-      }
-    ],
-    "Religious": [
-      {
-        "name": "Plenitude TV (1080p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
-      },
-      {
-        "name": "Rede Gospel (1080p)",
-        "logo": "https://i.imgur.com/mttSwgO.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
-      },
-      {
-        "name": "RIT TV (1080p)",
-        "logo": "https://i.imgur.com/Unjs1wi.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
-      },
-      {
-        "name": "TV Mana Brasil (1080p)",
-        "logo": "https://i.imgur.com/AFb712e.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8"
-      },
-      {
-        "name": "Despertar TV (720p)",
-        "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
-      },
-      {
-        "name": "Novo Tempo (720p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/novo_tempo/index.m3u8"
-      },
-      {
-        "name": "Rede Seculo 21 (720p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/seculo21/index.m3u8"
-      },
-      {
-        "name": "Rede Vida (720p)",
-        "logo": "https://i.imgur.com/mP1qfp2.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://46.151.196.223:14244"
-      },
-      {
-        "name": "TV Aparecida (720p)",
-        "logo": "https://i.imgur.com/kxrja0X.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8"
-      },
-      {
-        "name": "TV Evangelizar (720p)",
-        "logo": "https://i.imgur.com/IrYR7Kp.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8"
-      },
-      {
-        "name": "TV Padre Cicero (720p)",
-        "logo": "https://i.imgur.com/Y7b29VG.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8"
-      },
-      {
-        "name": "TV Pai Eterno (720p)",
-        "logo": "https://i.imgur.com/iuoXchN.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/pai_eterno/index.m3u8"
-      },
-      {
-        "name": "Angel TV Portuguese (720p)",
-        "logo": "https://i.imgur.com/qKLEGU7.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8"
-      },
-      {
-        "name": "TV Universal (480p)",
-        "logo": "https://i.imgur.com/TIsk5zN.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8"
-      },
-      {
-        "name": "Gospel Cartoon (360p)",
-        "logo": "https://i.imgur.com/yxjPno5.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8"
-      },
-      {
-        "name": "Gospel Movie TV (360p)",
-        "logo": "https://i.imgur.com/cQN3nWt.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8"
-      },
-      {
-        "name": "TV Terceiro Anjo (360p)",
-        "logo": "https://i.imgur.com/PExKWNv.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8"
-      },
-      {
-        "name": "Fonte TV",
-        "logo": "https://i.imgur.com/7q2BmNc.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
-      },
-      {
-        "name": "TV Gideoes (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/dDomKND.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming01.zas.media/gideoes/programacao/playlist.m3u8"
-      },
-      {
-        "name": "TV Maanaim (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/PZhdHvf.png",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
-      }
-    ],
-    "Education": [
-      {
-        "name": "Santa Cecilia TV (1080p)",
-        "logo": "https://i.imgur.com/KxYsq1d.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8"
-      },
-      {
-        "name": "Canal Educacao (720p)",
-        "logo": "https://i.imgur.com/OOB7nrS.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8"
-      },
-      {
-        "name": "Canal Futura (720p)",
-        "logo": "https://i.imgur.com/LgynEBC.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/FUTURA/index.m3u8"
-      },
-      {
-        "name": "Rede Minas (720p)",
-        "logo": "https://i.imgur.com/MtQWAHv.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Paisagens por Stingray (720p)",
-        "logo": "https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8"
-      },
-      {
-        "name": "TV Mackenzie (480p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8"
-      },
-      {
-        "name": "UniTV Porto Alegre (480p)",
-        "logo": "https://i.imgur.com/GmA5uuk.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://unitvaovivo.ufrgs.br:8080/live.ogg"
-      },
-      {
-        "name": "O Encantador de Caes",
-        "logo": "https://i.imgur.com/sQn6vvh.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8"
-      },
-      {
-        "name": "Pluto TV Misterios",
-        "logo": "https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8"
-      },
-      {
-        "name": "Pluto TV Natureza",
-        "logo": "https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8"
-      },
-      {
-        "name": "Pluto TV Vida Real",
-        "logo": "https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8"
-      },
-      {
-        "name": "Pronto-socorro: Historias De Emergencia",
-        "logo": "https://i.imgur.com/0PkyJ3U.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8"
-      },
-      {
-        "name": "ISTV (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/RUKVrOH.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
-      },
-      {
-        "name": "TV UFG (720p) [Not 24/7]",
-        "logo": "https://i.imgur.com/Yp3dbJo.png",
-        "group": "Education",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8"
-      }
-    ],
-    "Culture;News": [
-      {
-        "name": "STZ TV (1080p)",
-        "logo": "https://i.imgur.com/SeF2I7q.png",
-        "group": "Culture;News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
       }
     ],
     "Movies": [
       {
-        "name": "Telecine Action (1080p)",
-        "logo": "https://i.imgur.com/BHYWG0h.png",
+        "name": "Adrenalina Pura TV Brazil",
+        "logo": "https://i.imgur.com/Pvid2iH.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://46.151.196.223:14326"
+        "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8"
       },
       {
-        "name": "AXN (720p)",
+        "name": "AXN (Brazil) (720p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "http://170.83.16.50/AXN/index.m3u8"
       },
       {
-        "name": "Sony Movies (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+        "name": "Cine Terror BR",
+        "logo": "https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8"
-      },
-      {
-        "name": "Cinemax (720p)",
-        "logo": "https://i.imgur.com/cZWoJWD.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-      },
-      {
-        "name": "HBO+ (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
-      },
-      {
-        "name": "HBO Signature (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
-      },
-      {
-        "name": "HBO Mundi (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-      },
-      {
-        "name": "HBO Pop (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-      },
-      {
-        "name": "MyTime Movie Network (720p)",
-        "logo": "https://i.imgur.com/aiGQtzI.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "Warner Channel Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
       },
       {
         "name": "Classique TV (360p)",
@@ -2943,46 +1903,25 @@
         "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8"
       },
       {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Cult",
-        "logo": "https://i.imgur.com/6GuHXnr.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.185.15.154:9080/stream/64/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Fun",
-        "logo": "https://i.imgur.com/MO2Ynki.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.185.15.154:9080/stream/63/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Premium",
-        "logo": "https://i.imgur.com/uVFgIr8.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.185.15.154:9080/stream/28/index.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Touch",
-        "logo": "https://i.imgur.com/Nky0hRo.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.185.15.154:9080/stream/29/index.m3u8"
-      },
-      {
-        "name": "Adrenalina Pura TV Brazil",
-        "logo": "https://i.imgur.com/Pvid2iH.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8"
-      },
-      {
         "name": "Filmes Suspense",
         "logo": "https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8"
+      },
+      {
+        "name": "Ghost TV (712p) [Not 24/7]",
+        "logo": "https://i.imgur.com/ZVO8GVI.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8"
+      },
+      {
+        "name": "MyTime Movie Network (Brazil) (720p)",
+        "logo": "https://i.imgur.com/aiGQtzI.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Pluto TV Bang Bang",
@@ -2999,7 +1938,7 @@
         "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8"
       },
       {
-        "name": "Pluto TV Cine Comedia BR",
+        "name": "Pluto TV Cine Comedia (United States) BR",
         "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
@@ -3055,13 +1994,6 @@
         "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8"
       },
       {
-        "name": "Cine Terror BR",
-        "logo": "https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png",
-        "group": "Movies",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8"
-      },
-      {
         "name": "Pluto TV Ficcao Cientifica",
         "logo": "https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png",
         "group": "Movies",
@@ -3111,147 +2043,83 @@
         "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8"
       },
       {
-        "name": "Ghost TV (712p) [Not 24/7]",
-        "logo": "https://i.imgur.com/ZVO8GVI.png",
+        "name": "Sony Movies (Brazil) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
         "group": "Movies",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8"
+        "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8"
+      },
+      {
+        "name": "Telecine Action (1080p)",
+        "logo": "https://i.imgur.com/BHYWG0h.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://46.151.196.223:14326"
+      },
+      {
+        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Cult",
+        "logo": "https://i.imgur.com/6GuHXnr.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.185.15.154:9080/stream/64/index.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Fun",
+        "logo": "https://i.imgur.com/MO2Ynki.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.185.15.154:9080/stream/63/index.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Premium",
+        "logo": "https://i.imgur.com/uVFgIr8.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.185.15.154:9080/stream/28/index.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/156.0.0.0 Safari/537.36\" group-title=\"Movies\",Telecine Touch",
+        "logo": "https://i.imgur.com/Nky0hRo.png",
+        "group": "Movies",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.185.15.154:9080/stream/29/index.m3u8"
       }
     ],
-    "Music": [
+    "Outdoor": [
       {
-        "name": "TikTok Radio Brasil (1080p)",
-        "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
-        "group": "Music",
+        "name": "AgroBrasil TV (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/aNkP7Zd.png",
+        "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529"
+        "url": "http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8"
       },
       {
-        "name": "MTV Biggest Pop BR (1080p)",
-        "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
-        "group": "Music",
+        "name": "Canal do Criador (1080p)",
+        "logo": "https://i.imgur.com/k29So6X.png",
+        "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8"
+        "url": "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8"
       },
       {
-        "name": "Trace Brazuca HD (1080p)",
-        "logo": "https://i.imgur.com/DFBocPu.png",
-        "group": "Music",
+        "name": "Canal Rural (720p)",
+        "logo": "https://i.imgur.com/w9R9IIX.png",
+        "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
+        "url": "http://186.219.52.187/canal_rural/index.m3u8"
       },
       {
-        "name": "MCM Top (1080p)",
-        "logo": "https://i.imgur.com/EVtWQLd.png",
-        "group": "Music",
+        "name": "Fish TV (720p)",
+        "logo": "https://www.fishtv.com/public/site/images/logos/fishtv.svg",
+        "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
+        "url": "http://170.83.16.50/FISH_TV/index.m3u8"
       },
       {
-        "name": "Lamore Rock Show WebTV (720p)",
-        "logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
-        "group": "Music",
+        "name": "Terra Viva (720p)",
+        "logo": "https://i.imgur.com/wnYsE3O.png",
+        "group": "Outdoor",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
-      },
-      {
-        "name": "KpopTV Play (720p)",
-        "logo": "https://i.imgur.com/Tf0vweF.png",
-        "group": "Music",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://live.kpoptv.top/cdn/index.m3u8"
-      },
-      {
-        "name": "MTV Classic BR (720p)",
-        "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
-        "group": "Music",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
-      },
-      {
-        "name": "Pluto TV Shows por Stingray (720p)",
-        "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
-        "group": "Music",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8"
-      },
-      {
-        "name": "MCM Pop",
-        "logo": "https://i.imgur.com/j31lBL7.png",
-        "group": "Music",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://176.65.153.78:8201/play/a070/index.m3u8"
-      }
-    ],
-    "Legislative": [
-      {
-        "name": "TV Camara (1080p)",
-        "logo": "https://i.imgur.com/Sdou1Ab.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
-      },
-      {
-        "name": "Canal Gov (720p)",
-        "logo": "https://i.imgur.com/rHPY0Yv.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.115/TV_BRASIL_2/index.m3u8"
-      },
-      {
-        "name": "TV Assembleia Ceara (720p)",
-        "logo": "https://i.imgur.com/UPa1tjs.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8"
-      },
-      {
-        "name": "TV Assembleia Piaui",
-        "logo": "https://i.imgur.com/eMguSjM.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8"
-      },
-      {
-        "name": "TV Camara 2 (1080p) [Not 24/7]",
-        "logo": "https://i.imgur.com/dHrUG1R.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8"
-      },
-      {
-        "name": "TV Camara Salvador (288p) [Not 24/7]",
-        "logo": "https://i.imgur.com/VEXEzSx.png",
-        "group": "Legislative",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8"
-      }
-    ],
-    "Entertainment;General;News": [
-      {
-        "name": "TV Natal (1080p)",
-        "logo": "https://i.imgur.com/wqQmQml.png",
-        "group": "Entertainment;General;News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://185.228.163.146:8000/play/a01y/index.m3u8"
-      }
-    ],
-    "Culture;Education;Public": [
-      {
-        "name": "TV UFOP (1080p)",
-        "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
-        "group": "Culture;Education;Public",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
-      }
-    ],
-    "Entertainment;General;Movies;Music": [
-      {
-        "name": "+MaisUm (720p)",
-        "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-        "group": "Entertainment;General;Movies;Music",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+        "url": "http://45.177.114.115/TERRAVIVA/index.m3u8"
       }
     ],
     "Education;Outdoor": [
@@ -3263,6 +2131,663 @@
         "url": "http://186.219.52.187/agro_canal/index.m3u8"
       }
     ],
+    "News": [
+      {
+        "name": "AgroMais (720p)",
+        "logo": "https://i.imgur.com/sFcOZeo.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/agromais/index.m3u8"
+      },
+      {
+        "name": "Aratu On (1080p)",
+        "logo": "https://i.imgur.com/Ht4jCab.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
+      },
+      {
+        "name": "BandNews (1080p)",
+        "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8"
+      },
+      {
+        "name": "BM&C News (720p)",
+        "logo": "https://i.imgur.com/pOUY2Uz.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
+      },
+      {
+        "name": "BR8 TV",
+        "logo": "https://i.ibb.co/1QZv2q1/Br8-fb-graph.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8"
+      },
+      {
+        "name": "Canal 38 (720p)",
+        "logo": "https://i.imgur.com/co7TCWC.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
+      },
+      {
+        "name": "Canal Metropolitano de Noticias",
+        "logo": "https://i.imgur.com/G0x4xqa.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8"
+      },
+      {
+        "name": "CNN Brasil (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8"
+      },
+      {
+        "name": "GloboNews (1080p)",
+        "logo": "https://i.imgur.com/3yZyaCm.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14093"
+      },
+      {
+        "name": "GNT (1080p)",
+        "logo": "https://i.imgur.com/XymcvMy.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.82.202.31/GNT/index.m3u8"
+      },
+      {
+        "name": "J3NEWS TV",
+        "logo": "https://i.imgur.com/lezIQyL.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
+      },
+      {
+        "name": "Jovem Pan News (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Jovem_Pan_logo_2018.svg/960px-Jovem_Pan_logo_2018.svg.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/jp_news/index.m3u8"
+      },
+      {
+        "name": "Plena TV (720p)",
+        "logo": "https://i.imgur.com/lH4RT7b.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Record News (720p)",
+        "logo": "https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8"
+      },
+      {
+        "name": "Record News (720p)",
+        "logo": "https://i.imgur.com/HZDRG0K.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/RECORD_NEWS/index.m3u8"
+      },
+      {
+        "name": "SBT News (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/4/42/SBT_News_2025.svg",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+      },
+      {
+        "name": "TCM 10 HD (1080p)",
+        "logo": "https://i.imgur.com/aMuMVvB.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://live.tcm10.com.br/tcm10hd/stream.m3u8"
+      },
+      {
+        "name": "Times Brasil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Times_Brasil_CNBC_logo_2025.svg/960px-Times_Brasil_CNBC_logo_2025.svg.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8"
+      },
+      {
+        "name": "TV A Folha (720p)",
+        "logo": "https://i.imgur.com/I7XGMhj.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
+      },
+      {
+        "name": "TV Brusque (720p)",
+        "logo": "https://i.imgur.com/J2EAZPS.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8"
+      },
+      {
+        "name": "TV Sim Cachoeiro (720p)",
+        "logo": "https://i.imgur.com/t5oUK3C.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
+      },
+      {
+        "name": "TV Sim Sao Mateus (720p)",
+        "logo": "https://i.imgur.com/t5oUK3C.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
+      },
+      {
+        "name": "TVideoNews (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/vstHOYx.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.logicahost.com.br/tvideonews/tvideonews/playlist.m3u8"
+      },
+      {
+        "name": "VEJA+ TV (1080p)",
+        "logo": "https://i.imgur.com/n0pxHo4.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8"
+      }
+    ],
+    "Undefined": [
+      {
+        "name": "Amazon Sat (1080p)",
+        "logo": "https://i.imgur.com/7rjCS5i.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+      },
+      {
+        "name": "Boas Novas (1080p)",
+        "logo": "https://i.imgur.com/ZqhizdP.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
+      },
+      {
+        "name": "Canal 25 Jundiai (404p) [Not 24/7]",
+        "logo": "https://i.imgur.com/7igGMwH.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+      },
+      {
+        "name": "Canal do Boi (720p)",
+        "logo": "https://i.imgur.com/pVM5MhS.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8"
+      },
+      {
+        "name": "Globoplay Novelas (1080p)",
+        "logo": "https://i.ibb.co/m5TBCDL2/Globoplay-Novelas-1.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14455"
+      },
+      {
+        "name": "L!ke (1080p)",
+        "logo": "https://i.imgur.com/chHsCzB.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8"
+      },
+      {
+        "name": "Nova Era TV (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/IK3F9Uq.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8"
+      },
+      {
+        "name": "Play TV (Brazil) (720p)",
+        "logo": "https://i.imgur.com/Ikrj3lk.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/PLAY_TV/index.m3u8"
+      },
+      {
+        "name": "Pluto TV Historia (United States)",
+        "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
+      },
+      {
+        "name": "Rede CNT Rio de Janeiro (720p)",
+        "logo": "https://i.imgur.com/jcasAmw.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.84.165.204/CNT_HD/index.m3u8"
+      },
+      {
+        "name": "Rede Familia (720p)",
+        "logo": "https://i.imgur.com/7KVFCrQ.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/rede_familia/index.m3u8"
+      },
+      {
+        "name": "Rede Globo (1080p)",
+        "logo": "https://i.imgur.com/O02TF2r.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq"
+      },
+      {
+        "name": "Rede Meio Norte (720p)",
+        "logo": "https://i.imgur.com/KVdTi0M.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
+      },
+      {
+        "name": "Rede RC (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/y9dqo3f.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8"
+      },
+      {
+        "name": "SBT Nacional (1080p)",
+        "logo": "https://i.imgur.com/tc1ALuu.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
+      },
+      {
+        "name": "SBT Nova Mutum (818p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8"
+      },
+      {
+        "name": "SBT Rondonopolis (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d5/Logotipo_do_SBT_Rondon%C3%B3polis.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8"
+      },
+      {
+        "name": "SESC TV (1080p)",
+        "logo": "https://i.imgur.com/Mu8O6CV.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8"
+      },
+      {
+        "name": "SIC TV (720p)",
+        "logo": "https://i.imgur.com/mHxQyB2.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
+      },
+      {
+        "name": "Studio Universal Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://187.102.210.46/universo/index.m3u8"
+      },
+      {
+        "name": "TV A Critica (1080p)",
+        "logo": "https://i.imgur.com/j51rBro.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/129.0.0.0 Safari/537.36\" group-title=\"Undefined\",TV Bahia (1080i)",
+        "logo": "https://i.imgur.com/sJOrvHg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8"
+      },
+      {
+        "name": "TV Brasil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/TV_BRASIL/index.m3u8"
+      },
+      {
+        "name": "TV Cancao Nova (720p)",
+        "logo": "https://i.imgur.com/OaM9hkH.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8"
+      },
+      {
+        "name": "TV Cidade de Petropolis (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/xUs8gHV.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8"
+      },
+      {
+        "name": "TV Cidade Verde Cuiaba",
+        "logo": "https://i.imgur.com/e67h04h.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8"
+      },
+      {
+        "name": "TV Clube (720p)",
+        "logo": "https://i.imgur.com/CpXjcyE.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
+      },
+      {
+        "name": "TV Cultura (720p)",
+        "logo": "https://i.ibb.co/nm0jXMM/cultura-3x.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/TV_CULTURA/index.m3u8"
+      },
+      {
+        "name": "TV Fronteira (480i)",
+        "logo": "https://i.imgur.com/NtcoW6G.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8"
+      },
+      {
+        "name": "TV Gazeta (720p)",
+        "logo": "https://i.imgur.com/0sksWse.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/gazeta/index.m3u8"
+      },
+      {
+        "name": "TV Globo Brasilia (1080p)",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14173"
+      },
+      {
+        "name": "TV Globo Sao Paulo (720p)",
+        "logo": "https://i.imgur.com/OoSUg78.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.84.165.204/Globo_HD/index.m3u8"
+      },
+      {
+        "name": "TV Guara (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/8PErNBT.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8"
+      },
+      {
+        "name": "TV Interlagos (360p)",
+        "logo": "https://i.imgur.com/iuQVDpq.jpg",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8"
+      },
+      {
+        "name": "TV Justica (720p)",
+        "logo": "https://i.imgur.com/rOQKiMO.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
+      },
+      {
+        "name": "TV Liberdade (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/W6bHHqE.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8"
+      },
+      {
+        "name": "TV Pantanal MS (360p) [Not 24/7]",
+        "logo": "https://i.imgur.com/0FOmktl.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8"
+      },
+      {
+        "name": "TV Profissao",
+        "logo": "https://i.imgur.com/c33suOT.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8"
+      },
+      {
+        "name": "TV Ra Tim Bum (720p)",
+        "logo": "https://i.imgur.com/JIQwz0w.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8"
+      },
+      {
+        "name": "TV Senado (Brazil) (720p)",
+        "logo": "https://i.imgur.com/duy6waL.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/TV_SENADO/index.m3u8"
+      },
+      {
+        "name": "TV Sol Comunidade (480p) [Not 24/7]",
+        "logo": "https://i.imgur.com/5cGnb4r.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8"
+      },
+      {
+        "name": "TV Sul Bahia (320p)",
+        "logo": "https://i.imgur.com/qM6nMWm.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
+      },
+      {
+        "name": "TV Vila Real (720p)",
+        "logo": "https://i.imgur.com/Z1uWe7g.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
+      },
+      {
+        "name": "TVE Bahia (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
+      },
+      {
+        "name": "TVMatic Crafts (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/crafts.m3u8"
+      },
+      {
+        "name": "TVMatic Facebook (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/facebook.m3u8"
+      },
+      {
+        "name": "TVMatic Funny (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/funny.m3u8"
+      },
+      {
+        "name": "TVMatic TikTok (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/tiktok.m3u8"
+      },
+      {
+        "name": "WooHoo (720p)",
+        "logo": "https://i.imgur.com/me622pa.png",
+        "group": "Undefined",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/WOOHOO/index.m3u8"
+      }
+    ],
+    "Religious": [
+      {
+        "name": "Angel TV Portuguese (720p)",
+        "logo": "https://i.imgur.com/qKLEGU7.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8"
+      },
+      {
+        "name": "Despertar TV (720p)",
+        "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8"
+      },
+      {
+        "name": "Fonte TV",
+        "logo": "https://i.imgur.com/7q2BmNc.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
+      },
+      {
+        "name": "Gospel Cartoon (360p)",
+        "logo": "https://i.imgur.com/yxjPno5.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8"
+      },
+      {
+        "name": "Gospel Movie TV (360p)",
+        "logo": "https://i.imgur.com/cQN3nWt.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8"
+      },
+      {
+        "name": "Novo Tempo (720p)",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/novo_tempo/index.m3u8"
+      },
+      {
+        "name": "Plenitude TV (1080p)",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+      },
+      {
+        "name": "Rede Gospel (1080p)",
+        "logo": "https://i.imgur.com/mttSwgO.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+      },
+      {
+        "name": "Rede Seculo 21 (720p)",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/seculo21/index.m3u8"
+      },
+      {
+        "name": "Rede Vida (720p)",
+        "logo": "https://i.imgur.com/mP1qfp2.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://46.151.196.223:14244"
+      },
+      {
+        "name": "RIT TV (1080p)",
+        "logo": "https://i.imgur.com/Unjs1wi.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
+      },
+      {
+        "name": "TV Aparecida (720p)",
+        "logo": "https://i.imgur.com/kxrja0X.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8"
+      },
+      {
+        "name": "TV Evangelizar (720p)",
+        "logo": "https://i.imgur.com/IrYR7Kp.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8"
+      },
+      {
+        "name": "TV Gideoes (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/dDomKND.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming01.zas.media/gideoes/programacao/playlist.m3u8"
+      },
+      {
+        "name": "TV Maanaim (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/PZhdHvf.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
+      },
+      {
+        "name": "TV Mana Brasil (1080p)",
+        "logo": "https://i.imgur.com/AFb712e.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8"
+      },
+      {
+        "name": "TV Padre Cicero (720p)",
+        "logo": "https://i.imgur.com/Y7b29VG.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8"
+      },
+      {
+        "name": "TV Pai Eterno (720p)",
+        "logo": "https://i.imgur.com/iuoXchN.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/pai_eterno/index.m3u8"
+      },
+      {
+        "name": "TV Terceiro Anjo (360p)",
+        "logo": "https://i.imgur.com/PExKWNv.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8"
+      },
+      {
+        "name": "TV Universal (480p)",
+        "logo": "https://i.imgur.com/TIsk5zN.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8"
+      }
+    ],
     "Culture": [
       {
         "name": "Arte 1 (720p)",
@@ -3272,34 +2797,27 @@
         "url": "http://45.177.114.115/ARTE1/index.m3u8"
       },
       {
-        "name": "TV Life America (720p)",
-        "logo": "https://i.imgur.com/HZI0ilU.png",
-        "group": "Culture",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
-      },
-      {
         "name": "TV das Artes (360p)",
         "logo": "https://i.imgur.com/fSWaiKt.png",
         "group": "Culture",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8"
+      },
+      {
+        "name": "TV Life America (720p)",
+        "logo": "https://i.imgur.com/HZI0ilU.png",
+        "group": "Culture",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
       }
     ],
     "Kids": [
       {
-        "name": "DumDum (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
+        "name": "Avatar: A lenda de Aang",
+        "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://186.219.52.187/zoomoo/index.m3u8"
-      },
-      {
-        "name": "Urban Kids (720p)",
-        "logo": "https://i.imgur.com/bDIeiIH.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8"
       },
       {
         "name": "Bob Esponja Calca Quadrada (720p)",
@@ -3309,11 +2827,39 @@
         "url": "https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8"
       },
       {
-        "name": "Nick Jr. Club BR (720p)",
+        "name": "Discovery Kids Latin America Brazil (720p)",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
+      },
+      {
+        "name": "Gloob (576p)",
+        "logo": "https://i.imgur.com/N1BUULh.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.235.0.78/Gloob/playlist.m3u8"
+      },
+      {
+        "name": "Gloob Web [Not 24/7]",
+        "logo": "https://i.ibb.co/wrQZXZ01/C-pia-de-Blue-Modern-Simple-Logo.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8"
+      },
+      {
+        "name": "Nick Jr. Club (United States) BR (720p)",
         "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8"
+      },
+      {
+        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (Brazil) (480p)",
+        "logo": "https://i.imgur.com/E84jnP8.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8"
       },
       {
         "name": "Nickelodeon Classico (720p)",
@@ -3335,48 +2881,6 @@
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8"
-      },
-      {
-        "name": "Turma da Monica (720p)",
-        "logo": "https://i.imgur.com/nrvPPrW.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
-      },
-      {
-        "name": "Discovery Kids Latin America Brazil (720p)",
-        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
-      },
-      {
-        "name": "Gloob (576p)",
-        "logo": "https://i.imgur.com/N1BUULh.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.235.0.78/Gloob/playlist.m3u8"
-      },
-      {
-        "name": "like Gecko) Chrome/149.0.0.0 Safari/537.36\" group-title=\"Kids\",Nickelodeon (480p)",
-        "logo": "https://i.imgur.com/E84jnP8.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8"
-      },
-      {
-        "name": "Tooncast Brasil",
-        "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
-      },
-      {
-        "name": "Avatar: A lenda de Aang",
-        "logo": "https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8"
       },
       {
         "name": "O Reino Infantil",
@@ -3414,35 +2918,345 @@
         "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
       },
       {
-        "name": "Gloob Web [Not 24/7]",
-        "logo": "https://i.ibb.co/wrQZXZ01/C-pia-de-Blue-Modern-Simple-Logo.png",
-        "group": "Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8"
-      },
-      {
         "name": "SBT Kids (1080p) [Geo-blocked]",
         "logo": "https://upload.wikimedia.org/wikipedia/pt/1/19/SBTKids2026.png",
         "group": "Kids",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8"
+      },
+      {
+        "name": "Tooncast Brasil",
+        "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8"
+      },
+      {
+        "name": "Turma da Monica (720p)",
+        "logo": "https://i.imgur.com/nrvPPrW.png",
+        "group": "Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8"
+      }
+    ],
+    "Classic;Series": [
+      {
+        "name": "AWTV (1080p) [Geo-blocked]",
+        "logo": "https://i.imgur.com/2tdMyef.png",
+        "group": "Classic;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://awtv.nuvemplay.live/hls/stream.m3u8"
+      }
+    ],
+    "Sports": [
+      {
+        "name": "Band Sports (1080p)",
+        "logo": "https://i.imgur.com/EuPvzJe.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8"
+      },
+      {
+        "name": "Canal do Inter (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/TQFWEIS.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video01.soultv.com.br/internacional/internacional/playlist.m3u8"
+      },
+      {
+        "name": "Combate (720p)",
+        "logo": "https://i.imgur.com/ZPYK5jr.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://143.14.134.107/167/index.m3u8"
+      },
+      {
+        "name": "ESPN 3 (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://190.83.2.182:8090/ESPN3/index.m3u8"
+      },
+      {
+        "name": "ESPN 4 (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
+      },
+      {
+        "name": "ESPN (Brazil) (1080p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+      },
+      {
+        "name": "FIFA+ Portuguese (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8"
+      },
+      {
+        "name": "Pluto TV Esportes",
+        "logo": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG_1780355759776.svg",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
+      },
+      {
+        "name": "SporTV 2 (1080p)",
+        "logo": "https://i.imgur.com/pBiUnb2.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://195.178.110.110/sportv2/index.m3u8"
+      },
+      {
+        "name": "SporTV 3 (1080p)",
+        "logo": "https://i.imgur.com/mWOR8pi.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://195.178.110.110/sportv3/index.m3u8"
+      },
+      {
+        "name": "TVMatic Fight (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/fight.m3u8"
+      },
+      {
+        "name": "Xsports (576i)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png",
+        "group": "Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://186.219.52.187/zoomoo/index.m3u8"
+      }
+    ],
+    "Culture;Education": [
+      {
+        "name": "Bem Mais TV (1080p)",
+        "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
+        "group": "Culture;Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
+      },
+      {
+        "name": "TVE RS (1080p)",
+        "logo": "https://i.imgur.com/MQ6lJpS.png",
+        "group": "Culture;Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
+      },
+      {
+        "name": "Unisul TV (720p)",
+        "logo": "https://i.imgur.com/N0TvAFz.png",
+        "group": "Culture;Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token="
+      }
+    ],
+    "Education": [
+      {
+        "name": "Canal Educacao (720p)",
+        "logo": "https://i.imgur.com/OOB7nrS.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/CANAL_EDUCACAO/index.m3u8"
+      },
+      {
+        "name": "Canal Futura (720p)",
+        "logo": "https://i.imgur.com/LgynEBC.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/FUTURA/index.m3u8"
+      },
+      {
+        "name": "ISTV (Brazil) (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/RUKVrOH.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
+      },
+      {
+        "name": "O Encantador de Caes",
+        "logo": "https://i.imgur.com/sQn6vvh.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8"
+      },
+      {
+        "name": "Pluto TV Misterios",
+        "logo": "https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8"
+      },
+      {
+        "name": "Pluto TV Natureza",
+        "logo": "https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8"
+      },
+      {
+        "name": "Pluto TV Paisagens por Stingray (720p)",
+        "logo": "https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8"
+      },
+      {
+        "name": "Pluto TV Vida Real",
+        "logo": "https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8"
+      },
+      {
+        "name": "Pronto-socorro: Historias De Emergencia",
+        "logo": "https://i.imgur.com/0PkyJ3U.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8"
+      },
+      {
+        "name": "Rede Minas (720p)",
+        "logo": "https://i.imgur.com/MtQWAHv.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8"
+      },
+      {
+        "name": "Santa Cecilia TV (1080p)",
+        "logo": "https://i.imgur.com/KxYsq1d.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8"
+      },
+      {
+        "name": "TV Mackenzie (480p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/TV_Mackenzie_logo.svg/960px-TV_Mackenzie_logo.svg.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8"
+      },
+      {
+        "name": "TV UFG (720p) [Not 24/7]",
+        "logo": "https://i.imgur.com/Yp3dbJo.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8"
+      },
+      {
+        "name": "UniTV Porto Alegre (480p)",
+        "logo": "https://i.imgur.com/GmA5uuk.png",
+        "group": "Education",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://unitvaovivo.ufrgs.br:8080/live.ogg"
+      }
+    ],
+    "Education;General": [
+      {
+        "name": "Canal FDR (1080p)",
+        "logo": "https://i.imgur.com/7SE4CkE.png",
+        "group": "Education;General",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8"
+      }
+    ],
+    "Legislative": [
+      {
+        "name": "Canal Gov (720p)",
+        "logo": "https://i.imgur.com/rHPY0Yv.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.115/TV_BRASIL_2/index.m3u8"
+      },
+      {
+        "name": "TV Assembleia Ceara (720p)",
+        "logo": "https://i.imgur.com/UPa1tjs.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8"
+      },
+      {
+        "name": "TV Assembleia Piaui",
+        "logo": "https://i.imgur.com/eMguSjM.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8"
+      },
+      {
+        "name": "TV Camara 2 (1080p) [Not 24/7]",
+        "logo": "https://i.imgur.com/dHrUG1R.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream3.camara.gov.br/tv2/manifest.m3u8"
+      },
+      {
+        "name": "TV Camara (Brazil) (1080p)",
+        "logo": "https://i.imgur.com/Sdou1Ab.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+      },
+      {
+        "name": "TV Camara Salvador (288p) [Not 24/7]",
+        "logo": "https://i.imgur.com/VEXEzSx.png",
+        "group": "Legislative",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8"
+      }
+    ],
+    "Education;Lifestyle": [
+      {
+        "name": "Canal Saude",
+        "logo": "https://i.imgur.com/ht4tUOc.png",
+        "group": "Education;Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8"
+      }
+    ],
+    "Animation;Kids": [
+      {
+        "name": "Cartoon Network Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8"
+      },
+      {
+        "name": "Cartoonito Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
+      },
+      {
+        "name": "NickOnline HD (720p)",
+        "logo": "https://x1colegal.com/logo.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://x1colegal.com/hls/stream.m3u8"
+      },
+      {
+        "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
+        "logo": "https://x1colegal.com/nickonlinebobesponja.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://bob.x1co.com.br/hls/stream.m3u8"
+      },
+      {
+        "name": "Tooncast Brazil (720p)",
+        "logo": "https://i.imgur.com/3yXRbQy.png",
+        "group": "Animation;Kids",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://170.83.16.50/TOONCAST/index.m3u8"
       }
     ],
     "Comedy": [
-      {
-        "name": "Fora Tedio TV (720p)",
-        "logo": "https://i.imgur.com/R9ul4T1.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8"
-      },
-      {
-        "name": "TVMatic Comedy (720p)",
-        "logo": "https://i.imgur.com/l5PBcKN.png",
-        "group": "Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://cdn.tvmatic.net/comedy.m3u8"
-      },
       {
         "name": "Comedy Central Brasil (480p)",
         "logo": "https://comcastadvertising.com/wp-content/uploads/2021/10/Comedy-Central-White.png",
@@ -3463,357 +3277,60 @@
         "group": "Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8"
+      },
+      {
+        "name": "Fora Tedio TV (720p)",
+        "logo": "https://i.imgur.com/R9ul4T1.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8"
+      },
+      {
+        "name": "TVMatic Comedy (720p)",
+        "logo": "https://i.imgur.com/l5PBcKN.png",
+        "group": "Comedy",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://cdn.tvmatic.net/comedy.m3u8"
       }
     ],
-    "Animation": [
+    "Animation;Comedy": [
       {
-        "name": "Geekdot (720p)",
-        "logo": "https://i.imgur.com/jML1u4O.png",
-        "group": "Animation",
+        "name": "Comedy Central South Park",
+        "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",
+        "group": "Animation;Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8"
+        "url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8"
       },
       {
-        "name": "DreamWorks Channel Latin America Brazil (720p)",
-        "logo": "https://i.imgur.com/mZnH8ep.png",
-        "group": "Animation",
+        "name": "South Park: Colecao Cartman",
+        "logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png",
+        "group": "Animation;Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+        "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8"
       },
       {
-        "name": "Naruto Brazil",
-        "logo": "https://i.imgur.com/M8X3Kvc.png",
-        "group": "Animation",
+        "name": "South Park: Colecao Kenny",
+        "logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png",
+        "group": "Animation;Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8"
+        "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8"
       },
       {
-        "name": "One Piece BR",
-        "logo": "https://i.imgur.com/XsvbAWR.png",
-        "group": "Animation",
+        "name": "South Park: Colecao Kyle",
+        "logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png",
+        "group": "Animation;Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8"
+        "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8"
       },
       {
-        "name": "Pluto TV Anime BR",
-        "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
-        "group": "Animation",
+        "name": "South Park: Colecao Stan",
+        "logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png",
+        "group": "Animation;Comedy",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8"
-      },
-      {
-        "name": "Pluto TV Anime Acao",
-        "logo": "https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png",
-        "group": "Animation",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8"
-      },
-      {
-        "name": "Tokusato",
-        "logo": "https://i.imgur.com/tWpjXtl.png",
-        "group": "Animation",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8"
-      }
-    ],
-    "Documentary": [
-      {
-        "name": "History (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.114/HISTORY/index.m3u8"
-      },
-      {
-        "name": "Investigation Discovery (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
-      },
-      {
-        "name": "Animal Planet HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-      },
-      {
-        "name": "Urban Docs (720p)",
-        "logo": "https://i.imgur.com/hOSHO1T.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
-      },
-      {
-        "name": "NatureTime BR (720p)",
-        "logo": "https://i.imgur.com/72JmyjM.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8"
-      },
-      {
-        "name": "History 2 Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://45.177.114.114/HISTORY_2/index.m3u8"
-      },
-      {
-        "name": "Detetives Medicos",
-        "logo": "https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8"
-      },
-      {
-        "name": "Pluto TV Animais",
-        "logo": "https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8"
-      },
-      {
-        "name": "Pluto TV Investigacao",
-        "logo": "https://i.imgur.com/JlQq0YJ.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8"
-      },
-      {
-        "name": "Pluto TV Negocio Fechado",
-        "logo": "https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8"
-      },
-      {
-        "name": "Pluto TV Policial",
-        "logo": "https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8"
-      },
-      {
-        "name": "Smithsonian Channel Pluto TV",
-        "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png",
-        "group": "Documentary",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8"
-      }
-    ],
-    "Animation;Kids": [
-      {
-        "name": "NickOnline HD (720p)",
-        "logo": "https://x1colegal.com/logo.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://x1colegal.com/hls/stream.m3u8"
-      },
-      {
-        "name": "Tooncast Brazil (720p)",
-        "logo": "https://i.imgur.com/3yXRbQy.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://170.83.16.50/TOONCAST/index.m3u8"
-      },
-      {
-        "name": "Cartoon Network Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8"
-      },
-      {
-        "name": "Cartoonito Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
-      },
-      {
-        "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
-        "logo": "https://x1colegal.com/nickonlinebobesponja.png",
-        "group": "Animation;Kids",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://bob.x1co.com.br/hls/stream.m3u8"
-      }
-    ],
-    "Entertainment;General": [
-      {
-        "name": "NTV (720p)",
-        "logo": "https://i.imgur.com/n79nkVC.png",
-        "group": "Entertainment;General",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
-      }
-    ],
-    "Classic": [
-      {
-        "name": "Retro Cartoon (720p)",
-        "logo": "https://i.imgur.com/hIlEfhl.png",
-        "group": "Classic",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
-      },
-      {
-        "name": "MacGyver",
-        "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
-        "group": "Classic",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8"
-      },
-      {
-        "name": "Pluto TV Desenhos Classicos",
-        "logo": "https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png",
-        "group": "Classic",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8"
-      }
-    ],
-    "Entertainment;Family;General;News": [
-      {
-        "name": "TV Paraense (720p)",
-        "logo": "https://duckduckgo.com/i/e408ea02.png",
-        "group": "Entertainment;Family;General;News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u"
-      }
-    ],
-    "Entertainment;News": [
-      {
-        "name": "TV Zoom (720p)",
-        "logo": "https://i.imgur.com/jCGrjf5.png",
-        "group": "Entertainment;News",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
-      }
-    ],
-    "Movies;Series": [
-      {
-        "name": "HBO HD (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-        "group": "Movies;Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-      },
-      {
-        "name": "HBO 2 (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
-        "group": "Movies;Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
-      }
-    ],
-    "Family": [
-      {
-        "name": "HBO Family (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png",
-        "group": "Family",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-      },
-      {
-        "name": "The Pet Collective Brazil (720p)",
-        "logo": "https://i.imgur.com/yH7n2dF.png",
-        "group": "Family",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8"
-      }
-    ],
-    "Lifestyle": [
-      {
-        "name": "FashionTV (720p)",
-        "logo": "https://i.imgur.com/cZWKyuM.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
-      },
-      {
-        "name": "TLC Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "http://79.127.238.228:14433"
-      },
-      {
-        "name": "HGTV Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
-      },
-      {
-        "name": "Pluto TV Cozinha",
-        "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8"
-      },
-      {
-        "name": "Pluto TV Viagens",
-        "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png",
-        "group": "Lifestyle",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
-      }
-    ],
-    "Cooking": [
-      {
-        "name": "Tastemade Brasil (720p)",
-        "logo": "https://i.imgur.com/FPy4zF4.png",
-        "group": "Cooking",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8"
-      },
-      {
-        "name": "Food Network Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-        "group": "Cooking",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
-      }
-    ],
-    "Science": [
-      {
-        "name": "Discovery Science Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
-        "group": "Science",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
-      }
-    ],
-    "Auto": [
-      {
-        "name": "Discovery Turbo Latin America Brazil (720p)",
-        "logo": "https://i.imgur.com/1pQPxu3.png",
-        "group": "Auto",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
+        "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8"
       }
     ],
     "Series": [
-      {
-        "name": "TNT Novelas Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
-      },
-      {
-        "name": "TNT Series Latin America Brazil (720p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
-      },
-      {
-        "name": "TV Series (480p)",
-        "logo": "https://i.imgur.com/Ff5mj0o.png",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
-      },
       {
         "name": "CSI: Miami BR",
         "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png",
@@ -3827,6 +3344,13 @@
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8"
+      },
+      {
+        "name": "iCarly",
+        "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8"
       },
       {
         "name": "Jornada nas Estrelas: A Nova Geracao",
@@ -3892,13 +3416,6 @@
         "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8"
       },
       {
-        "name": "iCarly",
-        "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png",
-        "group": "Series",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8"
-      },
-      {
         "name": "Numbers",
         "logo": "https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png",
         "group": "Series",
@@ -3953,15 +3470,219 @@
         "group": "Series",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8"
+      },
+      {
+        "name": "TV Series (480p)",
+        "logo": "https://i.imgur.com/Ff5mj0o.png",
+        "group": "Series",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
       }
     ],
-    "Shop": [
+    "Documentary": [
       {
-        "name": "1001 Noites (480p)",
-        "logo": "https://i.imgur.com/dWA9y2J.png",
-        "group": "Shop",
+        "name": "Detetives Medicos",
+        "logo": "https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png",
+        "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
+        "url": "https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8"
+      },
+      {
+        "name": "History 2 Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.114/HISTORY_2/index.m3u8"
+      },
+      {
+        "name": "History (Brazil) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://45.177.114.114/HISTORY/index.m3u8"
+      },
+      {
+        "name": "NatureTime BR (720p)",
+        "logo": "https://i.imgur.com/72JmyjM.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8"
+      },
+      {
+        "name": "Pluto TV Animais",
+        "logo": "https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8"
+      },
+      {
+        "name": "Pluto TV Investigacao",
+        "logo": "https://i.imgur.com/JlQq0YJ.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8"
+      },
+      {
+        "name": "Pluto TV Negocio Fechado",
+        "logo": "https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8"
+      },
+      {
+        "name": "Pluto TV Policial",
+        "logo": "https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8"
+      },
+      {
+        "name": "Smithsonian Channel Pluto TV",
+        "logo": "https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png",
+        "group": "Documentary",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8"
+      }
+    ],
+    "Animation": [
+      {
+        "name": "DreamWorks Channel Latin America Brazil (720p)",
+        "logo": "https://i.imgur.com/mZnH8ep.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+      },
+      {
+        "name": "Geekdot (720p)",
+        "logo": "https://i.imgur.com/jML1u4O.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8"
+      },
+      {
+        "name": "Naruto Brazil",
+        "logo": "https://i.imgur.com/M8X3Kvc.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8"
+      },
+      {
+        "name": "One Piece BR",
+        "logo": "https://i.imgur.com/XsvbAWR.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8"
+      },
+      {
+        "name": "Pluto TV Anime BR",
+        "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8"
+      },
+      {
+        "name": "Pluto TV Anime Acao",
+        "logo": "https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8"
+      },
+      {
+        "name": "Tokusato",
+        "logo": "https://i.imgur.com/tWpjXtl.png",
+        "group": "Animation",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8"
+      }
+    ],
+    "Cooking": [
+      {
+        "name": "Food Network Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+        "group": "Cooking",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
+      },
+      {
+        "name": "Tastemade Brasil (720p)",
+        "logo": "https://i.imgur.com/FPy4zF4.png",
+        "group": "Cooking",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8"
+      }
+    ],
+    "Music": [
+      {
+        "name": "KpopTV Play (720p)",
+        "logo": "https://i.imgur.com/Tf0vweF.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://live.kpoptv.top/cdn/index.m3u8"
+      },
+      {
+        "name": "Lamore Rock Show WebTV (720p)",
+        "logo": "https://www.lamorerockshowwebtv.com.br/wp-content/uploads/2024/11/logo_rockshow.avif",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
+      },
+      {
+        "name": "MCM Pop",
+        "logo": "https://i.imgur.com/j31lBL7.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://176.65.153.78:8201/play/a070/index.m3u8"
+      },
+      {
+        "name": "MCM Top (France) (1080p)",
+        "logo": "https://i.imgur.com/EVtWQLd.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
+      },
+      {
+        "name": "MTV Biggest Pop BR (1080p)",
+        "logo": "https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8"
+      },
+      {
+        "name": "MTV Classic BR (720p)",
+        "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8"
+      },
+      {
+        "name": "Pluto TV Shows por Stingray (720p)",
+        "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8"
+      },
+      {
+        "name": "TikTok Radio Brasil (1080p)",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529"
+      },
+      {
+        "name": "Trace Brazuca HD (1080p)",
+        "logo": "https://i.imgur.com/DFBocPu.png",
+        "group": "Music",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
+      }
+    ],
+    "Animation;Kids;Religious": [
+      {
+        "name": "Kuriakos Kids (1080p)",
+        "logo": "https://i.imgur.com/SRX6EPY.png",
+        "group": "Animation;Kids;Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
       }
     ],
     "Business": [
@@ -3973,50 +3694,36 @@
         "url": "https://tv.laboralsst.com.br/hls/stream.m3u8"
       }
     ],
-    "Education;Lifestyle": [
+    "Classic": [
       {
-        "name": "Canal Saude",
-        "logo": "https://i.imgur.com/ht4tUOc.png",
-        "group": "Education;Lifestyle",
+        "name": "MacGyver",
+        "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png",
+        "group": "Classic",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8"
+        "url": "https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8"
+      },
+      {
+        "name": "Pluto TV Desenhos Classicos",
+        "logo": "https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png",
+        "group": "Classic",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8"
+      },
+      {
+        "name": "Retro Cartoon (720p)",
+        "logo": "https://i.imgur.com/hIlEfhl.png",
+        "group": "Classic",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
       }
     ],
-    "Animation;Comedy": [
+    "Entertainment;General": [
       {
-        "name": "Comedy Central South Park",
-        "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png",
-        "group": "Animation;Comedy",
+        "name": "NTV (Brazil) (720p)",
+        "logo": "https://i.imgur.com/n79nkVC.png",
+        "group": "Entertainment;General",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8"
-      },
-      {
-        "name": "South Park: Colecao Cartman",
-        "logo": "https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png",
-        "group": "Animation;Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8"
-      },
-      {
-        "name": "South Park: Colecao Kenny",
-        "logo": "https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png",
-        "group": "Animation;Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8"
-      },
-      {
-        "name": "South Park: Colecao Kyle",
-        "logo": "https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png",
-        "group": "Animation;Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8"
-      },
-      {
-        "name": "South Park: Colecao Stan",
-        "logo": "https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png",
-        "group": "Animation;Comedy",
-        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8"
+        "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
       }
     ],
     "Documentary;Series": [
@@ -4026,6 +3733,29 @@
         "group": "Documentary;Series",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
         "url": "https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8"
+      }
+    ],
+    "Lifestyle": [
+      {
+        "name": "Pluto TV Cozinha",
+        "logo": "https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8"
+      },
+      {
+        "name": "Pluto TV Viagens",
+        "logo": "https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
+      },
+      {
+        "name": "TLC Latin America Brazil (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+        "group": "Lifestyle",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://79.127.238.228:14433"
       }
     ],
     "Cooking;Lifestyle": [
@@ -4055,6 +3785,51 @@
         "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8"
       }
     ],
+    "Outdoor;Sports": [
+      {
+        "name": "Red Bull TV BR (1080p)",
+        "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png",
+        "group": "Outdoor;Sports",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8"
+      }
+    ],
+    "Culture;News": [
+      {
+        "name": "STZ TV (1080p)",
+        "logo": "https://i.imgur.com/SeF2I7q.png",
+        "group": "Culture;News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
+      }
+    ],
+    "Family": [
+      {
+        "name": "The Pet Collective Brazil (720p)",
+        "logo": "https://i.imgur.com/yH7n2dF.png",
+        "group": "Family",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8"
+      }
+    ],
+    "Entertainment;General;News": [
+      {
+        "name": "TV Natal (1080p)",
+        "logo": "https://i.imgur.com/wqQmQml.png",
+        "group": "Entertainment;General;News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "http://185.228.163.146:8000/play/a01y/index.m3u8"
+      }
+    ],
+    "Entertainment;Family;General;News": [
+      {
+        "name": "TV Paraense (720p)",
+        "logo": "https://duckduckgo.com/i/e408ea02.png",
+        "group": "Entertainment;Family;General;News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u"
+      }
+    ],
     "Travel": [
       {
         "name": "TV Parana Turismo (720p) [Not 24/7]",
@@ -4064,13 +3839,22 @@
         "url": "http://200.189.113.201/hls/tve.m3u8"
       }
     ],
-    "Classic;Series": [
+    "Culture;Education;Public": [
       {
-        "name": "AWTV (1080p) [Geo-blocked]",
-        "logo": "https://i.imgur.com/2tdMyef.png",
-        "group": "Classic;Series",
+        "name": "TV UFOP (1080p)",
+        "logo": "https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png",
+        "group": "Culture;Education;Public",
         "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
-        "url": "https://awtv.nuvemplay.live/hls/stream.m3u8"
+        "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+      }
+    ],
+    "Entertainment;News": [
+      {
+        "name": "TV Zoom (720p)",
+        "logo": "https://i.imgur.com/jCGrjf5.png",
+        "group": "Entertainment;News",
+        "source": "https://iptv-org.github.io/iptv/countries/br.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
       }
     ]
   }
