@@ -1,38 +1,20 @@
 {
-  "date": "2026-12-23 02:44:59",
+  "date": "2026-12-23 10:24:44",
   "channels": {
-    "General": [
-      {
-        "name": "Bahrain TV (1080p)",
-        "logo": "https://i.imgur.com/LTD0jIm.png",
-        "group": "General",
-        "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8"
-      }
-    ],
     "Religious": [
-      {
-        "name": "BTL TV (1080p)",
-        "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
-        "group": "Religious",
-        "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
-        "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
-      },
       {
         "name": "Bahrain Quran (720p) [Not 24/7]",
         "logo": "https://i.imgur.com/er5hOK4.png",
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
         "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8"
-      }
-    ],
-    "News": [
+      },
       {
-        "name": "LuaLua TV (1080p)",
-        "logo": "https://i.imgur.com/Xoeeogw.png",
-        "group": "News",
+        "name": "BTL TV (Netherlands) (1080p)",
+        "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
+        "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
-        "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
+        "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8"
       }
     ],
     "Sports": [
@@ -49,6 +31,24 @@
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
         "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8"
+      }
+    ],
+    "General": [
+      {
+        "name": "Bahrain TV (1080p)",
+        "logo": "https://i.imgur.com/LTD0jIm.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8"
+      }
+    ],
+    "News": [
+      {
+        "name": "LuaLua TV (1080p)",
+        "logo": "https://i.imgur.com/Xoeeogw.png",
+        "group": "News",
+        "source": "https://iptv-org.github.io/iptv/countries/bh.m3u",
+        "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
       }
     ]
   }
