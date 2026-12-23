@@ -1,21 +1,15 @@
 [
   {
-    "name": "BTL TV (1080p)",
-    "type": "Religious",
-    "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
-    "img": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
-  },
-  {
-    "name": "Divya Darshan TV HD (1080p)",
-    "type": "Religious",
-    "url": "https://live.divyadarshantv.com/hls/0/stream.m3u8",
-    "img": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png"
-  },
-  {
     "name": "Angel TV Nepal (720p)",
     "type": "Religious",
     "url": "https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8",
     "img": "https://i.imgur.com/qKLEGU7.png"
+  },
+  {
+    "name": "BTL TV (Netherlands) (1080p)",
+    "type": "Religious",
+    "url": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
+    "img": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo"
   },
   {
     "name": "Divya Darshan TV (720p)",
@@ -24,10 +18,34 @@
     "img": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png"
   },
   {
+    "name": "Divya Darshan TV HD (1080p)",
+    "type": "Religious",
+    "url": "https://live.divyadarshantv.com/hls/0/stream.m3u8",
+    "img": "https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png"
+  },
+  {
     "name": "Capital TV HD (1080p)",
     "type": "General",
     "url": "https://streaming.tvnepal.com:19360/capitaltv/capitaltv.m3u8",
     "img": "https://i.imgur.com/hb4bq1t.png"
+  },
+  {
+    "name": "Capital TV HD HD",
+    "type": "General",
+    "url": "https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8",
+    "img": "https://i.imgur.com/hb4bq1t.png"
+  },
+  {
+    "name": "Indigenous Television (720p)",
+    "type": "General",
+    "url": "https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8",
+    "img": "https://i.ibb.co/2MByL1X/indigenous-television.png"
+  },
+  {
+    "name": "Kantipur TV",
+    "type": "General",
+    "url": "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8",
+    "img": "https://i.imgur.com/HEVo2Gc.png"
   },
   {
     "name": "Kantipur TV SD (1080p)",
@@ -42,22 +60,46 @@
     "img": "https://i.ibb.co/CWn3fH9/1689333550464.jpg"
   },
   {
-    "name": "Indigenous Television (720p)",
-    "type": "General",
-    "url": "https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8",
-    "img": "https://i.ibb.co/2MByL1X/indigenous-television.png"
+    "name": "Kantipur Max [Geo-blocked]",
+    "type": "Movies",
+    "url": "https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8",
+    "img": "https://i.imgur.com/EZUyzhG.jpg"
   },
   {
-    "name": "Capital TV HD HD",
-    "type": "General",
-    "url": "https://streaming.tvnepal.com:19360/capitaltv/720p.m3u8",
-    "img": "https://i.imgur.com/hb4bq1t.png"
+    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (India) (396p)",
+    "type": "Entertainment",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
+    "img": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449"
   },
   {
-    "name": "Kantipur TV",
-    "type": "General",
-    "url": "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8",
-    "img": "https://i.imgur.com/HEVo2Gc.png"
+    "name": "Nepal 1 (576p)",
+    "type": "Entertainment",
+    "url": "https://cdn.pishow.tv/ott/live/1490/master.m3u8",
+    "img": "https://i.ibb.co/bMZpdbYJ/Nepal-1.png"
+  },
+  {
+    "name": "Public 4K TV HD",
+    "type": "Entertainment",
+    "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
+    "img": "https://i.imgur.com/JxEzgDP.png"
+  },
+  {
+    "name": "Ray TV HD",
+    "type": "Entertainment;General",
+    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8",
+    "img": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png"
+  },
+  {
+    "name": "Ray TV HD SD (576p)",
+    "type": "Entertainment;General",
+    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8",
+    "img": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png"
+  },
+  {
+    "name": "TV Today Janakpur",
+    "type": "Entertainment;General",
+    "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8",
+    "img": "https://i.imgur.com/5fZF69m.png"
   },
   {
     "name": "Vision Beats (720p)",
@@ -70,47 +112,5 @@
     "type": "Music",
     "url": "https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8",
     "img": "https://i.imgur.com/mxx05Z9.png"
-  },
-  {
-    "name": "Nepal 1 (576p)",
-    "type": "Entertainment",
-    "url": "https://cdn.pishow.tv/ott/live/1490/master.m3u8",
-    "img": "https://i.ibb.co/bMZpdbYJ/Nepal-1.png"
-  },
-  {
-    "name": "like Gecko) Chrome/130.0.0.0 Safari/537.36\" group-title=\"Entertainment\",MTV (396p)",
-    "type": "Entertainment",
-    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
-    "img": "https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449"
-  },
-  {
-    "name": "Public 4K TV HD",
-    "type": "Entertainment",
-    "url": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
-    "img": "https://i.imgur.com/JxEzgDP.png"
-  },
-  {
-    "name": "Ray TV HD SD (576p)",
-    "type": "Entertainment;General",
-    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8",
-    "img": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png"
-  },
-  {
-    "name": "Ray TV HD",
-    "type": "Entertainment;General",
-    "url": "https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8",
-    "img": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png"
-  },
-  {
-    "name": "TV Today Janakpur",
-    "type": "Entertainment;General",
-    "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8",
-    "img": "https://i.imgur.com/5fZF69m.png"
-  },
-  {
-    "name": "Kantipur Max [Geo-blocked]",
-    "type": "Movies",
-    "url": "https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8",
-    "img": "https://i.imgur.com/EZUyzhG.jpg"
   }
 ]
