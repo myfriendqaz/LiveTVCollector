@@ -5,6 +5,13 @@ Logo: https://i.imgur.com/qpe8L27.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
+Group: Classic;Music
+Name: BRIDGE Classic (576p)
+URL: http://31.148.48.15/Bridge_TV_Classic/index.m3u8
+Logo: https://i.imgur.com/JJTQq81.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+
 Group: Comedy;Family;Movies
 Name: alpha Cinema (1080p)
 URL: https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
@@ -13,14 +20,14 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Cooking
-Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Cooking",Telecafe (720p)
-URL: https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-Logo: https://i.imgur.com/1H3h1HL.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: City Eden Recepty Gurmana [Not 24/7]
 URL: https://cityeden.catcast.tv/content/47516/index.m3u8
 Logo: https://i.imgur.com/wR0pvRc.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Cooking",Telecafe (Russia) (720p)
+URL: https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+Logo: https://i.imgur.com/1H3h1HL.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
@@ -32,9 +39,19 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Documentary
-Name: RT Documentary Russian (1080p)
-URL: https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-Logo: https://i.imgur.com/aeu5zIC.png
+Name: 365 days TV (576p)
+URL: http://31.148.48.15/365_dney/index.m3u8
+Logo: https://i.imgur.com/NfnAiTR.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: DocuBox Russia
+URL: http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
+Logo: https://i.imgur.com/pX4U9OG.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Istoriya (576p)
+URL: http://31.148.48.15/Istoriya/index.m3u8
+Logo: https://i.imgur.com/eEjPail.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Nauka (1080p)
@@ -42,14 +59,14 @@ URL: http://31.148.48.15/Nauka_2.0/index.m3u8
 Logo: https://i.imgur.com/ZZxzueO.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: RT Documentary Russian (1080p)
+URL: https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+Logo: https://i.imgur.com/aeu5zIC.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: TERRA (720p)
 URL: http://31.148.48.15/Terra_HD/index.m3u8
 Logo: https://i.imgur.com/ZxUjCpF.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: DocuBox Russia
-URL: http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
-Logo: https://i.imgur.com/pX4U9OG.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
@@ -73,6 +90,11 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Entertainment
+Name: India (576p)
+URL: http://31.148.48.15/Zee_TV_Russia/index.m3u8
+Logo: https://i.imgur.com/xDVcDOc.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: OTV-Prim (720p)
 URL: https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
 Logo: https://i.imgur.com/2zd8trG.png
@@ -94,36 +116,6 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: General
-Name: Russia-1 (1080p)
-URL: http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
-Logo: https://i.imgur.com/Osd2JHL.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Channel 12 (1080p)
-URL: https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
-Logo: https://i.imgur.com/OA9hm6e.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Zvezda HD (1080p)
-URL: https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
-Logo: https://i.imgur.com/4PAcpfM.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Ingushetia (1080p)
-URL: https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
-Logo: https://i.imgur.com/Fw2Hkk4.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Osetiya-Iryston (1080p)
-URL: https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
-Logo: https://i.imgur.com/N0Zn4zU.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: YaPervyy (1080p)
-URL: https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
-Logo: https://yarreg.ru/gallery/news/2025/03/293241/3.jpeg
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Arktika 24 (1080p)
 URL: https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 Logo: https://i.imgur.com/kmbdyr6.png
@@ -134,14 +126,49 @@ URL: https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
 Logo: https://i.imgur.com/s34Wtz6.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Vostok 24 (1080p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
-Logo: https://i.imgur.com/YEXDsMn.png
+Name: Channel 12 (1080p)
+URL: https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
+Logo: https://i.imgur.com/OA9hm6e.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Zapad 24 (1080p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
-Logo: https://i.imgur.com/HerCP0u.png
+Name: Channel One (Russia) (1080p)
+URL: http://31.148.48.15/Pervii_kanal_HD/index.m3u8
+Logo: https://i.imgur.com/RUSX0rX.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Ingushetia (1080p)
+URL: https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+Logo: https://i.imgur.com/Fw2Hkk4.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Kavkaz 24 (576p)
+URL: https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
+Logo: https://i.imgur.com/DyJw1Pi.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Kuraj-TV (576p)
+URL: https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+Logo: https://i.imgur.com/hZXBD9F.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: LenTV24
+URL: https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
+Logo: https://i.imgur.com/d02uxkB.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Lugansk 24 (576p)
+URL: https://streaming.televizor-24-tochka.ru/live/29.m3u8
+Logo: https://i.imgur.com/AihoVc0.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Mir (720p)
+URL: https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
+Logo: https://i.imgur.com/AqWaJT8.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Mir +4 (576p)
+URL: http://31.148.48.15/Mir/index.m3u8
+Logo: https://i.imgur.com/AqWaJT8.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Nizhniy Novgorod 24 (1080p)
@@ -149,9 +176,44 @@ URL: https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index
 Logo: https://i.imgur.com/ZWgPVIC.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: NTV (Russia) +1 (576p)
+URL: https://cdn.ntv.ru/ntv1/playlist.m3u8
+Logo: https://i.imgur.com/9r1BKzK.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: NTV (Russia) +2 (576p)
+URL: https://cdn.ntv.ru/ntv2/playlist.m3u8
+Logo: https://i.imgur.com/9r1BKzK.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: NTV (Russia) +4 (576p)
+URL: https://cdn.ntv.ru/ntv4/playlist.m3u8
+Logo: https://i.imgur.com/9r1BKzK.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: NTV (Russia) +7 (576p)
+URL: https://cdn.ntv.ru/ntv7/playlist.m3u8
+Logo: https://i.imgur.com/9r1BKzK.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Osetiya-Iryston (1080p)
+URL: https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8
+Logo: https://i.imgur.com/N0Zn4zU.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Radio Mir (720p)
+URL: https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
+Logo: https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Samara 24 (1080p)
 URL: https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8
 Logo: https://i.imgur.com/YUe3Dwd.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Sibir 24 (1080p)
+URL: https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
+Logo: https://i.imgur.com/jgwQPl0.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Sibir 24 KYA (1080p)
@@ -159,9 +221,9 @@ URL: https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8
 Logo: https://i.imgur.com/jgwQPl0.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Sibir 24 (1080p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
-Logo: https://i.imgur.com/jgwQPl0.png
+Name: Tavriya (576p)
+URL: https://streaming.televizor-24-tochka.ru/live/24.m3u8
+Logo: https://i.imgur.com/gqung6i.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Telekanal Krasnodar (1080p)
@@ -174,49 +236,14 @@ URL: https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 Logo: https://i.imgur.com/eoI4KuB.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Channel One (1080p)
-URL: http://31.148.48.15/Pervii_kanal_HD/index.m3u8
-Logo: https://i.imgur.com/RUSX0rX.png
+Name: Vostok 24 (1080p)
+URL: https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
+Logo: https://i.imgur.com/YEXDsMn.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Radio Mir (720p)
-URL: https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8
-Logo: https://pbs.twimg.com/profile_images/1902997619724480512/jY6I1qIH_400x400.jpg
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="General",Mir (720p)
-URL: https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8
-Logo: https://i.imgur.com/AqWaJT8.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Kuraj-TV (576p)
-URL: https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-Logo: https://i.imgur.com/hZXBD9F.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: NTV +1 (576p)
-URL: https://cdn.ntv.ru/ntv1/playlist.m3u8
-Logo: https://i.imgur.com/9r1BKzK.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: NTV +2 (576p)
-URL: https://cdn.ntv.ru/ntv2/playlist.m3u8
-Logo: https://i.imgur.com/9r1BKzK.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: NTV +4 (576p)
-URL: https://cdn.ntv.ru/ntv4/playlist.m3u8
-Logo: https://i.imgur.com/9r1BKzK.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: NTV +7 (576p)
-URL: https://cdn.ntv.ru/ntv7/playlist.m3u8
-Logo: https://i.imgur.com/9r1BKzK.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Kavkaz 24 (576p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-Logo: https://i.imgur.com/DyJw1Pi.png
+Name: YaPervyy (1080p)
+URL: https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+Logo: https://yarreg.ru/gallery/news/2025/03/293241/3.jpeg
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Za! TV (576p)
@@ -224,24 +251,14 @@ URL: https://streaming.televizor-24-tochka.ru/live/25.m3u8
 Logo: https://i.imgur.com/pVPTl8J.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Lugansk 24 (576p)
-URL: https://streaming.televizor-24-tochka.ru/live/29.m3u8
-Logo: https://i.imgur.com/AihoVc0.png
+Name: Zapad 24 (1080p)
+URL: https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
+Logo: https://i.imgur.com/HerCP0u.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Tavriya (576p)
-URL: https://streaming.televizor-24-tochka.ru/live/24.m3u8
-Logo: https://i.imgur.com/gqung6i.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Mir +4 (576p)
-URL: http://31.148.48.15/Mir/index.m3u8
-Logo: https://i.imgur.com/AqWaJT8.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: LenTV24
-URL: https://player.smotrim.ru/iframe/stream/live_id/3e95d201-f87d-4ac1-8897-db2c66bb9657
-Logo: https://i.imgur.com/d02uxkB.png
+Name: Zvezda HD (1080p)
+URL: https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
+Logo: https://i.imgur.com/4PAcpfM.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
@@ -258,14 +275,14 @@ URL: http://31.148.48.15/Mult_HD/index.m3u8
 Logo: https://i.imgur.com/xi351Fx.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Tamyr (576p)
-URL: https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-Logo: https://i.imgur.com/Ia3acCB.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Mult i muzyka (576p)
 URL: http://31.148.48.15/Multimuzika/index.m3u8
 Logo: https://i.imgur.com/SYt6BZP.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Tamyr (576p)
+URL: https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
+Logo: https://i.imgur.com/Ia3acCB.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Unikum (576p)
@@ -275,6 +292,11 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Lifestyle
+Name: City Eden MedZdrav [Not 24/7]
+URL: https://cityeden.catcast.tv/content/47519/index.m3u8
+Logo: https://i.imgur.com/BM4E0Kr.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: NTV Style (576p)
 URL: https://cdn.ntv.ru/th_style/playlist.m3u8
 Logo: https://i.imgur.com/rX6K6qT.png
@@ -285,21 +307,61 @@ URL: http://31.148.48.15/Zdorovoe_TV/index.m3u8
 Logo: https://i.imgur.com/jedtE5l.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: City Eden MedZdrav [Not 24/7]
-URL: https://cityeden.catcast.tv/content/47519/index.m3u8
-Logo: https://i.imgur.com/BM4E0Kr.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 
 Group: Movies
-Name: viju TV1000 action HD (1080p)
-URL: http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
-Logo: https://i.imgur.com/TMmyuzh.png
+Name: Bollywood HD Russia (576p)
+URL: https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+Logo: https://i.imgur.com/scDKOLS.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Hollywood (1080p)
-URL: http://31.148.48.15/MGM_HD/index.m3u8
-Logo: https://i.imgur.com/1j7cT2I.png
+Name: City Eden KinoAction [Not 24/7]
+URL: https://cityeden.catcast.tv/content/41333/index.m3u8
+Logo: https://i.imgur.com/uuzuvD0.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoArt [Not 24/7]
+URL: https://cityeden.catcast.tv/content/38398/index.m3u8
+Logo: https://i.imgur.com/67CWCtz.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoAsia [Not 24/7]
+URL: https://cityeden.catcast.tv/content/34393/index.m3u8
+Logo: https://i.imgur.com/gaket4B.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoDetektiv [Not 24/7]
+URL: https://cityeden.catcast.tv/content/41327/index.m3u8
+Logo: https://i.imgur.com/9rKHwBV.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoDrama [Not 24/7]
+URL: https://cityeden.catcast.tv/content/45269/index.m3u8
+Logo: https://i.imgur.com/29ddffh.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoFantastika [Not 24/7]
+URL: https://cityeden.catcast.tv/content/45268/index.m3u8
+Logo: https://i.imgur.com/I64FeIO.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoKlassika [Not 24/7]
+URL: https://cityeden.catcast.tv/content/34185/index.m3u8
+Logo: https://i.imgur.com/0qGCS1S.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoKomediya [Not 24/7]
+URL: https://cityeden.catcast.tv/content/41331/index.m3u8
+Logo: https://i.imgur.com/Aga2XVA.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoMistika [Not 24/7]
+URL: https://cityeden.catcast.tv/content/40783/index.m3u8
+Logo: https://i.imgur.com/s1Pid0K.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: City Eden KinoSemya [Not 24/7]
+URL: https://v2.catcast.tv/content/38128/index.m3u8
+Logo: https://i.imgur.com/YoWOZMx.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Dom kino Premium (1080p)
@@ -307,19 +369,29 @@ URL: http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 Logo: https://i.imgur.com/rJpQtvK.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: Feniks plus Kino (576p)
+URL: http://31.148.48.15/Feniks_plus_kino/index.m3u8
+Logo: https://i.imgur.com/S9OPMLE.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Hollywood (1080p)
+URL: http://31.148.48.15/MGM_HD/index.m3u8
+Logo: https://i.imgur.com/1j7cT2I.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Kineko (1080p)
 URL: http://31.148.48.15/Kineko_HD/index.m3u8
 Logo: https://i.imgur.com/Otfvlmf.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: Kino 1 [Not 24/7]
+URL: http://kino-1.catcast.tv/content/38617/index.m3u8
+Logo: https://i.imgur.com/zsCPLs4.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Kino TV (720p)
 URL: http://31.148.48.15/Kino_TV_HD/index.m3u8
 Logo: https://i.imgur.com/sMpamNO.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Bollywood HD Russia (576p)
-URL: https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
-Logo: https://i.imgur.com/scDKOLS.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Kinopokaz (576p)
@@ -352,66 +424,6 @@ URL: http://31.148.48.15/Russkiy_illusion/index.m3u8
 Logo: https://tv-stream.ru/uploads/LOGO_RUSSKI_ILLUSION_300x300_belaya_nadpis_bf458e37d8.svg
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Feniks plus Kino (576p)
-URL: http://31.148.48.15/Feniks_plus_kino/index.m3u8
-Logo: https://i.imgur.com/S9OPMLE.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Kino 1 [Not 24/7]
-URL: http://kino-1.catcast.tv/content/38617/index.m3u8
-Logo: https://i.imgur.com/zsCPLs4.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoAsia [Not 24/7]
-URL: https://cityeden.catcast.tv/content/34393/index.m3u8
-Logo: https://i.imgur.com/gaket4B.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoArt [Not 24/7]
-URL: https://cityeden.catcast.tv/content/38398/index.m3u8
-Logo: https://i.imgur.com/67CWCtz.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoDetektiv [Not 24/7]
-URL: https://cityeden.catcast.tv/content/41327/index.m3u8
-Logo: https://i.imgur.com/9rKHwBV.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoDrama [Not 24/7]
-URL: https://cityeden.catcast.tv/content/45269/index.m3u8
-Logo: https://i.imgur.com/29ddffh.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoKlassika [Not 24/7]
-URL: https://cityeden.catcast.tv/content/34185/index.m3u8
-Logo: https://i.imgur.com/0qGCS1S.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoKomediya [Not 24/7]
-URL: https://cityeden.catcast.tv/content/41331/index.m3u8
-Logo: https://i.imgur.com/Aga2XVA.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoMistika [Not 24/7]
-URL: https://cityeden.catcast.tv/content/40783/index.m3u8
-Logo: https://i.imgur.com/s1Pid0K.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoSemya [Not 24/7]
-URL: https://v2.catcast.tv/content/38128/index.m3u8
-Logo: https://i.imgur.com/YoWOZMx.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoFantastika [Not 24/7]
-URL: https://cityeden.catcast.tv/content/45268/index.m3u8
-Logo: https://i.imgur.com/I64FeIO.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden KinoAction [Not 24/7]
-URL: https://cityeden.catcast.tv/content/41333/index.m3u8
-Logo: https://i.imgur.com/uuzuvD0.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 
 Group: Movies;Series
 Name: Amedia Hit (720p)
@@ -426,11 +438,6 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Music
-Name: KN Music TV (1080p)
-URL: https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-Logo: https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: 15+ Music (1080p)
 URL: https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8
 Logo: https://i.imgur.com/kj21hwd.png
@@ -441,34 +448,9 @@ URL: http://31.148.48.15/Bridge_TV_HD/index.m3u8
 Logo: https://i.imgur.com/EazL8w7.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Strana FM (720p)
-URL: https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-Logo: https://i.imgur.com/WsPlKJJ.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: o2tv (720p)
-URL: http://31.148.48.15/O2_HD/index.m3u8
-Logo: https://i.imgur.com/CM6z7fA.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: BRIDGE Hits (576p)
 URL: http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 Logo: https://i.imgur.com/sIW9oR4.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Muzyka 1 [Not 24/7]
-URL: https://kino-1.catcast.tv/content/37745/index.m3u8
-Logo: https://i.imgur.com/DIKe5vA.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Muzyka Kino [Not 24/7]
-URL: https://kino-1.catcast.tv/content/37739/index.m3u8
-Logo: https://i.imgur.com/2SG0Swa.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: City Eden Play [Not 24/7]
-URL: https://cityeden.catcast.tv/content/34100/index.m3u8
-Logo: https://i.imgur.com/ozEqob9.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: City Eden Birma Play [Not 24/7]
@@ -481,13 +463,48 @@ URL: https://cityeden.catcast.tv/content/47400/index.m3u8
 Logo: https://i.imgur.com/l7BE8l6.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: City Eden Play [Not 24/7]
+URL: https://cityeden.catcast.tv/content/34100/index.m3u8
+Logo: https://i.imgur.com/ozEqob9.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: City Eden Sirtaki TV [Not 24/7]
 URL: https://cityeden.catcast.tv/content/46421/index.m3u8
 Logo: https://i.imgur.com/V3MTfyc.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: KN Music TV (1080p)
+URL: https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+Logo: https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Muzyka 1 [Not 24/7]
+URL: https://kino-1.catcast.tv/content/37745/index.m3u8
+Logo: https://i.imgur.com/DIKe5vA.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Muzyka Kino [Not 24/7]
+URL: https://kino-1.catcast.tv/content/37739/index.m3u8
+Logo: https://i.imgur.com/2SG0Swa.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: o2tv (720p)
+URL: http://31.148.48.15/O2_HD/index.m3u8
+Logo: https://i.imgur.com/CM6z7fA.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Strana FM (720p)
+URL: https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+Logo: https://i.imgur.com/WsPlKJJ.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 
 Group: News
+Name: Crimea 24 (576p)
+URL: https://streaming.televizor-24-tochka.ru/live/28.m3u8
+Logo: https://i.imgur.com/k4C0uvp.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Current Time TV (1080p)
 URL: https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 Logo: https://i.imgur.com/hKo8ApU.png
@@ -498,19 +515,14 @@ URL: https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8
 Logo: https://i.imgur.com/fW15la1.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Krik-TV (1080p)
-URL: http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
-Logo: https://i.imgur.com/rtuChZR.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Euronews Russian (720p)
 URL: https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 Logo: https://i.imgur.com/8t9mdg9.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Crimea 24 (576p)
-URL: https://streaming.televizor-24-tochka.ru/live/28.m3u8
-Logo: https://i.imgur.com/k4C0uvp.png
+Name: Krik-TV (1080p)
+URL: http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8
+Logo: https://i.imgur.com/rtuChZR.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Pervyy Respublikanskiy (576p)
@@ -541,9 +553,9 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Series
-Name: Smotrim Chestnyy Detektiv (1080p)
-URL: https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
-Logo: https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg
+Name: City Eden TeleNovella [Not 24/7]
+URL: https://cityeden.catcast.tv/content/46209/index.m3u8
+Logo: https://i.imgur.com/mT5liTh.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: NTV Series (576p)
@@ -551,9 +563,9 @@ URL: https://cdn.ntv.ru/th_serial/playlist.m3u8
 Logo: https://i.imgur.com/QdVa8tl.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: City Eden TeleNovella [Not 24/7]
-URL: https://cityeden.catcast.tv/content/46209/index.m3u8
-Logo: https://i.imgur.com/mT5liTh.png
+Name: Smotrim Chestnyy Detektiv (1080p)
+URL: https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+Logo: https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
@@ -570,6 +582,11 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
 Group: Sports
+Name: Boks TV (720p)
+URL: http://31.148.48.15/Boks_TV/index.m3u8
+Logo: https://i.imgur.com/R1UjyfX.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Eurosport 1 Russia (1080p)
 URL: https://s7.iptv-24.net/1439/playlist.m3u8
 Logo: https://i.imgur.com/olQJgm7.png
@@ -580,14 +597,9 @@ URL: https://s7.iptv-24.net/1452/playlist.m3u8
 Logo: https://i.imgur.com/f56dHgR.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Start Triumf (1080p)
-URL: https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
-Logo: https://i.imgur.com/L9jTieL.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: MMA-TV.com (1080p)
-URL: https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
-Logo: https://i.imgur.com/QhdxNsB.png
+Name: FightBox Rossiya
+URL: http://194.213.121.1:4321/udp/228.0.0.229:1234
+Logo: https://i.imgur.com/mRsnztA.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: KHL (720p)
@@ -595,24 +607,9 @@ URL: http://31.148.48.15/KHL_TV/index.m3u8
 Logo: https://i.imgur.com/RgdHdOV.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Match! Strana (720p)
-URL: http://31.148.48.15/Match_Strana/index.m3u8
-Logo: https://i.imgur.com/X02s2UE.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Boks TV (720p)
-URL: http://31.148.48.15/Boks_TV/index.m3u8
-Logo: https://i.imgur.com/R1UjyfX.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Match! Arena (720p)
 URL: http://31.148.48.15/Match_Arena_HD/index.m3u8
 Logo: https://i.imgur.com/udTzwzu.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Match! Igra (720p)
-URL: http://31.148.48.15/Match_Igra_HD/index.m3u8
-Logo: https://i.imgur.com/5XWpF19.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Match! Boets (576p)
@@ -620,14 +617,29 @@ URL: http://31.148.48.15/Match_Boec/index.m3u8
 Logo: https://i.imgur.com/DogOkA4.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: Match! Igra (720p)
+URL: http://31.148.48.15/Match_Igra_HD/index.m3u8
+Logo: https://i.imgur.com/5XWpF19.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Match! Strana (720p)
+URL: http://31.148.48.15/Match_Strana/index.m3u8
+Logo: https://i.imgur.com/X02s2UE.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: MMA-TV.com (1080p)
+URL: https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
+Logo: https://i.imgur.com/QhdxNsB.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: Russian Extreme (576p)
 URL: http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 Logo: https://i.imgur.com/hJK7mOW.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: FightBox Rossiya
-URL: http://194.213.121.1:4321/udp/228.0.0.229:1234
-Logo: https://i.imgur.com/mRsnztA.png
+Name: Start Triumf (1080p)
+URL: https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
+Logo: https://i.imgur.com/L9jTieL.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Vital Drive
@@ -1086,11 +1098,6 @@ Source: https://raw.githubusercontent.com/JekaLich/smtk/refs/heads/main/tv.smtk.
 --------------------------------------------------
 
 Group: Travel
-Name: Travel+Adventure (1080p)
-URL: http://31.148.48.15/Travel_Adventure_HD/index.m3u8
-Logo: https://i.imgur.com/AlpdXC4.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: RTG TV (720p)
 URL: http://31.148.48.15/RTG_HD/index.m3u8
 Logo: https://i.imgur.com/ZMKPAho.png
@@ -1099,6 +1106,11 @@ Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 Name: Teleputeshestviya (576p)
 URL: http://31.148.48.15/Teleputeshestviya/index.m3u8
 Logo: https://i.imgur.com/eXJm1n3.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Travel+Adventure (1080p)
+URL: http://31.148.48.15/Travel_Adventure_HD/index.m3u8
+Logo: https://i.imgur.com/AlpdXC4.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
@@ -1158,11 +1170,6 @@ URL: https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/ind
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: 365 days TV (576p)
-URL: https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: .red HD (1080p)
 URL: http://178.134.1.158:8081/red/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1203,11 +1210,6 @@ URL: http://185.23.80.23:8080/ART/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Avto24 (576p)
-URL: https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Baby Time (576p)
 URL: http://178.134.1.158:8081/babytime/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1223,18 +1225,8 @@ URL: https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Big Planet (576p)
-URL: https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Bober (576p)
 URL: http://88.212.15.50/live/test_bober/playlist.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Bober (576p)
-URL: https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1250,11 +1242,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: BRIDGE (576p)
 URL: http://194.143.148.28:8080/RT_DOC/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: BRIDGE Classic (576p)
-URL: https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1323,11 +1310,6 @@ URL: https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Carousel International (576p)
-URL: https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Cartoon Classics
 URL: http://88.218.242.237:8001/Cartoon_Classics
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1350,11 +1332,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Channel 5 International (576i)
 URL: https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Channel 5 International (576p)
-URL: https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1413,11 +1390,6 @@ URL: http://178.217.49.7/1/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Channel One CIS (576p)
-URL: https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Channel One Europa (480p)
 URL: https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1448,11 +1420,6 @@ URL: http://catchup.videoline.ru/cinema/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Da Vinci (576p)
-URL: https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: DanceHits80
 URL: http://dancehits80.denvs.ru:8080/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1473,33 +1440,13 @@ URL: http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Dom kino International (576p)
-URL: https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Dom kino Premium (576p)
 URL: http://88.212.15.50/live/test_dom_kino_premium/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Dom kino Premium HD (1080p)
-URL: https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Domashnie Zhivotnye (576p)
-URL: https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Domashniy (576p)
 URL: http://31.148.5.241/kanal_14/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Domashniy (576p)
-URL: https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1518,28 +1465,13 @@ URL: http://tshift-1.telecoma.tv/enisei/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Europa Plus TV (576p)
-URL: https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Evrokino (576p)
 URL: http://176.118.197.101/Evrokino/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Evrokino (576p)
-URL: https://fs.uplink.kz/eurokino/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Extreme Sports Channel (576p)
 URL: http://46.32.176.50/extremesport/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Extreme Sports Channel (576p)
-URL: https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1565,11 +1497,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Friday! (576p)
 URL: http://flussonic.linkintel.ru/Pyatnica/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Friday! International Kazakhstan (576p)
-URL: https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1608,38 +1535,13 @@ URL: http://176.118.197.101/Illuzion+/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: India (576p)
-URL: https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Indiyskoye Kino (576p)
-URL: https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Istoki (1080p)
 URL: https://istoki.tv/live/stream1/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Istoriya (576p)
-URL: https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: KHL (576p)
 URL: http://176.118.197.101/KHL/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: KHL (576p)
-URL: https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: KHL Prime (1080p)
-URL: https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1658,48 +1560,13 @@ URL: http://176.118.197.101/KinoTvHD/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: KinoHit (576p)
-URL: https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Kinokomedija (576p)
-URL: https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Kinomix (576p)
 URL: http://93.170.254.17/Kinomiks/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Kinomix (576p)
-URL: https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Kinopremyera HD (1080p)
-URL: https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Kinosemja (576p)
-URL: https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Kinoseriya (576p)
 URL: https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Kinosvidanie (576p)
-URL: https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Kinouzhas (576p)
-URL: https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1743,11 +1610,6 @@ URL: https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Lapki Live (576p)
-URL: https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Maidan (720p)
 URL: https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -1755,11 +1617,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Mama (576p)
 URL: http://flussonic.linkintel.ru/mama/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Match! Planeta (576p)
-URL: https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1785,11 +1642,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Match! Ultra (576p)
 URL: http://tv.tuva.ru/machtv/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Match! Ultra (576p)
-URL: https://fs.uplink.kz/match/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1819,11 +1671,6 @@ Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Mir (576p)
-URL: https://fs.uplink.kz/mir/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Mir (576p)
 URL: https://tvcdn01.oktv.kz/tv/mir/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
@@ -1838,18 +1685,8 @@ URL: http://176.118.197.101/MirSeriala/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: MMA-TV.com (576p)
-URL: https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Mosfilm Gold Collection (576p)
 URL: http://31.222.235.15/mosfilm/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Mosfilm Gold Collection (576p)
-URL: https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1860,11 +1697,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Moskva 24 (720p)
 URL: https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Moskva 24 (576p)
-URL: https://fs.uplink.kz/moskva24/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1883,23 +1715,8 @@ URL: https://moymir.ru/hls/onair.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Moya Planeta (576p)
-URL: https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Mult (576p)
 URL: http://flussonic.linkintel.ru/Mult/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Mult International (576p)
-URL: https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Multilandia (576p)
-URL: https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1915,16 +1732,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Muz-TV (576p)
 URL: http://185.71.81.6:8080/20/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Muz-TV (576p)
-URL: https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Muzhskoe kino (576p)
-URL: https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -1950,16 +1757,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: National Geographic (1080p)
 URL: http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: National Geographic (576p)
-URL: https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: National Geographic Wild (576p)
-URL: https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2383,11 +2180,6 @@ URL: https://vod.tuva.ru/rusroman/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Rybalka i okhota (576p)
-URL: https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Sankt-Peterburg HD (720p)
 URL: https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -2400,11 +2192,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Shanson TV (576p)
 URL: http://catchup.videoline.ru/shanson/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Shanson TV (576p)
-URL: https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2583,11 +2370,6 @@ URL: http://176.118.197.101/START_AIR/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: START World (576p)
-URL: https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: STS (576p)
 URL: http://31.148.5.241/kanal_13/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -2605,11 +2387,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: STS (576p)
 URL: http://tshift-1.telecoma.tv/sts/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: STS (576p)
-URL: https://fs.uplink.kz/sts/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2648,18 +2425,8 @@ URL: http://178.134.1.158:8081/t24/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: T24 (576p)
-URL: https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Telecafe (576p)
 URL: http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Telecafe (576p)
-URL: https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2708,28 +2475,13 @@ URL: http://flussonic.linkintel.ru/tnt4/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: TNT4 International (576p)
-URL: https://fs.uplink.kz/tnt4/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: TNT HD (1080p)
 URL: http://45.153.24.78/TNT/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: TNV-Planet (576p)
-URL: https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: TNV-Tatarstan (720p)
 URL: https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Tochka otryva (576p)
-URL: https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2750,11 +2502,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: TV 21 (576p)
 URL: http://178.134.1.158:8081/TVXXI/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: TV 21 (576p)
-URL: https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2818,11 +2565,6 @@ URL: https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: U (576p)
-URL: https://fs.uplink.kz/u/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Univer TV (1080p)
 URL: https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
@@ -2835,11 +2577,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Unknown Russia HD (1080p)
 URL: http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: V gostyakh u skazki (576p)
-URL: https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2893,48 +2630,13 @@ URL: https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: viju Explore (576p)
-URL: https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: viju History (576p)
 URL: http://178.124.179.122:8080/HistoryHD/index.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: viju History (576p)
-URL: https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: viju Nature (576p)
-URL: https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: viju TV1000 (576p)
-URL: https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: viju TV1000 action (576p)
-URL: https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: viju TV1000 russkoe (576p)
-URL: https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: viju+ Sport (576p)
 URL: http://31.148.5.241/Viasat_Sport/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: viju+ Sport (576p)
-URL: https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -2973,28 +2675,8 @@ URL: http://88.212.15.50/live/test_vremya/playlist.m3u8
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
-Name: Vremya (576p)
-URL: https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
 Name: Zagorodnaya Zhizn (576p)
 URL: http://185.57.68.33/40/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Zhara (576p)
-URL: https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Zhivi! (576p)
-URL: https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Zoopark (576p)
-URL: https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -3010,11 +2692,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Zvezda (576p)
 URL: http://flussonic.linkintel.ru/zvezda/index.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Zvezda (576p)
-URL: https://fs.uplink.kz/zvezda/mono.m3u8?token=onlinetv
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -3665,11 +3342,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 
 Group: Undefined
-Name: Zvezda Plus HD (1080p)
-URL: http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-Logo: https://i.imgur.com/NNmjD9Z.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Arkhyz 24 (1080p)
 URL: https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 Logo: https://i.imgur.com/blAtdkJ.png
@@ -3680,29 +3352,9 @@ URL: https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
 Logo: https://i.imgur.com/jumkRvc.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Svoyo TV (1080p)
-URL: https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-Logo: https://i.imgur.com/3cP2fmX.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Unknown Russia (1080p)
-URL: https://cdn.ntv.ru/unknown_russia/playlist.m3u8
-Logo: https://i.imgur.com/W7ste2f.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Volgograd 24 (1080p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
-Logo: https://i.imgur.com/gFMnaU5.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Ugra-TV (1080p)
-URL: https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-Logo: https://i.imgur.com/561FRwI.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Vremya (720p)
-URL: https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
-Logo: https://i.imgur.com/jZlj3ga.png
+Name: NTV Law (576p)
+URL: https://cdn.ntv.ru/th_pravo/playlist.m3u8
+Logo: https://i.imgur.com/3ChnWGg.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Pobeda (576p)
@@ -3715,21 +3367,6 @@ URL: https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
 Logo: https://i.imgur.com/FfULLr1.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: NTV Law (576p)
-URL: https://cdn.ntv.ru/th_pravo/playlist.m3u8
-Logo: https://i.imgur.com/3ChnWGg.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Seven (576p)
-URL: http://31.148.48.15/7TV/index.m3u8
-Logo: https://i.imgur.com/GpCwqUF.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
-Name: Zhivaya Planeta (576p)
-URL: http://31.148.48.15/Zhivaya_Planeta/index.m3u8
-Logo: https://i.imgur.com/onNv1tM.png
-Source: https://iptv-org.github.io/iptv/countries/ru.m3u
---------------------------------------------------
 Name: Sankt-Peterburg (576p)
 URL: http://31.148.48.15/Sankt_Peterburg/index.m3u8
 Logo: https://i.imgur.com/9At4oG7.png
@@ -3740,9 +3377,9 @@ URL: http://31.148.48.15/Sarafan/index.m3u8
 Logo: https://i.imgur.com/u4q1rMT.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
-Name: Tochka TV (576p)
-URL: http://31.148.48.15/Tochka_TV/index.m3u8
-Logo: https://i.imgur.com/yyNR5jG.png
+Name: Seven (576p)
+URL: http://31.148.48.15/7TV/index.m3u8
+Logo: https://i.imgur.com/GpCwqUF.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Surgut 24
@@ -3750,9 +3387,54 @@ URL: https://sitv.ru/vgtrk/stv.m3u8
 Logo: https://i.imgur.com/OxvqXMt.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
+Name: Svoyo TV (1080p)
+URL: https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+Logo: https://i.imgur.com/3cP2fmX.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: TNV-Planet (576p)
+URL: https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+Logo: https://i.imgur.com/ijA1zDw.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Tochka TV (576p)
+URL: http://31.148.48.15/Tochka_TV/index.m3u8
+Logo: https://i.imgur.com/yyNR5jG.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
 Name: TV Rain (1080p) [Geo-blocked]
 URL: https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Ugra-TV (1080p)
+URL: https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+Logo: https://i.imgur.com/561FRwI.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Unknown Russia (1080p)
+URL: https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+Logo: https://i.imgur.com/W7ste2f.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Volgograd 24 (1080p)
+URL: https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
+Logo: https://i.imgur.com/gFMnaU5.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Vremya (720p)
+URL: https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8
+Logo: https://i.imgur.com/jZlj3ga.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Zhivaya Planeta (576p)
+URL: http://31.148.48.15/Zhivaya_Planeta/index.m3u8
+Logo: https://i.imgur.com/onNv1tM.png
+Source: https://iptv-org.github.io/iptv/countries/ru.m3u
+--------------------------------------------------
+Name: Zvezda Plus HD (1080p)
+URL: http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
+Logo: https://i.imgur.com/NNmjD9Z.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 
