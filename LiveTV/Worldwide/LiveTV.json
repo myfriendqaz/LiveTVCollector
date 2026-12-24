@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 09:26:01",
+  "date": "2026-12-24 20:41:25",
   "channels": {
     "TV Aberta": [
       {
@@ -579,18 +579,11 @@
         "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8"
       },
       {
-        "name": "SBT Interior",
-        "logo": "https://i.imgur.com/IkZfa4j.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
-      },
-      {
         "name": "SBT Nacional",
         "logo": "https://i.imgur.com/tc1ALuu.png",
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8"
+        "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
       },
       {
         "name": "SBT Nova Mutum",
@@ -1006,13 +999,6 @@
         "url": "https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8"
       },
       {
-        "name": "TV Sul Bahia",
-        "logo": "https://i.imgur.com/qM6nMWm.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-      },
-      {
         "name": "TV São Gabriel",
         "logo": "https://i.postimg.cc/s2wN6x62/tv-sao-gabriel.jpg",
         "group": "Variedades",
@@ -1067,6 +1053,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8"
+      },
+      {
+        "name": "TVNBN",
+        "logo": "https://i.imgur.com/zoHBxn1.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8"
       },
       {
         "name": "Ultra TV",
@@ -1373,13 +1366,6 @@
         "url": "http://170.83.16.50/BAND_NEWS/index.m3u8"
       },
       {
-        "name": "BM&C News",
-        "logo": "https://i.imgur.com/pOUY2Uz.png",
-        "group": "Notícias",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
-      },
-      {
         "name": "Canal 38",
         "logo": "https://i.imgur.com/co7TCWC.png",
         "group": "Notícias",
@@ -1668,13 +1654,6 @@
         "url": "https://video04.logicahost.com.br/tvavivandonacoes/tvavivandonacoes/playlist.m3u8"
       },
       {
-        "name": "Canaã News TV",
-        "logo": "https://i.postimg.cc/9fKggKJZ/cana-news.png",
-        "group": "Religião",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://video10.logicahost.com.br/canaanews/canaanews/playlist.m3u8"
-      },
-      {
         "name": "Despertar TV",
         "logo": "https://res.cloudinary.com/dpkehkbpv/image/upload/v1721839192/logo/mixtv/despertar_tv_ieb2l3.png",
         "group": "Religião",
@@ -1756,7 +1735,7 @@
         "logo": "https://i.imgur.com/mP1qfp2.png",
         "group": "Religião",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://186.219.52.187/rede_vida/index.m3u8"
+        "url": "http://46.151.196.223:14244"
       },
       {
         "name": "Rede Vida",

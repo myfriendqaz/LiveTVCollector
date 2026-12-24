@@ -492,15 +492,9 @@
     "img": "https://i.postimg.cc/SNPGQ7jC/rs-tv.png"
   },
   {
-    "name": "SBT Interior",
-    "type": "Variedades",
-    "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-    "img": "https://i.imgur.com/IkZfa4j.png"
-  },
-  {
     "name": "SBT Nacional",
     "type": "Variedades",
-    "url": "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
     "img": "https://i.imgur.com/tc1ALuu.png"
   },
   {
@@ -858,12 +852,6 @@
     "img": "https://i.postimg.cc/bNK96RZH/tvsonata.png"
   },
   {
-    "name": "TV Sul Bahia",
-    "type": "Variedades",
-    "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
-    "img": "https://i.imgur.com/qM6nMWm.png"
-  },
-  {
     "name": "TV São Gabriel",
     "type": "Variedades",
     "url": "https://video11.logicahost.com.br/tvsaogabriel/tvsaogabriel/playlist.m3u8",
@@ -910,6 +898,12 @@
     "type": "Variedades",
     "url": "https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8",
     "img": "https://i.imgur.com/XeqcwKe.png"
+  },
+  {
+    "name": "TVNBN",
+    "type": "Variedades",
+    "url": "https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8",
+    "img": "https://i.imgur.com/zoHBxn1.png"
   },
   {
     "name": "Ultra TV",
@@ -1164,12 +1158,6 @@
     "img": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg"
   },
   {
-    "name": "BM&C News",
-    "type": "Notícias",
-    "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
-    "img": "https://i.imgur.com/pOUY2Uz.png"
-  },
-  {
     "name": "Canal 38",
     "type": "Notícias",
     "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8",
@@ -1410,12 +1398,6 @@
     "img": "https://i.postimg.cc/4xKqKzxc/avivando-nacoes.png"
   },
   {
-    "name": "Canaã News TV",
-    "type": "Religião",
-    "url": "https://video10.logicahost.com.br/canaanews/canaanews/playlist.m3u8",
-    "img": "https://i.postimg.cc/9fKggKJZ/cana-news.png"
-  },
-  {
     "name": "Despertar TV",
     "type": "Religião",
     "url": "https://br.conectmy.com.br/DespertarTV/index.m3u8",
@@ -1484,7 +1466,7 @@
   {
     "name": "Rede Vida",
     "type": "Religião",
-    "url": "http://186.219.52.187/rede_vida/index.m3u8",
+    "url": "http://46.151.196.223:14244",
     "img": "https://i.imgur.com/mP1qfp2.png"
   },
   {
