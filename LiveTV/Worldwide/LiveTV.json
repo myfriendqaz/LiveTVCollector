@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 09:11:39",
+  "date": "2026-12-25 20:47:52",
   "channels": {
     "TV Aberta": [
       {
@@ -579,6 +579,13 @@
         "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8"
       },
       {
+        "name": "SBT Interior",
+        "logo": "https://i.imgur.com/IkZfa4j.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
+      },
+      {
         "name": "SBT Nacional",
         "logo": "https://i.imgur.com/tc1ALuu.png",
         "group": "Variedades",
@@ -999,13 +1006,6 @@
         "url": "https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8"
       },
       {
-        "name": "TV Sul Bahia",
-        "logo": "https://i.imgur.com/qM6nMWm.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-      },
-      {
         "name": "TV São Gabriel",
         "logo": "https://i.postimg.cc/s2wN6x62/tv-sao-gabriel.jpg",
         "group": "Variedades",
@@ -1311,6 +1311,13 @@
         "group": "Infantil",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://x1colegal.com/hls/stream.m3u8"
+      },
+      {
+        "name": "NickOnline HD",
+        "logo": "https://x1colegal.com/logo.png",
+        "group": "Infantil",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://x1co.com.br/hls/stream.m3u8"
       },
       {
         "name": "Os Jetsons",
