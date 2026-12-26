@@ -50,7 +50,7 @@ Logo: https://i.imgur.com/NfnAiTR.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: DocuBox Russia
-URL: http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
+URL: http://194.213.121.1:4321/udp/228.0.0.226:1234
 Logo: https://i.imgur.com/pX4U9OG.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
@@ -1577,16 +1577,6 @@ Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
 Name: Channel One Europa (480p)
 URL: https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Channel One HD (720p)
-URL: https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-Logo: https://buddytv.netlify.app/img/no-logo.png
-Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
---------------------------------------------------
-Name: Channel One HD (720p) [Geo-blocked]
-URL: http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
 Logo: https://buddytv.netlify.app/img/no-logo.png
 Source: https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u
 --------------------------------------------------
@@ -3208,7 +3198,7 @@ Logo: https://i.imgur.com/W7ste2f.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
 Name: Volgograd 24 (1080p)
-URL: https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8
+URL: https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8
 Logo: https://i.imgur.com/gFMnaU5.png
 Source: https://iptv-org.github.io/iptv/countries/ru.m3u
 --------------------------------------------------
