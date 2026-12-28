@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 01:44:49",
+  "date": "2026-12-28 09:12:44",
   "channels": {
     "TV Aberta": [
       {
@@ -584,6 +584,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8"
+      },
+      {
+        "name": "SBT Interior",
+        "logo": "https://i.imgur.com/IkZfa4j.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
       },
       {
         "name": "SBT Nacional",
@@ -1262,13 +1269,6 @@
         "group": "Infantil",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o"
-      },
-      {
-        "name": "Hallo Anime",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Infantil",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ"
       },
       {
         "name": "Ministério Infantil TV",
@@ -2105,6 +2105,13 @@
         "group": "Outdoor",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "http://170.83.16.50/TERRA_VIVA/index.m3u8"
+      },
+      {
+        "name": "Love Nature 4K",
+        "logo": "https://i.imgur.com/JEDlYlh.png",
+        "group": "Outdoor",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8"
       }
     ],
     "Viagem": [
@@ -2114,6 +2121,744 @@
         "group": "Viagem",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "http://200.189.113.201/hls/tve.m3u8"
+      }
+    ],
+    "News": [
+      {
+        "name": "BBC News",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/BBC_News_2022_%28Alt%2C_boxed%29.svg/500px-BBC_News_2022_%28Alt%2C_boxed%29.svg.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8"
+      },
+      {
+        "name": "CNN International",
+        "logo": "https://cdn-profiles.tunein.com/s292162/images/logod.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8"
+      },
+      {
+        "name": "ABC News Live",
+        "logo": "https://www.disneyadvertising.com/wp-content/uploads/2023/03/abc-news-live_2021_logo_sq-uai-516x516-1.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://aegis-cloudfront-1.tubi.video/33c5cde2-7a0c-4dd4-8dd2-edd99dbf1427/index.m3u8"
+      },
+      {
+        "name": "CBS News 24/7",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/6/65/CBS_News_old_app_icon.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8"
+      },
+      {
+        "name": "NBC News NOW",
+        "logo": "https://newsblues.com/wp-content/uploads/2024/11/HwdTwNVp_400x400.jpg",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://plex-xumoent-nbcnn-x17gi.fast.nbcuni.com/live/master.m3u8"
+      },
+      {
+        "name": "LiveNow from Fox",
+        "logo": "https://talkingbiznews.wpenginepowered.com/wp-content/uploads/2023/03/l0FPfXAr_400x400.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://d3tlzddkbbpp5n.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9uzjfw11uj9nn/LiveNOW_from_FOX.m3u8"
+      },
+      {
+        "name": "Sky News",
+        "logo": "https://static.skyassets.com/contentstack/assets/blt99ae31f3e053a966/blt9bbbb4cdcd684a59/60b75691960d552520f73625/PROFILE_PIC_800x800.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://d25w9q07b2mtmw.cloudfront.net/live/master.m3u8"
+      },
+      {
+        "name": "ABC News Australia",
+        "logo": "https://static.wikia.nocookie.net/youtube/images/d/d7/ABC_News_%28Australia%29.jpg",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+      },
+      {
+        "name": "CBC News",
+        "logo": "https://s3.us-west-2.amazonaws.com/mastodon-press-coop/accounts/avatars/109/797/629/514/205/026/original/5f79635589140b9a.jpg",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8"
+      },
+      {
+        "name": "Reuters TV",
+        "logo": "https://s21.ax1x.com/2024/12/02/pAIGxkn.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8"
+      },
+      {
+        "name": "Euronews",
+        "logo": "https://i.imgur.com/8t9mdg9.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://aegis-cloudfront-1.tubi.video/4748bce1-cc5e-471f-a922-bcf11fece245/index.m3u8"
+      },
+      {
+        "name": "Al Jazeera English",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/512px-Aljazeera_eng.svg.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://live-hls-web-aje-fa.getaj.net/AJE/index.m3u8"
+      },
+      {
+        "name": "NHK World Japan",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/NHK_World-Japan_TV.svg/512px-NHK_World-Japan_TV.svg.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://nhkwlive-ojp.nhkworld.jp/hls/live/2003459/nhkwlive-ojp-en/index.m3u8"
+      },
+      {
+        "name": "Bloomberg TV",
+        "logo": "https://i.imgur.com/OuogLHx.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://bloomberg-bloombergtv-5-eu.plex.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "France 24",
+        "logo": "https://i.imgur.com/B76eSg2.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg00106-france24-amg00106c1-plex-us-6491.playouts.now.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "DW English",
+        "logo": "https://i.imgur.com/A1xzjOI.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+      },
+      {
+        "name": "The Guardian",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://rakuten-guardian-1-ie.samsung.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "France 24",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8"
+      },
+      {
+        "name": "CNA",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "News",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://mediacorp-videosbclive.akamaized.net/f4abbc22204c49e2b337203b0ebbf14b/ap-southeast-1/6057994443001/playlist.m3u8"
+      }
+    ],
+    "Music": [
+      {
+        "name": "Stingray Classica",
+        "logo": "https://i.imgur.com/nh1k5RC.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray DJAZZ",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/512px-Stingray_Djazz.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Stingray Naturescape",
+        "logo": "https://i.imgur.com/882kd90.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Movie Music by Stingray",
+        "logo": "https://i.imgur.com/3UppN5P.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Qello Concerts by Stingray",
+        "logo": "https://i.imgur.com/IRyFTWq.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8"
+      },
+      {
+        "name": "Now 70s",
+        "logo": "https://i.imgur.com/qiCCX5X.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Now 80s",
+        "logo": "https://i.imgur.com/YyPnMeB.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Now Rock",
+        "logo": "https://i.imgur.com/GuM4GnX.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Xite Hits",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://xite-hitsuk-lg.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "XITE Rock x Metal",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://xite-rockoneu-lg.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Staccs Music TV Greatest Hits",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://3cf9b1046f5f4735911350e41a9de7f2.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-es_STACCSTV/playlist.m3u8"
+      },
+      {
+        "name": "Staccs Music TV 80's Hits",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://b9c1982ea06743cca84fc96bd88dad38.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_STACCSTVThrowback/playlist.m3u8"
+      },
+      {
+        "name": "New K-Pop",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://newidco-newkid-1-eu.plex.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "YG TV",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://newidco-ygtv-1-us.plex.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "Classic Arts Showcase",
+        "logo": "https://news.imz.at/imzfiles/378556-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8"
+      },
+      {
+        "name": "Clubbing TV",
+        "logo": "https://i.ibb.co/M5P1TMG/clubbing.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://clubbingtv-samsungnz.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Afrobeats",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://stream.ecable.tv/afrobeats/index.m3u8"
+      },
+      {
+        "name": "Qwest TV",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://qwest-jazz-plex.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "SPIN",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://bec-spin-1-us.plex.wurl.tv/playlist.m3u8"
+      },
+      {
+        "name": "Def Jam",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://aegis-cloudfront-1.tubi.video/b2fc97e6-b98f-42b4-be35-bd0361f1f637/index.m3u8"
+      },
+      {
+        "name": "California Music Channel",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cmc-ono.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "Loupe",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://d2dw21aq0j0l5c.cloudfront.net/playlist.m3u8"
+      },
+      {
+        "name": "Magic TV",
+        "logo": "https://i.imgur.com/4QLjUGO.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8"
+      },
+      {
+        "name": "Kiss TV",
+        "logo": "https://i.imgur.com/NKfVymH.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8"
+      },
+      {
+        "name": "Kiss Kiss TV",
+        "logo": "https://i.imgur.com/ja6c2YZ.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik Rock&Roll",
+        "logo": "https://i.imgur.com/sy1BDNK.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-1/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik MOBA",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-2/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik POP STAR",
+        "logo": "https://i.imgur.com/E9ha9Or.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-3/playlist.m3u8"
+      },
+      {
+        "name": "J.E.K.A. Muzzik",
+        "logo": "https://i.imgur.com/5Y5NAEF.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-4/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik ZZ TV",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-a4/playlist.m3u8"
+      },
+      {
+        "name": "Worldwide Muzzik",
+        "logo": "https://i.imgur.com/tEzppGC.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-5/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik TIKTAK",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-a5/playlist.m3u8"
+      },
+      {
+        "name": "MUZZIK",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-6/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik SENSE",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-7/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik FLASHBACK",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-8/playlist.m3u8"
+      },
+      {
+        "name": "Muzzik ELECTRO",
+        "logo": "https://i.imgur.com/9dz8MsD.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://muzzik-live.morescreens.com/mts-9/playlist.m3u8"
+      },
+      {
+        "name": "MTV 80s",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/MTV_80s_%282020%29.png/220px-MTV_80s_%282020%29.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://181.78.105.146:8800/play/a048"
+      },
+      {
+        "name": "MTV 90s",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/MTV_90s_2022.svg/220px-MTV_90s_2022.svg.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://185.236.229.62:9981/play/a07f"
+      },
+      {
+        "name": "MTV 00s",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/MTV_00s_remaster.png/220px-MTV_00s_remaster.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://181.78.105.146:8800/play/a066"
+      },
+      {
+        "name": "MTV Hits",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/MTV_Hits_2021.svg/175px-MTV_Hits_2021.svg.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://181.78.105.146:8800/play/a047"
+      },
+      {
+        "name": "MTV Live",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/MTV_Live_2021_logo.svg/220px-MTV_Live_2021_logo.svg.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://181.78.105.146:6060/play/a03n"
+      },
+      {
+        "name": "MTV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/1200px-MTV_2021_%28brand_version%29.svg.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl2.moveonjoy.com/MTV/index.m3u8"
+      },
+      {
+        "name": "MTV2",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/2/21/MTV2_logo_2013.svg",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl2.moveonjoy.com/MTV_2/index.m3u8"
+      },
+      {
+        "name": "MTV Classic",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/1/10/MTV_Classic_US.svg",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl2.moveonjoy.com/MTV_CLASSIC/index.m3u8"
+      },
+      {
+        "name": "MTV Live (United States)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/MTV_Live_2021_logo.svg/220px-MTV_Live_2021_logo.svg.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://fl2.moveonjoy.com/MTV_LIVE/index.m3u8"
+      },
+      {
+        "name": "mtvU",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/MTVU_Logo_%282016%E2%80%93present%29.svg",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl2.moveonjoy.com/MTV_U/index.m3u8"
+      },
+      {
+        "name": "BET Jams",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/7/7f/BET_Jams_2021_%28Vertical%29.svg/revision/latest/scale-to-width-down/250?cb=20230922123529",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl3.moveonjoy.com/BET_Jams/index.m3u8"
+      },
+      {
+        "name": "BET Soul",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/4/4a/BET_Soul_2021_%28Vertical%29.svg/revision/latest/scale-to-width-down/250?cb=20230923015343",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://fl2.moveonjoy.com/BET_SOUL/index.m3u8"
+      },
+      {
+        "name": "Trace Urban",
+        "logo": "https://i.imgur.com/xRJDVR3.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8"
+      },
+      {
+        "name": "GÉNÉRATIONS TV",
+        "logo": "https://i.ibb.co/g3YTn6c/geneok.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://edge11.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8"
+      },
+      {
+        "name": "MTV Biggest Pop",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cfd-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/embed/hls/channel/5d14fd1a252d35decbc4080clivestitch/master.m3u8?deviceId=eea5f14dad36540f20b2c4f7bb63352e99ef8dad&deviceModel=Browser&deviceVersion=1.0&appVersion=1.0&deviceType=browser&deviceMake=slingtv&deviceDNT=1&embedPartner=slingtv&appName=sling&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6IjBlOGI3MzJlLTVhNDctNGIwOC1hOWU1LWIyMzI1MmMxMTA5YiIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2VydmljZXN0cmVhbSIsImlzcyI6InNlcnZpY2UtcGFydG5lci1hdXRoLnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6YzJWeWRtbGpaWE4wY21WaGJRPT0iLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzMzMjQzMzQ3LCJpYXQiOjE3MzMxNTY5NDcsImp0aSI6ImI1OTg2MmVlLTc1NzAtNGU5Yi04NjRmLWEzM2JiZTFjNTViYyJ9.WMqXjOlPDJcJJpoX3Bo5lhBSadd5ghjtZgRq7LA76MA&profilesFromStream=true"
+      },
+      {
+        "name": "MTV Spankin' New",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cfd-service-channel-stitcher-use1-1.prd.pluto.tv/v2/stitch/embed/hls/channel/5d14fdb8ca91eedee1633117livestitch/master.m3u8?deviceId=eea5f14dad36540f20b2c4f7bb63352e99ef8dad&deviceModel=Browser&deviceVersion=1.0&appVersion=1.0&deviceType=browser&deviceMake=slingtv&deviceDNT=1&embedPartner=slingtv&appName=sling&authToken=eyJhbGciOiJIUzI1NiIsImtpZCI6IjBlOGI3MzJlLTVhNDctNGIwOC1hOWU1LWIyMzI1MmMxMTA5YiIsInR5cCI6IkpXVCJ9.eyJwYXJ0bmVyIjoic2VydmljZXN0cmVhbSIsImlzcyI6InNlcnZpY2UtcGFydG5lci1hdXRoLnBsdXRvLnR2Iiwic3ViIjoicHJpOnYxOnBsdXRvOmRldmljZXM6YzJWeWRtbGpaWE4wY21WaGJRPT0iLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzMzMjU1MTg1LCJpYXQiOjE3MzMxNjg3ODUsImp0aSI6IjAzYWNiNGM0LTBhMDgtNDFkNi05NWIyLWJjZmE5M2I5ODY4ZiJ9.3QAu6mhNp0A225NclriuEfYKGtg3hppso9rPUDsNkXc&profilesFromStream=true"
+      },
+      {
+        "name": "Vevo True School Hip-Hop",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/61d4c2817a823d00070ba53e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2ce918-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=90c1dbc6-366d-4ba4-913a-7ff94babe33e"
+      },
+      {
+        "name": "CMC-USA",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://mediaplatform.streamingmediahosting.com/p/14215/sp/1421500/playManifest/entryId/0_obd393sh/format/applehttp/protocol/https/a.m3u8"
+      },
+      {
+        "name": "IQ Channel",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://rtmp.info/iqtv/envivo/playlist.m3u8"
+      },
+      {
+        "name": "Óčko Star",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8"
+      },
+      {
+        "name": "Juice TV",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://juicex.nz/hls/mystream.m3u8"
+      },
+      {
+        "name": "Dance TV",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+      },
+      {
+        "name": "Dance Hits 80s",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://dancehits80.denvs.ru:8080/index.m3u8"
+      },
+      {
+        "name": "Cool Summer Channel",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://d2hzqddebd4oer.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-468m04kfpf5n7/csts.m3u8"
+      },
+      {
+        "name": "Surf Roots TV",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cdnvod.panda-os.com/livehls/6334b01306304444c756ebc4/master.m3u8"
+      },
+      {
+        "name": "Miami TV Music",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://59ec5453559f0.streamlock.net/miamitvmusic/smil:WEB/playlist.m3u8"
+      },
+      {
+        "name": "Blues Television Network",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://2-fss-2.streamhoster.com/pl_138/205510-3094608-1/playlist.m3u8"
+      },
+      {
+        "name": "M6 Music",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://213.246.39.14:8070/M6_MUSIC/index.m3u8"
+      },
+      {
+        "name": "MCM Pop",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://live.admuspeh.my/8351/index.m3u8?token=4gPHp5ZVYqDAR4oz"
+      },
+      {
+        "name": "That's Melody",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.72:8000/play/a0lk"
+      },
+      {
+        "name": "That's Oldies",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.72:8000/play/a0l2"
+      },
+      {
+        "name": "That's Oldies",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.72:8000/play/a0lc"
+      },
+      {
+        "name": "That's Dance",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.72:8000/play/a09c"
+      },
+      {
+        "name": "That's 80s",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.72:8000/play/a0l0"
+      }
+    ],
+    "Lifestyle": [
+      {
+        "name": "NBC LX Home",
+        "logo": "https://s21.ax1x.com/2024/12/02/pAIGcQO.jpg",
+        "group": "Lifestyle",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8"
+      },
+      {
+        "name": "Global Fashion Channel",
+        "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/35/65/2f/35652f7e-99c6-e4d4-3c1d-6dde5d05fd68/mzl.nheytvtq.jpg/400x400bb.jpg",
+        "group": "Lifestyle",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8"
+      },
+      {
+        "name": "Fashion TV Paris",
+        "logo": "https://s21.ax1x.com/2024/12/02/pAIJK1K.jpg",
+        "group": "Lifestyle",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01546-ftv-fashiontv-xiaomi/playlist.m3u8"
+      },
+      {
+        "name": "Fashion TV New York",
+        "logo": "https://s21.ax1x.com/2024/12/02/pAIJK1K.jpg",
+        "group": "Lifestyle",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://fash1043.cloudycdn.services/slive/_definst_/ftv_ftv_new_york_9dd_43432_default_1596_hls.smil/playlist.m3u8"
+      },
+      {
+        "name": "Fashion TV UHD",
+        "logo": "https://seeklogo.com/images/F/ftvuhd-logo-CE02F5C445-seeklogo.com.png",
+        "group": "Lifestyle",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8"
+      }
+    ],
+    "General": [
+      {
+        "name": "BBC One",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.81:8000/play/a001/index.m3u8"
+      },
+      {
+        "name": "BBC Two",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.81:8000/play/a011/index.m3u8"
+      },
+      {
+        "name": "BBC Three",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.81:8000/play/a017/index.m3u8"
+      },
+      {
+        "name": "BBC Four",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "http://92.114.85.81:8000/play/a007/index.m3u8"
+      },
+      {
+        "name": "TVB Pearl Drama",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "General",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg01868-tvb-amg01868c1-plex-us-1579.playouts.now.amagi.tv/65ddf185-64b8-487e-98d0-6aa6a63ac76b/playlist.m3u8"
+      }
+    ],
+    "Movies": [
+      {
+        "name": "MyTime Movie Network",
+        "logo": "https://i.imgur.com/HYgxPVQ.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://amg00500-studiocitypictu-mytimemovientus-plex-00p3m.amagi.tv/playlist/amg00500-studiocitypictu-mytimemovientus-plex/playlist.m3u8"
+      },
+      {
+        "name": "Miramax Movie Channel",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8"
+      },
+      {
+        "name": "MovieSphere",
+        "logo": "https://i.imgur.com/h1ejU90.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://plexaaaaa-moviesphere-plex-efzys.amagi.tv/playlist/plexaaaaa-moviesphere-plex/playlist.m3u8"
+      },
+      {
+        "name": "Universal Movies",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://xumo-xumoent-ch839-d5ey0.fast.nbcuni.com/live/master.m3u8"
+      },
+      {
+        "name": "CineLife",
+        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
+        "url": "https://magnoliaa-cinelife-oando-n6z8u.amagi.tv/playlist/magnoliaA-cinelife-oando/playlist.m3u8"
       }
     ]
   }
