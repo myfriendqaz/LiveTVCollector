@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 01:43:35",
+  "date": "2026-12-28 09:01:47",
   "channels": {
     "Кино": [
       {
@@ -12945,13 +12945,6 @@
         "url": "https://rutvkids.ru/live/efir/index.m3u8"
       },
       {
-        "name": "Russia-1 (1080p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Uncategorized",
-        "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8"
-      },
-      {
         "name": "Russia-1 +1 (1080p)",
         "logo": "https://buddytv.netlify.app/img/no-logo.png",
         "group": "Uncategorized",
@@ -13699,13 +13692,6 @@
         "group": "Uncategorized",
         "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
         "url": "http://185.121.1.163:8083/TV1000/index.m3u8"
-      },
-      {
-        "name": "viju TV1000 action HD (1080p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
-        "group": "Uncategorized",
-        "source": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/ru.m3u",
-        "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8"
       },
       {
         "name": "viju TV1000 russkoe (576p)",
@@ -14702,6 +14688,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/ru.m3u",
         "url": "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
+      },
+      {
+        "name": "Russia-1 (1080p)",
+        "logo": "https://i.imgur.com/Osd2JHL.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/ru.m3u",
+        "url": "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8"
       },
       {
         "name": "Samara 24 (1080p)",
