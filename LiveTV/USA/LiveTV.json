@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 00:17:39",
+  "date": "2026-12-29 12:08:24",
   "channels": {
     "Movies": [
       {
@@ -1074,6 +1074,13 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://jstre.am/live/jsl:0sUSK6VA7GT.m3u8"
+      },
+      {
+        "name": "Imam Hussein TV3 English (1080p)",
+        "logo": "https://i.imgur.com/emQRHQZ.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://en.imamhossaintv.com/live/ih3.m3u8"
       },
       {
         "name": "Iman TV (480p)",
@@ -2362,8 +2369,8 @@
         "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
       },
       {
-        "name": "FITE 24/7 (1080p)",
-        "logo": "https://i.imgur.com/ESV6qgH.png",
+        "name": "Fite (1080p)",
+        "logo": "https://i.imgur.com/4w95NZQ.png",
         "group": "Sports",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
@@ -9451,11 +9458,11 @@
         "url": "https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2"
       },
       {
-        "name": "National Geographic (United States) (720p)",
+        "name": "National Geographic (United States) (1080p)",
         "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
         "group": "Documentary",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
-        "url": "http://212.5.144.156:8080/natgeo/index.m3u8"
+        "url": "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8"
       },
       {
         "name": "National Geographic Wild (United States) (1080p)",
