@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 11:10:12",
+  "date": "2026-12-29 21:39:17",
   "channels": {
     "INDONESIA": [
       {
@@ -19750,116 +19750,95 @@
     ],
     "INDONESIA TV": [
       {
-        "name": "RCTI 1",
+        "name": "RCTI",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://rplus.inisemar.my.id/rcti.m3u8"
+        "url": "https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798563011~hmac=885793f0913173c54d365ad957b41dbad3470edff1625d11c1e3d77b98e549aa"
       },
       {
-        "name": "MNCTV 2",
+        "name": "MNCTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://rplus.inisemar.my.id/mnctv.m3u8"
+        "url": "https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798563011~hmac=b3310ddd89a0177766a276ccdf6f0e1522a256e1302186277ff78ef6508dbed6"
       },
       {
-        "name": "GTV 1",
+        "name": "GTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://rplus.inisemar.my.id/gtv.m3u8"
+        "url": "https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798563011~hmac=d2d0c3431a622548676f88a4663ab44fa7bffc14511d0aa3700039d17461013e"
       },
       {
-        "name": "INEWS 2",
+        "name": "INEWS",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://linier-inews.rctiplus.id/inews-sdi-avc1_450000=11-mp4a_96000=1.m3u8"
+        "url": "https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798563011~hmac=efbddae09b1eeea94220a4eb4f654d6b427e73f7b9ca76384a6117a9357fd5a3"
       },
       {
-        "name": "INEWS 1",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8"
-      },
-      {
-        "name": "SCTV 1",
+        "name": "SCTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h0217/02.m3u8"
       },
       {
-        "name": "INDOSIAR 1",
+        "name": "INDOSIAR",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8"
       },
       {
-        "name": "TRANS TV 2",
+        "name": "TRANS TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/transtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34324"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=6"
       },
       {
-        "name": "TRANS 7 2",
+        "name": "TRANS 7",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/trans7.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://31.43.191.125:8080/VIP01367171562661478/09f759a5fee4/34325"
+        "url": "https://bandeltv.xyz/sc1980/2025/Kvision/master/mpd.php/.mpd?id=7"
       },
       {
-        "name": "ANTV 1",
+        "name": "ANTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/antv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8"
       },
       {
-        "name": "RTV 1",
+        "name": "RTV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rtv.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8"
       },
       {
-        "name": "TVONE 1",
+        "name": "TVONE",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvone.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8"
       },
       {
-        "name": "METRO TV 2",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://edge.medcom.id/live-edge/smil:metro.smil/chunklist_w25391797_b1492000_sleng.m3u8"
-      },
-      {
-        "name": "METRO TV 1",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/metrotv.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8"
-      },
-      {
-        "name": "MOJI TV 1",
+        "name": "MOJI TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/moji.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8"
       },
       {
-        "name": "MENTARI TV 2",
+        "name": "MENTARI TV",
         "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash"
+        "url": "https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=8237"
       },
       {
         "name": "VTV",
@@ -19867,6 +19846,13 @@
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://dsgtq5sngxkde.cloudfront.net/vtv/index.m3u8"
+      },
+      {
+        "name": "BERITA SATU",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/berita1.jpeg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h314/stream.m3u8"
       },
       {
         "name": "BERITASATU (MAX)",
@@ -19883,13 +19869,6 @@
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8"
       },
       {
-        "name": "TVRI NASIONAL 2",
-        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvri.png",
-        "group": "INDONESIA TV",
-        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_1500000=10006-mp4a_96000=20001.m3u8"
-      },
-      {
         "name": "TVRI JATENG",
         "logo": "https://mimipipi22.github.io/logo/nasional/tvriworld.jpg",
         "group": "INDONESIA TV",
@@ -19897,18 +19876,53 @@
         "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_500000=10007-mp4a_64000=20002.m3u8"
       },
       {
+        "name": "JAKTV (XL1)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jaktv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h209/S1/mnf.m3u8"
+      },
+      {
+        "name": "NUSANTARA TV (FEED)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/nusantaratv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8"
+      },
+      {
         "name": "JTV (FEED)",
         "logo": "https://mimipipi22.github.io/logo/nasional/jtv.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s05/01.m3u8"
       },
       {
-        "name": "group-title=\"INDONESIA TV\", Music Information Channel (720p)",
-        "logo": "https://buddytv.netlify.app/img/no-logo.png",
+        "name": "tvg-logo=\"https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mic.png\", group-title=\"INDONESIA TV\", Music Information Channel (720p)",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mic.png",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://mic.siar.us/mic/live/mic.m3u8"
+      },
+      {
+        "name": "BALI TV (MAX)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/balitv.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s15/01.m3u8"
+      },
+      {
+        "name": "GARUDA TV",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1796786245_tvchannels_v1.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s14/01.m3u8"
+      },
+      {
+        "name": "ELSINTA TV",
+        "logo": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501688_tvchannels_v1.jpg",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h216/S1/mnf.m3u8"
       },
       {
         "name": "THE INDONESIA CHANNEL (FEED)",
@@ -19922,7 +19936,7 @@
         "logo": "https://mimipipi22.github.io/logo/nasional/jowotv.jpg",
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h208/index.m3u8"
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8"
       }
     ],
     "📂 HIBURAN": [
@@ -23162,6 +23176,20 @@
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8"
       },
       {
+        "name": "Mentari TV",
+        "logo": "https://i.imgur.com/7gWNch5.png",
+        "group": "Nasional 🇮🇩",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=8237&type=dash"
+      },
+      {
+        "name": "MNCTV",
+        "logo": "https://i.imgur.com/7AX2huE.png",
+        "group": "Nasional 🇮🇩",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://rplus.inisemar.my.id/mnctv.m3u8"
+      },
+      {
         "name": "Moji",
         "logo": "https://i.imgur.com/TOKWJqi.png",
         "group": "Nasional 🇮🇩",
@@ -23169,11 +23197,11 @@
         "url": "https://op-group1-densxvisionhd-1.dens.tv/h/h207/02.m3u8"
       },
       {
-        "name": "Nusantara TV",
-        "logo": "https://i.imgur.com/lZO4muM.png",
+        "name": "RCTI",
+        "logo": "https://i.imgur.com/n0pnMMg.png",
         "group": "Nasional 🇮🇩",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
-        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8"
+        "url": "https://rplus.inisemar.my.id/rcti.m3u8"
       },
       {
         "name": "Riau TV",
@@ -25811,6 +25839,13 @@
         "group": "Dens TV",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index2.m3u8"
+      },
+      {
+        "name": "METRO TV",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5WI1zwFD5QQllmY40Don7HGxohmRCOGkxrPFVBC6trTtyO5cTnPSV4jeH9SeCfw7E3qB5XDtk4fqb9eDZeU7l8q_phqw_p7ezv-jkdwv4cFQPcgqAfDSF4c2wXbMzbSFOHM869h92Jmx_Iw77Akrm_pY9cgqGGIOFYhX9tC19XPRXuN4f-JheICGsNJhj/s700/METRO%20TV.png",
+        "group": "Dens TV",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8"
       },
       {
         "name": "BTV",
@@ -39401,6 +39436,13 @@
         "url": "https://atemeshield1-voe.sysln.id/live/eds/JTV/mediampd/JTV.mpd"
       },
       {
+        "name": "JTV (FEED)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jtv.jpg",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+      },
+      {
         "name": "JAWAPOST TV (FEED)",
         "logo": "https://mimipipi22.github.io/logo/nasional/jawapost.jpg",
         "group": "TV BackUP",
@@ -39448,6 +39490,13 @@
         "group": "TV BackUP",
         "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
         "url": "https://cdnbal1.indihometv.com/atm/DASH/sinpotv/sinpotv-avc1_2500000=7-3277707030000000.mpd"
+      },
+      {
+        "name": "JOWO TV (DNS)",
+        "logo": "https://mimipipi22.github.io/logo/nasional/jowotv.jpg",
+        "group": "TV BackUP",
+        "source": "https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h208/index.m3u8"
       }
     ],
     "Tilawah Al-Qur'an": [
