@@ -510,27 +510,27 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Horse & Country",
-    "type": "Sports",
-    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
     "name": "MTRSPT",
     "type": "Sports",
     "url": "https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Trace Sport",
+    "name": "Horse & Country",
     "type": "Sports",
-    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+    "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
     "name": "Cricket Gold",
     "type": "Sports",
     "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "Trace Sport",
+    "type": "Sports",
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -618,10 +618,22 @@
     "img": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/b60Ss5UBrjBfS2_RJPb8/posters/c68ede73-0be0-41b7-9130-9628a16f2feb.png"
   },
   {
-    "name": "w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/f4783abd-c713-4f9b-9439-655f30d7cbec.png\",[BD] EPL channel 1",
+    "name": "w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png\",[BD] EPL channel 1",
     "type": "[LIVE] BDIX ♛",
     "url": "https://mprod-cdn.toffeelive.com/live/match-1/index.m3u8",
-    "img": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/f4783abd-c713-4f9b-9439-655f30d7cbec.png"
+    "img": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/3aa87950-694b-4172-b4eb-5cdee18c8bc4.png"
+  },
+  {
+    "name": "w_300,q_85/Mi1QqZgBNnOkwJLWxggo/posters/7714dadb-7d7e-4789-9074-15019dd62c57.png\",[BD] EPL channel 2",
+    "type": "[LIVE] BDIX ♛",
+    "url": "https://mprod-cdn.toffeelive.com/live/match-2/index.m3u8",
+    "img": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Mi1QqZgBNnOkwJLWxggo/posters/7714dadb-7d7e-4789-9074-15019dd62c57.png"
+  },
+  {
+    "name": "w_300,q_85/Pi1TqZgBNnOkwJLWVggf/posters/0dcd10bb-6e08-42c1-acbf-ab4f408ca91b.png\",[BD] EPL channel 3",
+    "type": "[LIVE] BDIX ♛",
+    "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8",
+    "img": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Pi1TqZgBNnOkwJLWVggf/posters/0dcd10bb-6e08-42c1-acbf-ab4f408ca91b.png"
   },
   {
     "name": "w_300,q_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp\",[BD] Sony Ten Sports 1 HD",
@@ -1072,12 +1084,6 @@
     "type": "News",
     "url": "http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8",
     "img": "https://i.imgur.com/Qbt6q4z.png"
-  },
-  {
-    "name": "Ekushey TV (480p)",
-    "type": "News",
-    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
-    "img": "https://i.imgur.com/lRpkGHj.png"
   },
   {
     "name": "NAN TV (720p)",
@@ -1860,6 +1866,12 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
+    "name": "RTV (720p)",
+    "type": "Unknown",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "Boishakhi TV",
     "type": "Unknown",
     "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8",
@@ -1878,15 +1890,21 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Sony TV HD",
-    "type": "India",
-    "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts",
+    "name": "Ekushey TV (480p)",
+    "type": "Unknown",
+    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
     "name": "Pardesi TV",
     "type": "India",
     "url": "http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "Sony TV HD",
+    "type": "India",
+    "url": "http://premimum.online:80/live/jen12345/jen54321/98854.ts",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -6370,12 +6388,6 @@
     "type": "General",
     "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8",
     "img": "https://i.imgur.com/l75bDTx.png"
-  },
-  {
-    "name": "RTV (Bangladesh) (720p)",
-    "type": "General",
-    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
-    "img": "https://i.imgur.com/yu8ugqt.png"
   },
   {
     "name": "Vokta TV (720p)",
