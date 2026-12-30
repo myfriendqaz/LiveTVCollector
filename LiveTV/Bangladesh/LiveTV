@@ -516,15 +516,15 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Trace Sport",
-    "type": "Sports",
-    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
-    "img": "https://buddytv.netlify.app/img/no-logo.png"
-  },
-  {
     "name": "Horse & Country",
     "type": "Sports",
     "url": "https://hncfree-samsungau.amagi.tv/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
+    "name": "Trace Sport",
+    "type": "Sports",
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -1096,12 +1096,6 @@
     "type": "News",
     "url": "http://tvn3.chowdhury-shaheb.com/dbc/index.m3u8",
     "img": "https://i.imgur.com/Qbt6q4z.png"
-  },
-  {
-    "name": "Ekushey TV (480p)",
-    "type": "News",
-    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
-    "img": "https://i.imgur.com/lRpkGHj.png"
   },
   {
     "name": "NAN TV (720p)",
@@ -1878,15 +1872,21 @@
     "img": "https://s3.aynaott.com/storage/9d9d7cbfba5a8ceea648bbd963ad1014"
   },
   {
+    "name": "Deshi TV (720p)",
+    "type": "Unknown",
+    "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
+    "img": "https://buddytv.netlify.app/img/no-logo.png"
+  },
+  {
     "name": "RTV (720p)",
     "type": "Unknown",
     "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Deshi TV (720p)",
+    "name": "Rajdhani TV (1080p)",
     "type": "Unknown",
-    "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8",
+    "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
@@ -1896,9 +1896,9 @@
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
-    "name": "Rajdhani TV (1080p)",
+    "name": "Ekushey TV (480p)",
     "type": "Unknown",
-    "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
+    "url": "https://ekusheyserver.com/etvlivesn.m3u8",
     "img": "https://buddytv.netlify.app/img/no-logo.png"
   },
   {
