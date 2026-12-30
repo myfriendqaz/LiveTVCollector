@@ -43,7 +43,7 @@ Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 
 Group: Business;News
 Name: CNBC UK (1080p)
-URL: https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+URL: http://94.130.33.171:8089/202/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
@@ -867,7 +867,7 @@ URL: https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
 Logo: https://i.imgur.com/lNGJGjy.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
-Name: Akaal Channel (396p) [Geo-blocked]
+Name: Akaal Channel (396p)
 URL: https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
 Logo: https://i.imgur.com/K81vNbk.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
@@ -902,8 +902,8 @@ URL: http://en.imamhossaintv.com/live/ih3.m3u8
 Logo: https://i.imgur.com/emQRHQZ.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
-Name: Islam Channel (576p) [Not 24/7]
-URL: https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
+Name: Islam Channel (576p)
+URL: https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 Logo: https://i.imgur.com/bJdFH7x.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
@@ -1019,6 +1019,11 @@ Group: Series
 Name: 5 Cops
 URL: https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 Logo: https://i.imgur.com/QFPRaXK.png
+Source: https://iptv-org.github.io/iptv/countries/uk.m3u
+--------------------------------------------------
+Name: 5Drama (1080p)
+URL: http://94.130.33.171:8089/33/index.m3u8
+Logo: https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
 Name: Andromeda UK
@@ -1190,6 +1195,11 @@ URL: https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 Logo: https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
+Name: EDGEsport
+URL: https://tinyurl.com/EDGSASIA
+Logo: https://i.imgur.com/bgQ6kz7.png
+Source: https://iptv-org.github.io/iptv/countries/uk.m3u
+--------------------------------------------------
 Name: Eurosport 1 UK (720p)
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 Logo: https://i.imgur.com/olQJgm7.png
@@ -1213,6 +1223,11 @@ Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 Name: MUTV (720p)
 URL: https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 Logo: https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png
+Source: https://iptv-org.github.io/iptv/countries/uk.m3u
+--------------------------------------------------
+Name: Sky Sports Main Event (1080p)
+URL: http://94.130.33.171:8089/115/index.m3u8
+Logo: https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
 Name: Strongman UK (720p)
@@ -1450,11 +1465,6 @@ Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 Name: Utsav Bharat (720p)
 URL: https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 Logo: https://i.imgur.com/IQ2n0WY.png
-Source: https://iptv-org.github.io/iptv/countries/uk.m3u
---------------------------------------------------
-Name: Utsav Plus (720p)
-URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
-Logo: https://i.imgur.com/TERVtWT.png
 Source: https://iptv-org.github.io/iptv/countries/uk.m3u
 --------------------------------------------------
 

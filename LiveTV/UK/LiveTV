@@ -150,6 +150,12 @@
     "img": "https://i.imgur.com/QFPRaXK.png"
   },
   {
+    "name": "5Drama (1080p)",
+    "type": "Series",
+    "url": "http://94.130.33.171:8089/33/index.m3u8",
+    "img": "https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg"
+  },
+  {
     "name": "Andromeda UK",
     "type": "Series",
     "url": "https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8",
@@ -372,7 +378,7 @@
     "img": "https://i.imgur.com/lNGJGjy.png"
   },
   {
-    "name": "Akaal Channel (396p) [Geo-blocked]",
+    "name": "Akaal Channel (396p)",
     "type": "Religious",
     "url": "https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8",
     "img": "https://i.imgur.com/K81vNbk.png"
@@ -414,9 +420,9 @@
     "img": "https://i.imgur.com/emQRHQZ.png"
   },
   {
-    "name": "Islam Channel (576p) [Not 24/7]",
+    "name": "Islam Channel (576p)",
     "type": "Religious",
-    "url": "https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8",
+    "url": "https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8",
     "img": "https://i.imgur.com/bJdFH7x.png"
   },
   {
@@ -1392,12 +1398,6 @@
     "img": "https://i.imgur.com/IQ2n0WY.png"
   },
   {
-    "name": "Utsav Plus (720p)",
-    "type": "Undefined",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
-    "img": "https://i.imgur.com/TERVtWT.png"
-  },
-  {
     "name": "BBC Parliament (720p) [Geo-blocked]",
     "type": "Legislative",
     "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd",
@@ -1430,7 +1430,7 @@
   {
     "name": "CNBC UK (1080p)",
     "type": "Business;News",
-    "url": "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8",
+    "url": "http://94.130.33.171:8089/202/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png"
   },
   {
@@ -1464,6 +1464,12 @@
     "img": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png"
   },
   {
+    "name": "EDGEsport",
+    "type": "Sports",
+    "url": "https://tinyurl.com/EDGSASIA",
+    "img": "https://i.imgur.com/bgQ6kz7.png"
+  },
+  {
     "name": "Eurosport 1 UK (720p)",
     "type": "Sports",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8",
@@ -1492,6 +1498,12 @@
     "type": "Sports",
     "url": "https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8",
     "img": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png"
+  },
+  {
+    "name": "Sky Sports Main Event (1080p)",
+    "type": "Sports",
+    "url": "http://94.130.33.171:8089/115/index.m3u8",
+    "img": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png"
   },
   {
     "name": "Strongman UK (720p)",
