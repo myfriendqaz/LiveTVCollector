@@ -15054,48 +15054,6 @@
     "img": "https://i.pinimg.com/736x/0e/96/3c/0e963cdb5e91944561a6ae37eace1f9c.jpg"
   },
   {
-    "name": "Sportstars 3 (V+)",
-    "type": "Uncategorized",
-    "url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd",
-    "img": "https://www.mncvision.id/userfiles/image/channel/channel_99.png"
-  },
-  {
-    "name": "MotoGP",
-    "type": "Uncategorized",
-    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
-    "img": "https://upload.wikimedia.org/wikipedia/id/thumb/e/e1/MotoGP_logo_%282024%29.svg.png/500px-MotoGP_logo_%282024%29.svg.png"
-  },
-  {
-    "name": "F1 TV",
-    "type": "Uncategorized",
-    "url": "https://a184aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd",
-    "img": "https://logodownload.org/wp-content/uploads/2024/05/f1-tv-logo.png"
-  },
-  {
-    "name": "FIFA+ US",
-    "type": "Uncategorized",
-    "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
-    "img": "https://static.cdnlogo.com/logos/f/70/fifa_thumb.png"
-  },
-  {
-    "name": "beIN Sports 1",
-    "type": "Uncategorized",
-    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-    "img": "https://www.mncvision.id/userfiles/image/channel/channel_309.png"
-  },
-  {
-    "name": "beIN Sports 2",
-    "type": "Uncategorized",
-    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-    "img": "https://www.mncvision.id/userfiles/image/channel/channel_310.png"
-  },
-  {
-    "name": "beIN Sports 3",
-    "type": "Uncategorized",
-    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
-    "img": "https://www.mncvision.id/userfiles/image/channel/channel_311.png"
-  },
-  {
     "name": "DZ COMBAT",
     "type": "☆OLAHRAGA☆",
     "url": "https://stitcher.pluto.tv/stitch/hls/channel/64df7ab4dfa32400083c517blivestitch/master.m3u8?deviceType=web&servertSideAds=false&deviceMake=safari&deviceVersion=1&deviceId=spencer&appVersion=1&deviceDNT=0&deviceModel=web&sid=f9f2b24b-6a97-11ef-9ed7-d66fb14cb385&profilesFromStream=true",
@@ -16998,7 +16956,7 @@
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/berita1.jpg"
   },
   {
-    "name": "TVRI NASIONAL 1",
+    "name": "TVRI NASIONAL",
     "type": "INDONESIA TV",
     "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvri.png"
@@ -17052,6 +17010,12 @@
     "img": "https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501688_tvchannels_v1.jpg"
   },
   {
+    "name": "SIN PO TV",
+    "type": "INDONESIA TV",
+    "url": "https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/19046/res=1080p/file/stream.mpd?hdntl=exp=1798645386~acl=%2fstream%2f19046%2fres%3d1080p%2ffile%2fstream.mpd!%2fstream%2f19046%2ffile%2f*%2faac%2f*!%2fstream%2f19046%2ffile%2f*%2f*-1080p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-720p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-480p%2f*!%2fstream%2f19046%2ffile%2f*%2f*-360p%2f*~id=allUsers~data=hdntl~hmac=2e6b5f2d308f7715fd61d72839e2c1fc143f599b906ce979d19a87297ad81b23",
+    "img": "https://mimipipi22.github.io/logo/nasional/sinpotv.jpg"
+  },
+  {
     "name": "THE INDONESIA CHANNEL",
     "type": "INDONESIA TV",
     "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221_output_0.m3u8",
@@ -17064,10 +17028,52 @@
     "img": "https://mimipipi22.github.io/logo/nasional/jowotv.jpg"
   },
   {
+    "name": "Sportstars 3",
+    "type": "SPORTS",
+    "url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/6f5596513af749c19d0bcdac013dda3c/index.mpd",
+    "img": "https://www.mncvision.id/userfiles/image/channel/channel_99.png"
+  },
+  {
     "name": "Fight Sports (V+)",
     "type": "SPORTS",
     "url": "https://dsgtq5sngxkde.cloudfront.net/fightsports/index.m3u8",
     "img": "https://www.visionplus.id/images/repository/658/658-LOGO-m.png"
+  },
+  {
+    "name": "MotoGP",
+    "type": "SPORTS",
+    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd",
+    "img": "https://upload.wikimedia.org/wikipedia/id/thumb/e/e1/MotoGP_logo_%282024%29.svg.png/500px-MotoGP_logo_%282024%29.svg.png"
+  },
+  {
+    "name": "F1 TV",
+    "type": "SPORTS",
+    "url": "https://a184aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/5fjow0mrvw/out/v1/f870533ee24b4f3bb98d2afe4b1e1bac/cenc.mpd",
+    "img": "https://logodownload.org/wp-content/uploads/2024/05/f1-tv-logo.png"
+  },
+  {
+    "name": "FIFA+ US",
+    "type": "SPORTS",
+    "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
+    "img": "https://static.cdnlogo.com/logos/f/70/fifa_thumb.png"
+  },
+  {
+    "name": "beIN Sports 1",
+    "type": "SPORTS",
+    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+    "img": "https://www.mncvision.id/userfiles/image/channel/channel_309.png"
+  },
+  {
+    "name": "beIN Sports 2",
+    "type": "SPORTS",
+    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+    "img": "https://www.mncvision.id/userfiles/image/channel/channel_310.png"
+  },
+  {
+    "name": "beIN Sports 3",
+    "type": "SPORTS",
+    "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+    "img": "https://www.mncvision.id/userfiles/image/channel/channel_311.png"
   },
   {
     "name": "Attention !!!",
