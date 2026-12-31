@@ -1712,7 +1712,7 @@
   {
     "name": "Asharq Documentary (1080p)",
     "type": "Documentary",
-    "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+    "url": "https://live-documentary.asharq.com/asharq.m3u8",
     "img": "https://i.imgur.com/v6VsFEt.png"
   },
   {
@@ -2000,7 +2000,7 @@
   {
     "name": "Asharq Discovery (1080p)",
     "type": "Documentary;Education",
-    "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+    "url": "https://live-discovery.asharq.com/asharq.m3u8",
     "img": "https://i.imgur.com/Czxi7yk.png"
   },
   {
@@ -2012,7 +2012,7 @@
   {
     "name": "Asharq Radio (1080p)",
     "type": "Business;News",
-    "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+    "url": "https://live-radio.asharq.com/asharq.m3u8",
     "img": "https://i.imgur.com/M6K8cD3.jpeg"
   },
   {
@@ -2074,42 +2074,6 @@
     "type": "Education;News",
     "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
     "img": "https://i.imgur.com/BH1N6TA.png"
-  },
-  {
-    "name": "Fujairah TV (720p)",
-    "type": "Entertainment",
-    "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
-    "img": "https://i.imgur.com/D2tOhbE.png"
-  },
-  {
-    "name": "Kurdsat (1080p)",
-    "type": "Entertainment",
-    "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8",
-    "img": "https://i.imgur.com/UAbSwYA.png"
-  },
-  {
-    "name": "MBC 4 (1080p)",
-    "type": "Entertainment",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
-    "img": "https://i.imgur.com/BcXASJp.png"
-  },
-  {
-    "name": "MBC Action (1080p)",
-    "type": "Entertainment",
-    "url": "http://185.9.2.18/chid_378/index.m3u8",
-    "img": "https://i.imgur.com/OWZAghw.png"
-  },
-  {
-    "name": "MBC Drama (United Arab Emirates) (1080p)",
-    "type": "Entertainment",
-    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
-    "img": "https://i.imgur.com/g5PWnqp.png"
-  },
-  {
-    "name": "Ritmu TV",
-    "type": "Entertainment",
-    "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
-    "img": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10"
   },
   {
     "name": "God Stands Kids Club TV Arabic",
@@ -2188,6 +2152,36 @@
     "type": "Culture",
     "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
     "img": "https://i.imgur.com/ZBV6xph.png"
+  },
+  {
+    "name": "Kurdsat (1080p)",
+    "type": "Entertainment",
+    "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8",
+    "img": "https://i.imgur.com/UAbSwYA.png"
+  },
+  {
+    "name": "MBC 4 (1080p)",
+    "type": "Entertainment",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
+    "img": "https://i.imgur.com/BcXASJp.png"
+  },
+  {
+    "name": "MBC Action (1080p)",
+    "type": "Entertainment",
+    "url": "http://185.9.2.18/chid_378/index.m3u8",
+    "img": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
+    "name": "MBC Drama (United Arab Emirates) (1080p)",
+    "type": "Entertainment",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
+    "img": "https://i.imgur.com/g5PWnqp.png"
+  },
+  {
+    "name": "Ritmu TV",
+    "type": "Entertainment",
+    "url": "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8",
+    "img": "https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10"
   },
   {
     "name": "Master Chefs Academy TV (720p)",
