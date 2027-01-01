@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01 10:28:51",
+  "date": "2027-01-01 21:47:04",
   "channels": {
     "Entertainment": [
       {
@@ -595,7 +595,7 @@
       },
       {
         "name": "Trace Brazuca HD (1080p)",
-        "logo": "https://i.imgur.com/DFBocPu.png",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG",
         "group": "Music",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8"
@@ -1157,7 +1157,7 @@
       },
       {
         "name": "RMC Decouverte (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png",
+        "logo": "https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png",
         "group": "Undefined",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8"
@@ -1608,6 +1608,15 @@
         "group": "Lifestyle;Travel",
         "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
         "url": "https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8"
+      }
+    ],
+    "Entertainment;General": [
+      {
+        "name": "Zenith (1080p)",
+        "logo": "https://znth.tv/images/logo.png",
+        "group": "Entertainment;General",
+        "source": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+        "url": "https://live.azenagroup.com/zenith/index.ll.m3u8"
       }
     ],
     "Entertainment;General;Music": [
