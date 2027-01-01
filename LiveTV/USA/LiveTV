@@ -5112,6 +5112,12 @@
     "img": "https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg"
   },
   {
+    "name": "HBO (United States) (720p)",
+    "type": "Movies;Series",
+    "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
     "name": "HerSphere (1080p) [Geo-blocked]",
     "type": "Movies;Series",
     "url": "https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8",
@@ -5128,6 +5134,12 @@
     "type": "Movies;Series",
     "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png"
+  },
+  {
+    "name": "Paramount+ with Showtime (720p)",
+    "type": "Movies;Series",
+    "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png"
   },
   {
     "name": "Pluto TV Horror",
@@ -5442,7 +5454,7 @@
     "img": "https://i.imgur.com/YNx0j1b.png"
   },
   {
-    "name": "ABC (720p)",
+    "name": "ABC (720p) [Not 24/7]",
     "type": "General",
     "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
     "img": "https://i.imgur.com/pvXZ8DX.png"
@@ -6964,6 +6976,12 @@
     "type": "General",
     "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
     "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png"
+  },
+  {
+    "name": "TV Daja (1080p)",
+    "type": "General",
+    "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8",
+    "img": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png"
   },
   {
     "name": "TV Hispanic [Not 24/7]",

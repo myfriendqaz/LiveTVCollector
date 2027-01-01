@@ -2105,7 +2105,7 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 
 Group: General
-Name: ABC (720p)
+Name: ABC (720p) [Not 24/7]
 URL: http://23.237.104.27:8080/USA_ABC/index.m3u8
 Logo: https://i.imgur.com/pvXZ8DX.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
@@ -3373,6 +3373,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: truTV West (720p) [Geo-blocked]
 URL: https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: TV Daja (1080p)
+URL: https://stream1.28tv.online/DajaTVCanal48/index.m3u8
+Logo: https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: TV Hispanic [Not 24/7]
@@ -4896,6 +4901,11 @@ URL: http://41.205.93.154/HALLMARK/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/3/32/Hallmark_Mystery_2024.svg
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
+Name: HBO (United States) (720p)
+URL: http://tvsen7.aynascope.net/hbo/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
 Name: HerSphere (1080p) [Geo-blocked]
 URL: https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-hersphere-vizious/playlist.m3u8
 Logo: https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png
@@ -4909,6 +4919,11 @@ Source: https://iptv-org.github.io/iptv/countries/us.m3u
 Name: Paramount Network (United States) (1080p)
 URL: http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png
+Source: https://iptv-org.github.io/iptv/countries/us.m3u
+--------------------------------------------------
+Name: Paramount+ with Showtime (720p)
+URL: http://4.30.180.36:8420/showtime/index.m3u8?token=test
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png
 Source: https://iptv-org.github.io/iptv/countries/us.m3u
 --------------------------------------------------
 Name: Pluto TV Horror

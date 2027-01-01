@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31 21:38:55",
+  "date": "2027-01-01 11:34:37",
   "channels": {
     "Movies": [
       {
@@ -6003,6 +6003,13 @@
         "url": "http://41.205.93.154/HALLMARK/index.m3u8"
       },
       {
+        "name": "HBO (United States) (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+        "group": "Movies;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
+      },
+      {
         "name": "HerSphere (1080p) [Geo-blocked]",
         "logo": "https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
         "group": "Movies;Series",
@@ -6022,6 +6029,13 @@
         "group": "Movies;Series",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8"
+      },
+      {
+        "name": "Paramount+ with Showtime (720p)",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+        "group": "Movies;Series",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test"
       },
       {
         "name": "Pluto TV Horror",
@@ -6392,7 +6406,7 @@
     ],
     "General": [
       {
-        "name": "ABC (720p)",
+        "name": "ABC (720p) [Not 24/7]",
         "logo": "https://i.imgur.com/pvXZ8DX.png",
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
@@ -8168,6 +8182,13 @@
         "group": "General",
         "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
         "url": "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8"
+      },
+      {
+        "name": "TV Daja (1080p)",
+        "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+        "group": "General",
+        "source": "https://iptv-org.github.io/iptv/countries/us.m3u",
+        "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8"
       },
       {
         "name": "TV Hispanic [Not 24/7]",
